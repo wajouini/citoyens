@@ -1,47 +1,47 @@
 {
-  "date": "2026-11-28",
-  "genere_a": "2026-11-28T05:35:23.545Z",
+  "date": "2026-11-29",
+  "genere_a": "2026-11-29T05:39:13.529Z",
   "sujets_actifs": [
     {
-      "titre": "S&P dégrade la perspective de la dette française à « négative »",
-      "slug": "sp-degradation-perspective-dette-france",
+      "titre": "Le ministre Serge Papin annonce une hausse inévitable des prix alimentaires",
+      "slug": "hausse-prix-alimentaires-serge-papin-2027",
       "rubrique": "economie",
       "tldr": [
-        "L'agence S&P Global Ratings maintient la note AA- mais dégrade la perspective de stable à négative.",
-        "Le déficit public français est attendu à 6,1 % du PIB en 2024, loin des objectifs initiaux.",
-        "Le gouvernement de Michel Barnier est sous pression pour faire adopter son budget 2025."
+        "Hausse des prix alimentaires jugée « inévitable » par le ministre du Commerce.",
+        "Inflation déjà mesurée à +1,3 % sur un an en novembre 2026.",
+        "Le budget 2027 prévoit une réduction des aides aux collectivités locales."
       ],
-      "resume": "L'agence de notation S&P Global Ratings a abaissé la perspective de la France de « stable » à « négative », tout en maintenant sa note de crédit à « AA- ». Cette décision sanctionne le dérapage budgétaire massif, avec un déficit public projeté à plus de 6 % du PIB cette année. L'agence exprime des doutes sur la capacité du gouvernement à redresser les comptes dans un contexte de forte instabilité politique à l'Assemblée nationale. Si le ministre de l'Économie tente de rassurer en affirmant que la note est maintenue, le signal envoyé aux marchés financiers est clair : la France dispose de peu de marge de manœuvre pour 2025. Cette dégradation intervient alors que le Premier ministre Michel Barnier peine à stabiliser sa majorité face aux menaces de censure du Rassemblement National (Ouest-France, Courrier international).",
-      "contexte_historique": "La France a perdu son précieux 'triple A' en 2012 sous la présidence de Nicolas Sarkozy. Depuis, la dette publique a franchi le seuil symbolique des 110 % du PIB suite à la crise du Covid-19 et aux mesures de soutien 'quoi qu'il en coûte' (Les Échos, 2024).",
+      "resume": "Serge Papin, ministre du Commerce, a prévenu que les consommateurs français devront faire face à une nouvelle augmentation des prix alimentaires dans les mois à venir. Cette déclaration intervient alors que l'Insee confirme une reprise de l'inflation sur les produits frais (+1,3 % en novembre). Le ministre justifie cette tendance par la hausse des coûts de production et la pression sur les marges des distributeurs, tout en appelant à une modération pour ne pas pénaliser le pouvoir d'achat. En parallèle, le Sénat tente de limiter l'impact budgétaire sur les collectivités locales pour préserver les services publics de proximité.",
+      "contexte_historique": "La France a connu une crise inflationniste majeure en 2023 (+15 % sur l'alimentaire) suite au conflit en Ukraine. La loi Egalim 3 (2023) visait à protéger les revenus des agriculteurs face aux distributeurs, mais les tensions sur les prix persistent malgré la stabilisation des coûts de l'énergie (Insee, 2026).",
       "implications": [
-        "Augmentation potentielle du coût de l'emprunt pour l'État français sur les marchés financiers.",
-        "Pression accrue pour des coupes budgétaires drastiques dans les services publics pour rassurer les investisseurs."
+        "Baisse probable de la consommation de viandes coûteuses comme le veau ou l'agneau.",
+        "Pression accrue sur les négociations commerciales annuelles entre industriels et distributeurs."
       ],
       "chronologie": [
         {
+          "date": "2026-11-29",
+          "texte": "Serge Papin confirme la hausse inévitable des prix à la consommation.",
+          "source": "Le Monde"
+        },
+        {
           "date": "2026-11-28",
-          "texte": "S&P annonce le passage de la perspective française à négative.",
-          "source": "Courrier international"
+          "texte": "L'Insee publie les chiffres de l'inflation de novembre montrant une hausse de 1,3 %.",
+          "source": "Le Monde"
         },
         {
-          "date": "2026-11-24",
-          "texte": "Emmanuel Macron évoque le retour d'une « règle d'or » budgétaire constitutionnelle.",
-          "source": "Citoyens.ai"
-        },
-        {
-          "date": "2026-05-31",
-          "texte": "S&P avait déjà dégradé la note de la France de AA à AA-.",
+          "date": "2026-11-28",
+          "texte": "Le Sénat réduit l'effort budgétaire demandé aux collectivités territoriales.",
           "source": "Le Monde"
         }
       ],
       "couvertures": [
         {
-          "source": "Courrier international",
-          "type": "etranger",
-          "angle": "Analyse de la perception de la fragilité économique française par la presse étrangère.",
+          "source": "Le Monde",
+          "type": "mainstream",
+          "angle": "Analyse des conséquences budgétaires et de la stratégie gouvernementale face à l'inflation.",
           "ton": "factuel",
-          "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-note-de-la-france-nvidia-en-chine-macron-contre-le-bresil-et-proces-au-kenya-les-informations-de-la-nuit_290964",
-          "citation_cle": "La perspective négative reflète les risques accrus sur la trajectoire budgétaire.",
+          "url": "https://www.lemonde.fr/economie/article/2026/11/28/le-ministre-du-commerce-serge-papin-juge-inevitable-une-hausse-des-prix-des-produits-alimentaires_6816151_3234.html",
+          "citation_cle": "Le ministre du commerce, Serge Papin, juge « inévitable » une hausse des prix des produits alimentaires.",
           "groupe_media": {
             "nom": "Groupe Le Monde",
             "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
@@ -50,24 +50,29 @@
           }
         },
         {
-          "source": "Ouest-France",
+          "source": "BFM TV",
           "type": "mainstream",
-          "angle": "Focus sur la réaction politique immédiate et le dessin satirique de Chaunu.",
-          "ton": "critique",
-          "url": "https://www.ouest-france.fr/sport/football/entretien-je-suis-bon-avec-le-putter-comme-un-buteur-peter-odemwingie-des-terrains-de-foot-aux-greens-de-golf-5c13a164-e5bb-11f1-afa7-9a0bb82a33d1?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "citation_cle": "Les mauvais chiffres de l’économie française.",
-          "groupe_media": null
+          "angle": "Focus sur l'évolution des habitudes de consommation et le recul de certaines viandes.",
+          "ton": "neutre",
+          "url": "https://rmc.bfmtv.com/conso/alimentation/veau-agneau-lapin-la-consommation-de-ces-viandes-s-effondre-vont-elles-disparaitre-des-rayons-de-supermarches_AN-202611290084.html",
+          "citation_cle": "La forte hausse de consommation de poulet en France a accentué la baisse de celle d'autres viandes.",
+          "groupe_media": {
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
         }
       ],
       "ce_quon_ne_sait_pas": [
-        "Le gouvernement Barnier survivra-t-il au vote du budget en décembre ?",
-        "À quel point les taux d'intérêt vont-ils réellement grimper suite à cette annonce ?"
+        "L'ampleur exacte de la répercussion sur le panier moyen des ménages en 2027.",
+        "L'impact des futures taxes sur le sucre ou les produits transformés en discussion au Parlement."
       ],
       "sources": [
         {
-          "nom": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-note-de-la-france-nvidia-en-chine-macron-contre-le-bresil-et-proces-au-kenya-les-informations-de-la-nuit_290964",
-          "type": "presse",
+          "nom": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/11/28/le-ministre-du-commerce-serge-papin-juge-inevitable-une-hausse-des-prix-des-produits-alimentaires_6816151_3234.html",
+          "type": "journal",
           "groupe_media": {
             "nom": "Groupe Le Monde",
             "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
@@ -76,218 +81,257 @@
           }
         },
         {
-          "nom": "Ouest-France",
-          "url": "https://www.ouest-france.fr/sport/football/entretien-je-suis-bon-avec-le-putter-comme-un-buteur-peter-odemwingie-des-terrains-de-foot-aux-greens-de-golf-5c13a164-e5bb-11f1-afa7-9a0bb82a33d1?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "type": "presse",
-          "groupe_media": null
+          "nom": "BFM TV",
+          "url": "https://rmc.bfmtv.com/conso/alimentation/veau-agneau-lapin-la-consommation-de-ces-viandes-s-effondre-vont-elles-disparaitre-des-rayons-de-supermarches_AN-202611290084.html",
+          "type": "tv",
+          "groupe_media": {
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
         }
       ],
       "premiere_apparition": "2026-11-28"
     },
     {
-      "titre": "Guerre judiciaire ouverte entre OpenAI et Apple sur les secrets industriels",
-      "slug": "openai-apple-guerre-secrets-industriels",
-      "rubrique": "ia",
+      "titre": "Marine Le Pen lance sa campagne présidentielle 2027 auprès de la jeunesse",
+      "slug": "marine-le-pen-campagne-jeunesse-2027",
+      "rubrique": "politique",
       "tldr": [
-        "OpenAI contre-attaque en justice contre Apple pour vol de secrets industriels.",
-        "Le conflit porte sur le débauchage d'ingénieurs et la pression sur les fournisseurs.",
-        "Cette escalade survient alors qu'Apple avait initialement attaqué OpenAI."
+        "Lancement officiel du mouvement 'Jeunesse' du RN à Paris.",
+        "Marine Le Pen promet une exonération d'impôt sur le revenu pour les moins de 30 ans.",
+        "Événement marqué par des heurts avec des militants antifascistes."
       ],
-      "resume": "La rivalité entre OpenAI et Apple prend une tournure judiciaire majeure. OpenAI a déposé une plainte vendredi accusant Apple d'avoir dérobé des secrets industriels et d'avoir exercé des pressions illicites sur des fournisseurs de matériel pour entraver le développement d'OpenAI (The Guardian, 20 Minutes). Cette action est une riposte directe à une attaque initiale d'Apple, qui accusait le créateur de ChatGPT d'avoir débauché ses talents clés pour développer ses propres produits matériels. Le litige se cristallise autour de la course aux objets connectés intégrant l'IA, un marché stratégique où les deux géants s'affrontent désormais frontalement au-delà du simple logiciel (Ouest-France).",
-      "contexte_historique": "Ce type de litige rappelle la guerre des brevets entre Apple et Samsung dans les années 2010. OpenAI, autrefois partenaire privilégié pour l'intégration de ChatGPT dans iOS, devient un concurrent direct d'Apple avec ses ambitions dans le hardware.",
+      "resume": "Marine Le Pen a officiellement lancé son offensive vers l'électorat jeune pour l'élection présidentielle de 2027 lors d'un rassemblement à Paris. Elle a réaffirmé ses mesures phares, notamment l'exonération d'impôt sur le revenu pour les actifs de moins de 30 ans et le prêt à taux zéro pour les familles. La soirée a été perturbée par des manifestations de militants antifascistes en périphérie de l'événement, entraînant des tensions avec les forces de l'ordre. Cette stratégie vise à consolider le socle électoral du Rassemblement national, qui domine déjà les intentions de vote chez les 18-24 ans selon les récents sondages.",
+      "contexte_historique": "Lors de la présidentielle 2022, Marine Le Pen avait recueilli 26 % des voix des 18-24 ans au premier tour, contre 25 % pour Jean-Luc Mélenchon (Ipsos, 2022). Le RN cherche à transformer cette adhésion électorale en une base militante structurée pour 2027.",
       "implications": [
-        "Ralentissement possible de l'innovation si des brevets ou des secrets sont gelés par la justice.",
-        "Redéfinition des alliances dans la Silicon Valley entre les fournisseurs de puces et les développeurs d'IA."
+        "Polarisation accrue du débat politique sur les campus et dans les quartiers.",
+        "Réaction attendue des autres candidats (Attal, Mélenchon) sur les mesures spécifiques aux jeunes."
       ],
       "chronologie": [
         {
+          "date": "2026-11-29",
+          "texte": "Marine Le Pen s'adresse aux jeunes militants à Paris.",
+          "source": "BFM TV"
+        },
+        {
+          "date": "2026-11-29",
+          "texte": "Des militants antifascistes perturbent le lancement du mouvement.",
+          "source": "BFM TV"
+        },
+        {
           "date": "2026-11-28",
-          "texte": "OpenAI dépose sa contre-plainte contre Apple.",
-          "source": "The Guardian"
-        },
-        {
-          "date": "2026-11-24",
-          "texte": "Rumeurs d'accélération du projet de lunettes connectées d'OpenAI.",
-          "source": "HackerNews"
-        },
-        {
-          "date": "2026-11-15",
-          "texte": "Apple engage les premières poursuites pour débauchage abusif.",
-          "source": "Wired"
+          "texte": "Gabriel Attal critique la stratégie d'Édouard Philippe pour 2027.",
+          "source": "20 Minutes"
         }
       ],
       "couvertures": [
         {
-          "source": "The Guardian",
-          "type": "etranger",
-          "angle": "Analyse de la rupture de la relation technologique entre les deux entreprises.",
+          "source": "BFM TV",
+          "type": "mainstream",
+          "angle": "Reportage sur le terrain montrant les propositions pour la jeunesse et les heurts en marge.",
           "ton": "factuel",
-          "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets",
-          "citation_cle": "OpenAI a accusé l'entreprise de voler ses secrets commerciaux et de faire pression sur les fournisseurs de matériel.",
+          "url": "https://www.bfmtv.com/politique/video-presidentielle-2027-la-soiree-de-lancement-du-mouvement-de-jeunesse-de-marine-le-pen-perturbee-par-des-militants-antifascistes_VN-202611290094.html",
+          "citation_cle": "Je ne veux pas vous entendre vous plaindre.",
           "groupe_media": {
-            "nom": "Scott Trust",
-            "proprietaire": "Scott Trust Limited",
-            "type_proprietaire": "fondation",
-            "orientation": "centre-gauche"
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
           }
         },
         {
-          "source": "20 Minutes",
-          "type": "mainstream",
-          "angle": "Focus sur la rivalité commerciale et les enjeux du marché des objets connectés.",
-          "ton": "neutre",
-          "url": "https://www.20minutes.fr/high-tech/4266439-20261128-accusee-apple-vol-secrets-industriels-openai-contre-attaque-justice?at_medium=display&at_campaign=149",
-          "citation_cle": "Apple et OpenAI s’accusent mutuellement de vol de secrets industriels.",
-          "groupe_media": null
+          "source": "Les Décodeurs",
+          "type": "fact-check",
+          "angle": "Analyse sémantique de la contamination des mots de l'extrême droite dans le débat public.",
+          "ton": "critique",
+          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/11/29/comment-les-mots-de-l-extreme-droite-ont-contamine-peu-a-peu-le-reste-de-l-echiquier-politique_6816229_4355770.html",
+          "citation_cle": "Des notions historiquement xénophobes sont de plus en plus régulièrement reprises.",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
         },
         {
-          "source": "Ouest-France",
+          "source": "RFI",
           "type": "mainstream",
-          "angle": "OpenAI, le créateur de ChatGPT et son concurrent Apple s’accusent mutuellement de vol, sur fond de course aux objets connectés",
+          "angle": "France: les «Millionnaires patriotes» veulent peser dans la campagne présidentielle",
           "ton": "factuel",
-          "url": "https://www.ouest-france.fr/high-tech/apple/openai-le-createur-de-chatgpt-et-son-concurrent-apple-saccusent-mutuellement-de-vol-sur-fond-de-course-aux-objets-connectes-d22853e6-eabf-11f1-bb2d-c71dc7920c2a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "citation_cle": "OpenAI, le créateur de ChatGPT, a contre-attaqué vendredi 27 novembre 2026 en justice face à Apple, l’accusant à son tou",
-          "groupe_media": null
+          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261128-france-les-millionnaires-patriotes-veulent-peser-dans-la-campagne-pr%C3%A9sidentielle",
+          "citation_cle": "Un groupe d'héritiers, d'investisseurs et d'entrepreneurs fortunés appelé les « Millionnaires patriotes » a décidé de pr",
+          "groupe_media": {
+            "nom": "France Médias Monde",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
         }
       ],
       "ce_quon_ne_sait_pas": [
-        "Quels secrets spécifiques ont été prétendument volés ?",
-        "L'intégration de ChatGPT dans les iPhone sera-t-elle maintenue malgré le litige ?"
+        "Le coût réel pour les finances publiques de l'exonération d'impôt pour les moins de 30 ans.",
+        "L'issue des procédures judiciaires visant le RN qui pourraient impacter la candidature de Marine Le Pen."
       ],
       "sources": [
         {
-          "nom": "The Guardian",
-          "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets",
-          "type": "presse",
+          "nom": "BFM TV",
+          "url": "https://www.bfmtv.com/politique/video-presidentielle-2027-face-aux-jeunes-du-rn-marine-le-pen-candidate-a-l-election-presidentielle-lance-je-ne-veux-pas-vous-entendre-vous-plaindre_VN-202611290096.html",
+          "type": "tv",
           "groupe_media": {
-            "nom": "Scott Trust",
-            "proprietaire": "Scott Trust Limited",
-            "type_proprietaire": "fondation",
-            "orientation": "centre-gauche"
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
           }
         },
         {
-          "nom": "20 Minutes",
-          "url": "https://www.20minutes.fr/high-tech/4266439-20261128-accusee-apple-vol-secrets-industriels-openai-contre-attaque-justice?at_medium=display&at_campaign=149",
-          "type": "presse",
-          "groupe_media": null
-        },
-        {
-          "nom": "Ouest-France",
-          "url": "https://www.ouest-france.fr/sport/football/entretien-je-suis-bon-avec-le-putter-comme-un-buteur-peter-odemwingie-des-terrains-de-foot-aux-greens-de-golf-5c13a164-e5bb-11f1-afa7-9a0bb82a33d1?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "type": "presse",
-          "groupe_media": null
+          "nom": "Les Décodeurs",
+          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/11/29/comment-les-mots-de-l-extreme-droite-ont-contamine-peu-a-peu-le-reste-de-l-echiquier-politique_6816229_4355770.html",
+          "type": "web",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
         }
       ],
-      "premiere_apparition": "2026-11-27"
+      "premiere_apparition": "2026-11-29"
     },
     {
-      "titre": "Perquisitions au siège du RN : soupçons de fuites confidentielles",
-      "slug": "perquisitions-rn-fuites-ministere-interieur",
-      "rubrique": "politique",
+      "titre": "Huit pays occidentaux exigent des élections en Palestine début 2027",
+      "slug": "elections-palestine-exigence-occident-2027",
+      "rubrique": "international",
       "tldr": [
-        "Le bureau d'Ambroise de Rancourt, ex-directeur de cabinet de Marine Le Pen, a été perquisitionné.",
-        "L'enquête porte sur des transmissions illégales d'informations depuis le ministère de l'Intérieur.",
-        "Cette affaire s'ajoute aux tensions autour de l'éviction récente du préfet Hugues Moutouh."
+        "Appel conjoint de 8 pays européens pour un scrutin au 1er trimestre 2027.",
+        "Divergence avec le calendrier de Mahmoud Abbas (prévu en septembre).",
+        "Tensions persistantes en Cisjordanie avec la mort d'un civil palestinien."
       ],
-      "resume": "La justice enquête sur un système potentiel de fuites d'informations confidentielles entre le ministère de l'Intérieur et le Rassemblement National. Les enquêteurs ont perquisitionné le bureau d'Ambroise de Rancourt au siège du RN ainsi que son domicile. Il est soupçonné d'avoir reçu des documents ou des informations sensibles de la part de fonctionnaires ou de membres de cabinets ministériels (20 Minutes). Cette affaire entre en résonance avec l'éviction brutale du préfet Hugues Moutouh, dont les liens avec le parti d'extrême droite ont été pointés du doigt. Le RN dénonce une « manœuvre politique » à quelques mois de l'élection présidentielle de 2027.",
-      "contexte_historique": "Le principe de neutralité du corps préfectoral et des fonctionnaires est un pilier de la Ve République (Loi de 1983). Les fuites vers un parti d'opposition depuis l'administration centrale sont passibles de poursuites pour violation du secret professionnel et recel.",
+      "resume": "Un groupe de huit pays européens a publié une déclaration commune exhortant l'Autorité palestinienne à organiser des élections législatives et présidentielle dès le premier trimestre 2027. Cette pression diplomatique vise à renouveler la légitimité démocratique des institutions palestiniennes, gelées depuis 2006. Le calendrier proposé est plus serré que celui annoncé par le président Mahmoud Abbas, qui tablait sur septembre 2027. Sur le terrain, la situation reste explosive : un Palestinien de 57 ans a été abattu par l'armée israélienne près de Naplouse, illustrant l'instabilité chronique qui menace la tenue de tout scrutin.",
+      "contexte_historique": "Les dernières élections législatives palestiniennes remontent à 2006, remportées par le Hamas, ce qui avait mené à une rupture politique avec le Fatah. Depuis, le mandat de Mahmoud Abbas (élu en 2005) a été prolongé sans nouveau vote (ONU, Résolution 2334).",
       "implications": [
-        "Fragilisation de la confiance entre l'administration et le pouvoir exécutif.",
-        "Impact potentiel sur la campagne présidentielle de Marine Le Pen si des preuves de collusion sont établies."
+        "Risque de confrontation politique entre le Fatah et les mouvements exigeant un changement immédiat.",
+        "Possibilité d'une médiation internationale pour sécuriser le processus électoral."
       ],
       "chronologie": [
         {
+          "date": "2026-11-29",
+          "texte": "Huit pays européens demandent des élections pour début 2027.",
+          "source": "Al Jazeera"
+        },
+        {
+          "date": "2026-11-29",
+          "texte": "Un Palestinien tué par l'armée israélienne en Cisjordanie occupée.",
+          "source": "Le Monde"
+        },
+        {
           "date": "2026-11-28",
-          "texte": "Perquisition du bureau d'Ambroise de Rancourt au siège du RN.",
-          "source": "20 Minutes"
+          "texte": "MSF confirme la mort de deux employés dans un bombardement à Gaza.",
+          "source": "France 24 FR"
+        }
+      ],
+      "couvertures": [
+        {
+          "source": "Al Jazeera",
+          "type": "etranger",
+          "angle": "Focus sur la pression diplomatique européenne et les enjeux de souveraineté.",
+          "ton": "factuel",
+          "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
+          "citation_cle": "The joint statement urges a vote in the first quarter of 2027.",
+          "groupe_media": {
+            "nom": "Al Jazeera Media Network",
+            "proprietaire": "État du Qatar",
+            "type_proprietaire": "etat",
+            "orientation": "variable"
+          }
         },
         {
-          "date": "2026-11-26",
-          "texte": "Révélations sur l'éviction du préfet Hugues Moutouh.",
-          "source": "Citoyens.ai"
+          "source": "Le Monde",
+          "type": "mainstream",
+          "angle": "Récit des violences en Cisjordanie et impact sur la population civile.",
+          "ton": "neutre",
+          "url": "https://www.lemonde.fr/international/article/2026/11/29/cisjordanie-occupee-l-armee-israelienne-tue-un-palestinien-au-cours-d-un-affrontement-pres-de-naplouse_6816187_3210.html",
+          "citation_cle": "La victime, âgée de 57 ans, a été abattue dans le village de Madama.",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        }
+      ],
+      "ce_quon_ne_sait_pas": [
+        "La position officielle du Hamas concernant ce nouveau calendrier électoral.",
+        "Si Israël autorisera le vote à Jérusalem-Est, point de blocage historique des précédents scrutins."
+      ],
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
+          "type": "journal",
+          "groupe_media": {
+            "nom": "Al Jazeera Media Network",
+            "proprietaire": "État du Qatar",
+            "type_proprietaire": "etat",
+            "orientation": "variable"
+          }
         },
         {
-          "date": "2026-11-25",
-          "texte": "Ouverture d'une information judiciaire pour recel de violation du secret professionnel.",
+          "nom": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/11/29/cisjordanie-occupee-l-armee-israelienne-tue-un-palestinien-au-cours-d-un-affrontement-pres-de-naplouse_6816187_3210.html",
+          "type": "journal",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        }
+      ],
+      "premiere_apparition": "2026-11-29"
+    }
+  ],
+  "sujets_refroidis": [
+    {
+      "titre": "S&P dégrade la perspective de la dette française à « négative »",
+      "slug": "sp-degradation-dette-francaise-2026",
+      "rubrique": "economie",
+      "resume": "L'annonce a été intégrée par les marchés financiers. L'attention se porte désormais sur les débats budgétaires au Sénat pour 2027.",
+      "chronologie": [
+        {
+          "date": "2026-11-28",
+          "texte": "S&P confirme le maintien de la note mais dégrade la perspective.",
           "source": "Le Monde"
         }
       ],
       "couvertures": [
         {
-          "source": "20 Minutes",
-          "type": "mainstream",
-          "angle": "Récit factuel des perquisitions et identification des suspects clés.",
-          "ton": "factuel",
-          "url": "https://www.20minutes.fr/high-tech/4266439-20261128-accusee-apple-vol-secrets-industriels-openai-contre-attaque-justice?at_medium=display&at_campaign=149",
-          "citation_cle": "Ambroise de Rancourt est soupçonné d’avoir reçu des informations du ministère de l’Intérieur.",
-          "groupe_media": null
-        },
-        {
           "source": "Le Monde",
           "type": "mainstream",
-          "angle": "Analyse des liens entre le RN et certains hauts fonctionnaires.",
-          "ton": "critique",
-          "url": "https://www.lemonde.fr/international/article/2026/11/28/au-canada-le-premier-ministre-mark-carney-promet-la-fin-du-sans-abrisme-d-ici-a-dix-ans_6816067_3210.html",
-          "citation_cle": "Une enquête qui interroge la loyauté de l'administration.",
-          "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
+          "angle": "Analyse de la 'France en sursis' face aux agences de notation.",
+          "ton": "factuel",
+          "url": "https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-reduit-de-plusieurs-milliards-d-euros-l-effort-demande-aux-collectivites-locales_6816154_823448.html",
+          "citation_cle": "Le Sénat réduit de plusieurs milliards d’euros l’effort demandé."
         }
       ],
       "ce_quon_ne_sait_pas": [
-        "Quelle est la nature exacte des documents transmis ?",
-        "D'autres hauts fonctionnaires sont-ils impliqués dans ce réseau ?"
+        "L'impact sur les taux d'emprunt à 10 ans lors des prochaines émissions du Trésor."
       ],
       "sources": [
         {
-          "nom": "20 Minutes",
-          "url": "https://www.20minutes.fr/high-tech/4266439-20261128-accusee-apple-vol-secrets-industriels-openai-contre-attaque-justice?at_medium=display&at_campaign=149",
-          "type": "presse",
-          "groupe_media": null
-        },
-        {
           "nom": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/11/28/au-canada-le-premier-ministre-mark-carney-promet-la-fin-du-sans-abrisme-d-ici-a-dix-ans_6816067_3210.html",
-          "type": "presse",
-          "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
+          "url": "https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-reduit-de-plusieurs-milliards-d-euros-l-effort-demande-aux-collectivites-locales_6816154_823448.html",
+          "type": "journal"
         }
       ],
-      "premiere_apparition": "2026-11-26"
-    }
-  ],
-  "sujets_refroidis": [
-    {
-      "titre": "Détection de PFAS dans les laits infantiles",
-      "slug": "pfas-lait-infantile-france",
-      "rubrique": "societe",
-      "resume": "L'alerte sanitaire concernant la présence de polluants éternels dans le lait maternisé reste sous surveillance. Les autorités sanitaires procèdent à des tests complémentaires sur les chaînes de production.",
-      "chronologie": [
-        {
-          "date": "2026-11-26",
-          "texte": "Publication de l'étude révélant des traces de PFAS.",
-          "source": "Reporterre"
-        }
-      ],
-      "couvertures": [],
-      "ce_quon_ne_sait_pas": [
-        "L'origine exacte de la contamination (emballage ou eau de production) ?"
-      ],
-      "sources": [],
-      "derniere_mise_a_jour": "2026-11-28",
-      "statut": "En attente des résultats des analyses de l'ANSES."
+      "derniere_mise_a_jour": "2026-11-29",
+      "statut": "Le sujet bascule dans le suivi technique des débats budgétaires."
     }
   ],
   "meta": {
-    "nb_articles_analyses": 661,
+    "nb_articles_analyses": 553,
     "modele": "gemini/gemini-3-flash-preview",
     "version_pipeline": "3.0.0"
   }
