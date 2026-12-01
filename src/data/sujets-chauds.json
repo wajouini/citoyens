@@ -1,36 +1,143 @@
 {
-  "date": "2026-11-30",
-  "genere_a": "2026-11-30T05:35:04.976Z",
+  "date": "2026-12-01",
+  "genere_a": "2026-12-01T05:35:39.166Z",
   "sujets_actifs": [
     {
-      "titre": "Législatives en Espagne : Victoire de la droite et percée historique de l'extrême droite",
-      "slug": "legislatives-espagne-2026-victoire-droite-vox",
-      "rubrique": "international",
+      "titre": "Nicolas Sarkozy condamné en appel à 5 ans de prison ferme dans l'affaire libyenne",
+      "slug": "sarkozy-condamnation-appel-financement-libyen",
+      "rubrique": "justice",
       "tldr": [
-        "Le Parti Populaire (PP) et Vox obtiennent la majorité absolue avec 176 sièges.",
-        "Le Premier ministre socialiste Pedro Sánchez reconnaît sa défaite après 8 ans au pouvoir.",
-        "Vox pourrait entrer au gouvernement national pour la première fois depuis la fin du franquisme."
+        "Condamnation confirmée à 5 ans de prison ferme pour association de malfaiteurs.",
+        "La cour souligne une 'extrême gravité des faits' inédite sous la Ve République.",
+        "Nouveau procès prévu en 2027 concernant des soupçons de subornation de témoin."
       ],
-      "resume": "Les élections législatives anticipées du 29 novembre 2026 marquent un tournant historique pour l'Espagne avec le basculement vers une majorité de droite. Le Parti Populaire d'Alberto Núñez Feijóo arrive en tête et, allié à la formation d'extrême droite Vox dirigée par Santiago Abascal, dépasse le seuil de la majorité absolue (La Croix, BFM TV). Pedro Sánchez, qui espérait un sursaut des forces de gauche, a admis une « nuit triste » pour le pays alors que le bloc progressiste s'effondre (Sud-Ouest). Cette victoire est scrutée de près par l'Union européenne, car elle pourrait intégrer des ministres d'extrême droite dans la quatrième économie de la zone euro, une première depuis le retour à la démocratie en 1975 (Al Jazeera, Politico EU).",
-      "contexte_historique": "Depuis la mort de Franco en 1975, l'Espagne a alterné entre le PSOE (gauche) et le PP (droite). La montée de Vox en 2018 a brisé le bipartisme traditionnel, suivant une tendance européenne observée en Italie avec Meloni en 2022 et aux Pays-Bas avec Wilders en 2023 (Courrier International).",
+      "resume": "La cour d'appel de Paris a confirmé la condamnation de l'ancien président Nicolas Sarkozy à cinq ans de prison ferme pour « association de malfaiteurs » dans le cadre du financement libyen de sa campagne de 2007. Les magistrats ont fustigé un pacte de corruption avec le régime de Mouammar Kadhafi, qualifiant les faits d'une gravité exceptionnelle pour un chef d'État (Le Monde). Si la défense conteste l'absence de preuves matérielles directes des flux financiers, la justice s'appuie sur un faisceau d'indices graves et concordants (Le Figaro). Cette décision marque un tournant judiciaire historique, bien que l'ancien président dispose encore de recours en cassation.",
+      "contexte_historique": "C'est la première fois sous la Ve République qu'un ancien président est condamné pour association de malfaiteurs. Ce dossier fait suite à l'affaire Bygmalion et à l'affaire des 'écoutes', où Nicolas Sarkozy avait déjà reçu des condamnations pénales (Le Monde). Internationalement, cela rappelle les poursuites contre d'anciens dirigeants pour corruption, comme au Brésil ou en Italie, renforçant le principe de responsabilité pénale des chefs d'État.",
       "implications": [
-        "Remise en cause probable des lois sur la mémoire démocratique et des réformes sociales de l'ère Sánchez.",
-        "Changement de posture diplomatique de l'Espagne au sein du Conseil européen sur les questions d'immigration et de climat."
+        "Affaiblissement durable de l'influence politique de Nicolas Sarkozy sur la droite française.",
+        "Risque accru pour les 11 autres prévenus, dont Carla Bruni, dans le volet connexe de subornation de témoin prévu pour 2027."
       ],
       "chronologie": [
         {
           "date": "2026-11-30",
-          "texte": "Dépouillement de 99% des voix confirmant la majorité absolue pour le bloc PP-Vox.",
-          "source": "BFM TV"
+          "texte": "La cour d'appel de Paris rend son délibéré et confirme la peine de 5 ans ferme.",
+          "source": "Le Monde"
         },
         {
-          "date": "2026-11-29",
-          "texte": "Tenue du scrutin anticipé provoqué par Pedro Sánchez.",
+          "date": "2025-00-00",
+          "texte": "Ouverture du procès en appel après une première condamnation en instance.",
+          "source": "Le Figaro"
+        },
+        {
+          "date": "2013-00-00",
+          "texte": "Ouverture de l'information judiciaire suite aux révélations de Mediapart.",
           "source": "franceinfo"
+        }
+      ],
+      "couvertures": [
+        {
+          "source": "Le Monde",
+          "type": "mainstream",
+          "angle": "Focus sur la sévérité inédite des motivations de la cour d'appel.",
+          "ton": "factuel",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/01/proces-en-appel-du-financement-libyen-de-la-campagne-de-nicolas-sarkozy-une-extreme-gravite-des-faits-uniques-dans-l-histoire-de-la-v-republique_6816984_3224.html",
+          "citation_cle": "Une extrême gravité des faits, uniques dans l’histoire de la Vᵉ République.",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
         },
         {
-          "date": "2026-11-29",
-          "texte": "Marine Le Pen et Jordan Bardella saluent une « vague patriote » en Europe.",
+          "source": "Le Figaro",
+          "type": "mainstream",
+          "angle": "Analyse critique de la 'logique judiciaire' en l'absence de preuves matérielles de remise de fonds.",
+          "ton": "critique",
+          "url": "https://www.lefigaro.fr/vox/politique/l-editorial-d-yves-threard-condamnation-de-nicolas-sarkozy-l-etrange-logique-judiciaire-20261130",
+          "citation_cle": "Peut-on être condamné pour avoir participé à la préparation d’infractions qui n’existent pas ?",
+          "groupe_media": null
+        },
+        {
+          "source": "France 24 FR",
+          "type": "mainstream",
+          "angle": "Sarkozy en appel : 5 ans ferme, mais toujours libre. Pourquoi ?",
+          "ton": "factuel",
+          "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261130-sarkozy-en-appel-5-ans-ferme-mais-toujours-libre-pourquoi",
+          "citation_cle": "La Cour d’appel de Paris a rendu ses décisions dans l’affaire libyenne. Nicolas Sarkozy a été condamné à cinq ans de pri",
+          "groupe_media": {
+            "nom": "France Médias Monde",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "ce_quon_ne_sait_pas": [
+        "L'ancien président effectuera-t-il réellement une partie de sa peine en détention ou sous aménagement ?",
+        "Quel sera l'impact de cette condamnation sur le pourvoi en cassation déjà annoncé par la défense ?"
+      ],
+      "sources": [
+        {
+          "nom": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/01/proces-en-appel-du-financement-libyen-de-la-campagne-de-nicolas-sarkozy-une-extreme-gravite-des-faits-uniques-dans-l-histoire-de-la-v-republique_6816984_3224.html",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        },
+        {
+          "nom": "Le Figaro",
+          "url": "https://www.lefigaro.fr/vox/politique/l-editorial-d-yves-threard-condamnation-de-nicolas-sarkozy-l-etrange-logique-judiciaire-20261130",
+          "type": "mainstream",
+          "groupe_media": null
+        },
+        {
+          "nom": "franceinfo",
+          "url": "https://www.franceinfo.fr/politique/jordan-bardella/propos-antisemites-attribues-a-jordan-bardella/jordan-bardella-continue-de-contester-formellement-les-accusations-de-mediapart-sur-des-ecrits-antisemites-et-assure-n-avoir-jamais-doute-de-sa-strategie-de-defense_8307975.html#xtor=RSS-3-[lestitres]",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "France Télévisions",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "premiere_apparition": "2026-11-29"
+    },
+    {
+      "titre": "Le Canada victime d'une vague de cyberattaques sophistiquées assistées par IA",
+      "slug": "canada-cyberattaques-ia-exportations-militaires",
+      "rubrique": "tech",
+      "tldr": [
+        "Le portail des licences d'exportation d'armes visé par des entités malveillantes.",
+        "Utilisation massive de l'IA pour automatiser et sophistiquer les intrusions.",
+        "Alerte mondiale sur l'émergence de menaces cybernétiques de nouvelle génération."
+      ],
+      "resume": "Le gouvernement canadien a révélé avoir subi plusieurs cyberattaques d'envergure ces dernières semaines, ciblant notamment le système de gestion des exportations militaires (Le Figaro). La particularité de ces assauts réside dans l'utilisation documentée de l'intelligence artificielle pour contourner les protocoles de sécurité classiques (BFM TV). Ottawa n'a pas encore officiellement attribué ces attaques à un État, mais souligne une augmentation spectaculaire de la fréquence et de la complexité des tentatives d'intrusion depuis le début de l'année (Al Jazeera). Certains services publics en ligne pourraient être temporairement suspendus pour maintenance préventive.",
+      "contexte_historique": "En 2024, plusieurs rapports de cybersécurité (CrowdStrike, Microsoft) avaient déjà prédit que l'IA générative abaisserait la barrière à l'entrée pour les hackers. Le Canada, membre des 'Five Eyes', est une cible stratégique récurrente pour l'espionnage industriel et militaire, à l'instar de l'attaque subie par son département des Affaires mondiales en 2022.",
+      "implications": [
+        "Nécessité pour les États de mettre à jour leurs infrastructures de défense avec des systèmes de détection eux-mêmes basés sur l'IA.",
+        "Risque de fuites de données sensibles concernant les contrats d'armement internationaux."
+      ],
+      "chronologie": [
+        {
+          "date": "2026-12-01",
+          "texte": "La ministre des Affaires étrangères confirme l'usage de l'IA dans les attaques.",
+          "source": "Le Monde"
+        },
+        {
+          "date": "2026-11-30",
+          "texte": "Suspension temporaire du portail de contrôle des exportations d'armes.",
+          "source": "Al Jazeera"
+        },
+        {
+          "date": "2026-11-15",
+          "texte": "Détection des premières activités suspectes sur les réseaux fédéraux.",
           "source": "The Guardian"
         }
       ],
@@ -38,10 +145,10 @@
         {
           "source": "Le Monde",
           "type": "mainstream",
-          "angle": "Analyse de la fin de l'ère Sánchez et de la normalisation de l'extrême droite au pouvoir.",
-          "ton": "factuel",
-          "url": "https://www.lemonde.fr/international/article/2026/11/30/en-espagne-la-victoire-des-conservateurs-aux-legislatives-ouvre-les-portes-du-pouvoir-au-parti-d-extreme-droite-vox_6816590_3210.html",
-          "citation_cle": "Le Parti populaire d’Alberto Nuñez Feijoo dispose, avec le soutien de Vox, d’une majorité claire.",
+          "angle": "Focus sur la vulnérabilité des systèmes régaliens face à l'IA.",
+          "ton": "alarmiste",
+          "url": "https://www.lemonde.fr/international/article/2026/12/01/au-canada-le-gouvernement-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia_6816979_3210.html",
+          "citation_cle": "Une 'faille de cybersécurité' portant atteinte au portail de contrôle des licences d’exportations d’armes.",
           "groupe_media": {
             "nom": "Groupe Le Monde",
             "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
@@ -52,59 +159,38 @@
         {
           "source": "Al Jazeera",
           "type": "etranger",
-          "angle": "Focus sur l'impact européen de l'arrivée de Vox au gouvernement pour la première fois en 51 ans.",
-          "ton": "neutre",
-          "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power?traffic_source=rss",
-          "citation_cle": "The far-right party could enter national government for the first time since Spain returned to democracy.",
+          "angle": "Analyse de la menace globale et de l'indisponibilité des services publics.",
+          "ton": "factuel",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss",
+          "citation_cle": "Canada says some websites may go offline after detecting AI enabled cyber attack.",
           "groupe_media": {
             "nom": "Al Jazeera Media Network",
             "proprietaire": "État du Qatar",
             "type_proprietaire": "etat",
             "orientation": "variable"
           }
-        },
-        {
-          "source": "La Croix",
-          "type": "mainstream",
-          "angle": "Législatives en Espagne : Pedro Sanchez battu, la droite et l’extrême droite ont la majorité absolue",
-          "ton": "factuel",
-          "url": "https://www.la-croix.com/espagne-sanchez-dos-au-mur-droite-et-extreme-droite-aux-portes-du-pouvoir-20261128",
-          "citation_cle": "En Espagne, les élections du dimanche 29 novembre ont tourné à la déroute pour le premier ministre sortant Pedro Sanchez",
-          "groupe_media": null
         }
       ],
       "ce_quon_ne_sait_pas": [
-        "Quelle sera la répartition exacte des ministères entre le PP et Vox ?",
-        "Comment les partis indépendantistes catalans et basques réagiront-ils à un gouvernement centraliste dur ?"
+        "Quels acteurs étatiques ou groupes de hackers sont derrière ces opérations ?",
+        "Des données classifiées sur les exportations d'armes ont-elles été effectivement exfiltrées ?"
       ],
       "sources": [
         {
-          "nom": "La Croix",
-          "url": "https://www.la-croix.com/espagne-sanchez-dos-au-mur-droite-et-extreme-droite-aux-portes-du-pouvoir-20261128",
-          "type": "mainstream",
-          "groupe_media": null
-        },
-        {
-          "nom": "BFM TV",
-          "url": "https://www.bfmtv.com/international/europe/espagne/legislatives-anticipees-en-espagne-l-extreme-droite-realise-son-meilleur-resultat-et-permet-a-la-droite-d-obtenir-la-majorite-absolue_AD-202611300086.html",
+          "nom": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/01/au-canada-le-gouvernement-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia_6816979_3210.html",
           "type": "mainstream",
           "groupe_media": {
-            "nom": "CMA CGM",
-            "proprietaire": "Rodolphe Saadé",
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
             "type_proprietaire": "milliardaire",
             "orientation": "centre-droit"
           }
-        },
-        {
-          "nom": "Sud-Ouest",
-          "url": "https://www.sudouest.fr/international/europe/espagne/legislatives-en-espagne-une-nuit-triste-pour-notre-pays-selon-pedro-sanchez-la-droite-et-l-extreme-droite-obtiennent-la-majorite-absolue-31727347.php",
-          "type": "mainstream",
-          "groupe_media": null
         },
         {
           "nom": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power?traffic_source=rss",
-          "type": "etranger",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss",
+          "type": "mainstream",
           "groupe_media": {
             "nom": "Al Jazeera Media Network",
             "proprietaire": "État du Qatar",
@@ -113,153 +199,76 @@
           }
         },
         {
-          "nom": "Politico EU",
-          "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/spain-shifts-to-the-right-what-does-that-mean-for-europe/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "type": "etranger"
+          "nom": "BFM TV",
+          "url": "https://www.bfmtv.com/tech/le-gouvernement-canadien-affirme-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia_AN-202612010109.html",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        },
+        {
+          "nom": "Le Figaro",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/le-gouvernement-canadien-affirme-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia-20261201",
+          "type": "mainstream"
         }
       ],
-      "premiere_apparition": "2026-11-29"
+      "premiere_apparition": "2026-12-01"
     },
     {
-      "titre": "Financement libyen : Décision imminente pour Nicolas Sarkozy en appel",
-      "slug": "proces-sarkozy-financement-libyen-verdict-appel",
-      "rubrique": "justice",
+      "titre": "Échec du 'dîner de l'union' : la droite et le centre incapables de se départager pour 2027",
+      "slug": "echec-diner-larcher-droite-centre-2027",
+      "rubrique": "politique",
       "tldr": [
-        "La cour d'appel de Paris rend son verdict ce lundi 30 novembre.",
-        "Sept ans de prison ont été requis contre l'ancien président.",
-        "Sarkozy conteste toute « association de malfaiteurs » dans cette affaire."
+        "Gérard Larcher échoue à faire accepter un mode de désignation unique.",
+        "Tensions persistantes entre Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau.",
+        "Le spectre d'une multiplication des candidatures menace le camp présidentiel et LR."
       ],
-      "resume": "Après des années d'instruction et un procès en appel tendu, Nicolas Sarkozy attend ce lundi la décision de la cour d'appel de Paris concernant les soupçons de financement libyen de sa campagne de 2007 (BFM TV). L'enjeu est critique : le parquet a requis une peine de sept ans de prison (20 Minutes). L'ancien chef de l'État, déjà condamné dans les affaires « Bismuth » et « Bygmalion », joue ici sa survie politique et son influence au sein de la droite française, alors que la campagne pour 2027 s'accélère (La Croix). Les juges doivent déterminer si des fonds du régime de Mouammar Kadhafi ont effectivement irrigué sa campagne victorieuse.",
-      "contexte_historique": "L'affaire a débuté en 2012 avec les révélations de Mediapart. En 2021, Nicolas Sarkozy est devenu le premier ancien président de la Ve République condamné à de la prison ferme pour corruption dans l'affaire des écoutes (Le Monde).",
+      "resume": "La tentative de médiation menée par Gérard Larcher s'est soldée par un échec lundi soir. Les quatre principaux prétendants de la droite et du centre n'ont pas réussi à s'accorder sur un mécanisme de départage (primaire ou sondages) pour la présidentielle de 2027 (Sud-Ouest). Si David Lisnard gagne en visibilité médiatique, notamment à l'international (Courrier international), Édouard Philippe et Gabriel Attal campent sur leurs positions respectives, empêchant toute stratégie d'union (BFM TV). Le président du Sénat a publiquement admis que les 'divergences demeurent', laissant le bloc central sans leadership clair à 18 mois de l'échéance.",
+      "contexte_historique": "Cette situation rappelle les divisions de la droite en 1995 entre Balladur et Chirac, ou plus récemment l'échec de la primaire ouverte de 2016 qui avait abouti à l'élimination de tous les favoris. La disparition d'un chef naturel depuis 2012 chez LR et l'effritement de la discipline de groupe dans la majorité sortante aggravent le morcellement.",
       "implications": [
-        "Un retour en détention ou une surveillance électronique si la condamnation est confirmée.",
-        "Une déstabilisation potentielle des négociations à droite pour la présidentielle 2027."
+        "Risque élevé d'élimination du bloc central dès le premier tour en 2027 face au RN et à une gauche potentiellement unie.",
+        "Accélération des stratégies individuelles de 'cavalier seul' pour chaque candidat."
       ],
       "chronologie": [
         {
           "date": "2026-11-30",
-          "texte": "Délibéré attendu de la cour d'appel de Paris.",
-          "source": "BFM TV"
-        },
-        {
-          "date": "2025-09-15",
-          "texte": "Début du procès en appel après une première condamnation en 2024.",
+          "texte": "Dîner à la présidence du Sénat conclu par un constat de désaccord.",
           "source": "20 Minutes"
         },
         {
-          "date": "2013-04-19",
-          "texte": "Ouverture de l'information judiciaire pour corruption et trafic d'influence.",
-          "source": "La Croix"
-        }
-      ],
-      "couvertures": [
-        {
-          "source": "20 Minutes",
-          "type": "mainstream",
-          "angle": "Focus sur les risques judiciaires directs (prison ferme) encourus par l'ancien président.",
-          "ton": "factuel",
-          "url": "https://www.20minutes.fr/justice/4266315-20261130-chien-museliere-insultes-menaces-omar-sy-devant-justice-lundi-altercation-gare-lyon?at_medium=display&at_campaign=149",
-          "citation_cle": "Sept ans de prison ont été requis contre Nicolas Sarkozy.",
-          "groupe_media": null
+          "date": "2026-11-15",
+          "texte": "David Lisnard officialise ses ambitions et sa volonté de rupture libérale.",
+          "source": "Courrier international"
         },
         {
-          "source": "La Croix",
-          "type": "mainstream",
-          "angle": "Analyse de l'influence déclinante mais persistante de Sarkozy sur la droite française.",
-          "ton": "neutre",
-          "url": "https://www.la-croix.com/politique/nicolas-sarkozy-une-influence-politique-en-sursis-20261129",
-          "citation_cle": "Une influence politique en sursis.",
-          "groupe_media": null
-        },
-        {
-          "source": "BFM TV",
-          "type": "mainstream",
-          "angle": "Procès en appel du financement libyen de la campagne de Nicolas Sarkozy: le verdict attendu ce lundi",
-          "ton": "factuel",
-          "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-proces-en-appel-du-financement-libyen-de-la-campagne-de-nicolas-sarkozy-le-verdict-attendu-ce-lundi_VN-202611300085.html",
-          "citation_cle": "L'ancien président de la République, qui avait passé vingt jours en détention à l'automne 2025, avait fait appel de sa c",
-          "groupe_media": {
-            "nom": "CMA CGM",
-            "proprietaire": "Rodolphe Saadé",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        }
-      ],
-      "ce_quon_ne_sait_pas": [
-        "La cour suivra-t-elle les réquisitions particulièrement lourdes du parquet ?",
-        "Quels seront les recours possibles en cas de nouvelle condamnation (pourvoi en cassation) ?"
-      ],
-      "sources": [
-        {
-          "nom": "BFM TV",
-          "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-proces-en-appel-du-financement-libyen-de-la-campagne-de-nicolas-sarkozy-le-verdict-attendu-ce-lundi_VN-202611300085.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "CMA CGM",
-            "proprietaire": "Rodolphe Saadé",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        },
-        {
-          "nom": "20 Minutes",
-          "url": "https://www.20minutes.fr/justice/4266315-20261130-chien-museliere-insultes-menaces-omar-sy-devant-justice-lundi-altercation-gare-lyon?at_medium=display&at_campaign=149",
-          "type": "mainstream",
-          "groupe_media": null
-        },
-        {
-          "nom": "La Croix",
-          "url": "https://www.la-croix.com/politique/nicolas-sarkozy-une-influence-politique-en-sursis-20261129",
-          "type": "mainstream",
-          "groupe_media": null
-        }
-      ],
-      "premiere_apparition": "2026-11-29"
-    },
-    {
-      "titre": "Présidentielle 2027 : David Lisnard s'impose comme le troisième homme à droite",
-      "slug": "david-lisnard-sondage-presidentielle-2027",
-      "rubrique": "politique",
-      "tldr": [
-        "David Lisnard atteint 18% d'intentions de vote dans un nouveau sondage.",
-        "Il dépasse Édouard Philippe auprès de l'électorat conservateur.",
-        "Une réunion cruciale se tient ce lundi pour définir le mode de départage à droite."
-      ],
-      "resume": "Le maire de Cannes, David Lisnard, bouscule la hiérarchie à droite pour 2027. Selon un sondage exclusif de Cluster 17 pour Politico, il capterait 18% des voix s'il était le candidat unique de la droite, dépassant Édouard Philippe et mordant sur l'électorat du RN (Politico EU). Ce lundi soir, une réunion sous l'égide de Gérard Larcher réunit Lisnard, Philippe, Attal et Retailleau pour tenter de sauver l'unité de la droite et du centre (BFM TV). L'ascension de Lisnard, perçu comme un profil « libéral-conservateur » authentique, complique la stratégie des anciens Premiers ministres d'Emmanuel Macron (Ouest-France).",
-      "contexte_historique": "La droite française (LR) peine à s'unifier depuis l'échec de Valérie Pécresse en 2022 (4,8%). David Lisnard, président de l'Association des maires de France, mise sur un ancrage territorial fort, rappelant la stratégie de Jacques Chirac en 1995 (Politico EU).",
-      "implications": [
-        "Risque d'éclatement définitif entre la droite « macron-compatible » et la droite indépendante.",
-        "Pression accrue sur Édouard Philippe pour clarifier son positionnement à droite."
-      ],
-      "chronologie": [
-        {
-          "date": "2026-11-30",
-          "texte": "Dîner de médiation organisé par Gérard Larcher au Palais du Luxembourg.",
+          "date": "2026-10-00",
+          "texte": "Gérard Larcher lance son initiative de 'départage amiable'.",
           "source": "BFM TV"
-        },
-        {
-          "date": "2026-11-30",
-          "texte": "Publication du sondage plaçant Lisnard en troisième position nationale.",
-          "source": "Politico EU"
-        },
-        {
-          "date": "2026-11-09",
-          "texte": "Teddy Riner surprend la classe politique en annonçant sa propre candidature.",
-          "source": "Ouest-France"
         }
       ],
       "couvertures": [
         {
-          "source": "Politico EU",
+          "source": "Sud-Ouest",
+          "type": "mainstream",
+          "angle": "Récit d'une impasse stratégique entre les quatre ténors.",
+          "ton": "neutre",
+          "url": "https://www.sudouest.fr/ile-de-france/paris/presidentielle-2027-les-divergences-demeurent-entre-attal-lisnard-philippe-et-retailleau-selon-larcher-qui-les-a-reunis-lundi-31737662.php",
+          "citation_cle": "À ce stade, les divergences demeurent.",
+          "groupe_media": null
+        },
+        {
+          "source": "Courrier international",
           "type": "etranger",
-          "angle": "Analyse chiffrée de la percée de Lisnard qui menace le monopole d'Édouard Philippe.",
-          "ton": "factuel",
-          "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/spain-shifts-to-the-right-what-does-that-mean-for-europe/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "citation_cle": "Le maire de Cannes confirme sa percée automnale et semble mordre sur l'électorat RN.",
+          "angle": "Analyse de la montée en puissance de David Lisnard, perçu comme un 'Javier Milei français'.",
+          "ton": "neutre",
+          "url": "https://www.courrierinternational.com/article/vu-de-suisse-david-lisnard-le-libertaire-de-la-cote-d-azur-qui-s-impose-dans-la-course-a-l-elysee_290516",
+          "citation_cle": "David Lisnard, le libéral aux airs de Javier Milei.",
           "groupe_media": {
-            "nom": "Axel Springer / KKR",
-            "proprietaire": "KKR (fonds d'investissement), Mathias Döpfner",
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
             "type_proprietaire": "milliardaire",
             "orientation": "centre-droit"
           }
@@ -267,46 +276,32 @@
         {
           "source": "BFM TV",
           "type": "mainstream",
-          "angle": "Focus sur les coulisses politiques de la réunion chez Gérard Larcher.",
-          "ton": "neutre",
-          "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-presidentielle-edouard-philippe-gabriel-attal-bruno-retailleau-et-david-lisnard-reunis-ce-lundi-pour-un-diner-autour-de-gerard-larcher-afin-de-trancher-pour-un-mode-de-departage_VN-202611300089.html",
-          "citation_cle": "La réunion de la dernière chance avant d'acter la mort de la primaire ?",
+          "angle": "Échec du dîner de la dernière chance entre les quatre prétendants à l'Élysée du centre et de la droite autour de Gérard Larcher",
+          "ton": "factuel",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-echec-du-diner-de-la-derniere-chance-entre-les-quatre-pretendants-a-l-elysee-du-centre-et-de-la-droite-autour-de-gerard-larcher_VN-202612010103.html",
+          "citation_cle": "La réunion ce lundi 30 novembre autour de Gérard Larcher, réunissant les quatre prétendants à l'Élysée du centre et de l",
           "groupe_media": {
             "nom": "CMA CGM",
             "proprietaire": "Rodolphe Saadé",
             "type_proprietaire": "milliardaire",
             "orientation": "centre-droit"
           }
-        },
-        {
-          "source": "Le Figaro",
-          "type": "mainstream",
-          "angle": "Présidentielle 2027 : «Je ne suis ni de droite ni de gauche», Teddy Riner livre sa première interview en tant que candidat",
-          "ton": "factuel",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-des-militants-antifascistes-perturbent-la-soiree-de-lancement-du-mouvement-de-jeunesse-de-marine-le-pen-20261129",
-          "citation_cle": "Le judoka, qui a annoncé être candidat à l’élection présidentielle de 2027 le 9 novembre 2026, était l’invité de Laurent",
-          "groupe_media": null
         }
       ],
       "ce_quon_ne_sait_pas": [
-        "Lisnard maintiendra-t-il sa dynamique sans le soutien officiel d'un grand appareil partisan ?",
-        "Un accord de désistement mutuel est-il réellement possible entre des personnalités aux ambitions si marquées ?"
+        "Emmanuel Macron interviendra-t-il pour imposer un successeur ou laissera-t-il la compétition ouverte ?",
+        "Une primaire de la droite et du centre est-elle encore techniquement possible sans accord politique ?"
       ],
       "sources": [
         {
-          "nom": "Politico EU",
-          "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/spain-shifts-to-the-right-what-does-that-mean-for-europe/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Axel Springer / KKR",
-            "proprietaire": "KKR (fonds d'investissement), Mathias Döpfner",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
+          "nom": "Sud-Ouest",
+          "url": "https://www.sudouest.fr/ile-de-france/paris/presidentielle-2027-les-divergences-demeurent-entre-attal-lisnard-philippe-et-retailleau-selon-larcher-qui-les-a-reunis-lundi-31737662.php",
+          "type": "mainstream",
+          "groupe_media": null
         },
         {
           "nom": "BFM TV",
-          "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-presidentielle-edouard-philippe-gabriel-attal-bruno-retailleau-et-david-lisnard-reunis-ce-lundi-pour-un-diner-autour-de-gerard-larcher-afin-de-trancher-pour-un-mode-de-departage_VN-202611300089.html",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-echec-du-diner-de-la-derniere-chance-entre-les-quatre-pretendants-a-l-elysee-du-centre-et-de-la-droite-autour-de-gerard-larcher_VN-202612010103.html",
           "type": "mainstream",
           "groupe_media": {
             "nom": "CMA CGM",
@@ -316,10 +311,15 @@
           }
         },
         {
-          "nom": "Ouest-France",
-          "url": "https://www.ouest-france.fr/europe/espagne/portrait-qui-est-alberto-nunez-feijoo-le-leader-de-la-droite-espagnole-qui-a-remporte-les-elections-legislatives-ce0b98f6-ea45-11f1-9369-66ef1b7e4135?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "type": "mainstream",
-          "groupe_media": null
+          "nom": "Courrier international",
+          "url": "https://www.courrierinternational.com/article/vu-de-suisse-david-lisnard-le-libertaire-de-la-cote-d-azur-qui-s-impose-dans-la-course-a-l-elysee_290516",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
         }
       ],
       "premiere_apparition": "2026-11-30"
@@ -327,43 +327,53 @@
   ],
   "sujets_refroidis": [
     {
-      "titre": "Hausse des prix alimentaires annoncée par Serge Papin",
-      "slug": "serge-papin-hausse-prix-alimentaires",
-      "rubrique": "economie",
-      "resume": "L'annonce d'une hausse inévitable des prix par le ministre Papin est désormais intégrée par les marchés. L'attention se porte maintenant sur les négociations commerciales de décembre.",
+      "titre": "Législatives en Espagne : Victoire de la droite et percée de Vox",
+      "slug": "espagne-elections-législatives-vox",
+      "rubrique": "international",
+      "resume": "Le scrutin a confirmé le basculement à droite. Pedro Sánchez a démissionné de la tête du Parti Socialiste, ouvrant la voie à une coalition entre le Parti Populaire (PP) et l'extrême droite de Vox. Les négociations pour la formation du gouvernement commencent (NYT World, The Guardian).",
       "chronologie": [
         {
           "date": "2026-11-29",
-          "texte": "Le ministre confirme que l'inflation alimentaire restera structurelle.",
-          "source": "BFM TV"
+          "texte": "Victoire de la droite aux législatives espagnoles.",
+          "source": "Le Monde"
+        },
+        {
+          "date": "2026-11-30",
+          "texte": "Démission de Pedro Sánchez de la direction du PSOE.",
+          "source": "NYT World"
         }
       ],
       "couvertures": [
         {
-          "source": "BFM TV",
-          "type": "mainstream",
-          "angle": "Impact sur le pouvoir d'achat des ménages.",
-          "ton": "alarmiste",
-          "url": "https://www.bfmtv.com/economie/le-ministre-serge-papin-annonce-une-hausse-inevitable-des-prix-alimentaires_AD-202611290001.html",
-          "citation_cle": "Une hausse inévitable."
+          "source": "The Guardian",
+          "type": "etranger",
+          "angle": "Analyse du programme radical de Vox (déportations massives, priorité nationale).",
+          "ton": "critique",
+          "url": "https://www.theguardian.com/world/2026/dec/01/mass-deportations-priority-for-spaniards-vox-pp-spain-election",
+          "citation_cle": "Mass deportations and priority for Spaniards: what far-right Vox wants to do in power."
         }
       ],
       "ce_quon_ne_sait_pas": [
-        "L'ampleur exacte de la répercussion sur les produits de première nécessité."
+        "Quelle sera la part réelle de ministres Vox dans le futur gouvernement d'Alberto Núñez Feijóo ?"
       ],
       "sources": [
         {
-          "nom": "BFM TV",
-          "url": "https://www.bfmtv.com/economie/le-ministre-serge-papin-annonce-une-hausse-inevitable-des-prix-alimentaires_AD-202611290001.html",
-          "type": "mainstream"
+          "nom": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/01/mass-deportations-priority-for-spaniards-vox-pp-spain-election",
+          "type": "etranger"
+        },
+        {
+          "nom": "NYT World",
+          "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+          "type": "etranger"
         }
       ],
-      "derniere_mise_a_jour": "2026-11-30",
-      "statut": "Le sujet bascule vers une analyse technique des coûts de production agricoles."
+      "derniere_mise_a_jour": "2026-12-01",
+      "statut": "Le sujet passe en phase de négociations parlementaires pour la coalition."
     }
   ],
   "meta": {
-    "nb_articles_analyses": 543,
+    "nb_articles_analyses": 728,
     "modele": "gemini/gemini-3-flash-preview",
     "version_pipeline": "3.0.0"
   }

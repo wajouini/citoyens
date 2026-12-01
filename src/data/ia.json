@@ -1,16 +1,22 @@
 {
-  "date": "2026-11-30",
-  "genere_a": "2026-11-30T05:34:36.685Z",
+  "date": "2026-12-01",
+  "genere_a": "2026-12-01T05:35:13.186Z",
   "faits_ia": [
     {
-      "titre": "L'armée française accélère son intégration de l'IA et des drones",
-      "sous_section": "societe",
-      "resume": "Le chef d'état-major de l'armée de Terre a défini le défi technologique comme une priorité absolue. D'ici fin 2026, l'armée française prévoit de disposer de 14 000 drones, contre 4 000 en début d'année, tout en tâtonnant encore sur l'intégration doctrinale de l'IA.",
-      "pourquoi_ca_compte": "Cette mutation vers une 'armée robotisée' pose des questions éthiques majeures sur l'autonomie des systèmes d'armes et la souveraineté technologique de la France face à de nouveaux concurrents comme l'Inde ou le Maroc.",
+      "titre": "Le gouvernement canadien ciblé par une cyberattaque assistée par l'IA",
+      "sous_section": "regulation",
+      "resume": "Ottawa a détecté une intrusion majeure dans ses réseaux numériques, touchant particulièrement le portail de contrôle des licences d'exportation d'armes. Selon les autorités, cette attaque a été menée par des entités malveillantes utilisant l'intelligence artificielle pour accroître leur efficacité (Le Figaro, BFM TV). La ministre des Affaires étrangères a prévenu que certains services publics pourraient rester indisponibles le temps de sécuriser les infrastructures (The Guardian, Al Jazeera).",
+      "pourquoi_ca_compte": "C'est une preuve concrète que l'IA est désormais une arme offensive utilisée contre des infrastructures étatiques critiques, menaçant la sécurité nationale et la continuité des services aux citoyens.",
       "sources": [
         {
-          "nom": "BFM Business",
-          "url": "https://www.bfmtv.com/economie/entreprises/defense/on-change-de-monde-on-tatonne-un-peu-comment-l-armee-de-terre-tente-de-s-adapter-a-la-revolution-des-drones-et-de-l-ia_AD-202611290291.html",
+          "nom": "Le Figaro",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/le-gouvernement-canadien-affirme-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia-20261201",
+          "type": "mainstream",
+          "groupe_media": null
+        },
+        {
+          "nom": "BFM TV",
+          "url": "https://www.bfmtv.com/tech/le-gouvernement-canadien-affirme-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia_AN-202612010109.html",
           "type": "mainstream",
           "groupe_media": {
             "nom": "CMA CGM",
@@ -20,49 +26,30 @@
           }
         },
         {
-          "nom": "BFM Business (Licorne)",
-          "url": "https://www.bfmtv.com/economie/entreprises/defense/il-jure-que-la-france-se-fera-depasser-par-le-maroc-ou-l-inde-le-pdg-de-la-seule-licorne-de-defense-francaise-appelle-l-armée-a-accélérer-sur-la-robotisation-et-l-ia_AN-202611290081.html",
-          "type": "mainstream",
-          "groupe_media": null
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "La superintelligence IA face aux limites de la physique",
-      "sous_section": "recherche",
-      "resume": "Alors que la Silicon Valley promet une Intelligence Artificielle Générale (AGI) imminente, des chercheurs rappellent que cette quête d'une 'intelligence infinie' se heurte aux réalités matérielles et physiques. Geoffrey Hinton, pionnier de l'IA, avertit toutefois que ces systèmes pourraient devenir des successeurs plutôt que de simples outils.",
-      "pourquoi_ca_compte": "Le discours sur l'IA 'toute-puissante' sert souvent les intérêts commerciaux des Big Tech. Comprendre les limites physiques permet de ramener le débat citoyen sur des enjeux concrets de régulation et d'impact social.",
-      "sources": [
-        {
-          "nom": "Futura Sciences",
-          "url": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-intelligence-infinie-grand-reve-silicon-valley-superintelligence-artificielle-heurte-lois-physique-139659/#xtor%3DRSS-8",
+          "nom": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/01/au-canada-le-gouvernement-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia_6816979_3210.html",
           "type": "mainstream",
           "groupe_media": {
-            "nom": "Futura",
-            "proprietaire": "Futura (indépendant)",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
           }
         },
         {
-          "nom": "Futura Sciences (Hinton)",
-          "url": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-pas-outil-mais-successeur-avertissement-glacant-geoffrey-hinton-parrain-ia-g6r7-139698/#xtor%3DRSS-8",
-          "type": "mainstream",
-          "groupe_media": null
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "SpaceX dément l'usage de Starlink par l'armée iranienne",
-      "sous_section": "regulation",
-      "resume": "SpaceX a catégoriquement nié les informations selon lesquelles l'Iran aurait utilisé le réseau satellite Starlink pour mener des attaques contre les États-Unis. Elon Musk a exigé une rétractation du Washington Post, qualifiant les allégations de 'manifestement fausses'.",
-      "pourquoi_ca_compte": "Cela souligne le rôle géopolitique crucial des infrastructures tech privées dans les conflits modernes et la difficulté de contrôler l'usage dual (civil/militaire) de ces technologies.",
-      "sources": [
+          "nom": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Scott Trust",
+            "proprietaire": "Scott Trust Limited",
+            "type_proprietaire": "fondation",
+            "orientation": "centre-gauche"
+          }
+        },
         {
           "nom": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+          "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks",
           "type": "etranger",
           "groupe_media": {
             "nom": "Al Jazeera Media Network",
@@ -70,10 +57,238 @@
             "type_proprietaire": "etat",
             "orientation": "variable"
           }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Le PDG de Nvidia auditionné par le Congrès américain sur la Chine",
+      "sous_section": "regulation",
+      "resume": "Jensen Huang doit répondre aux commissions de la Chambre et du Sénat concernant des soupçons d'espionnage et le contournement des restrictions d'exportation de puces vers la Chine (Le Figaro, La Croix). En parallèle, Nvidia a annoncé de nouvelles mesures de traçabilité stricte de ses processeurs graphiques pour freiner le trafic illégal via des « neoclouds » (The Register, TechCrunch).",
+      "pourquoi_ca_compte": "Nvidia est le pivot de la puissance de calcul mondiale. Un durcissement législatif impacte directement l'équilibre géopolitique et la souveraineté technologique occidentale face à la Chine.",
+      "sources": [
+        {
+          "nom": "Le Figaro",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/affaire-nvidia-les-questions-qui-attendent-jensen-huang-au-congres-20261201",
+          "type": "mainstream",
+          "groupe_media": null
+        },
+        {
+          "nom": "La Croix",
+          "url": "https://www.la-croix.com/international/nvidia-son-pdg-jensen-huang-appele-a-s-expliquer-devant-le-congres-americain-20261130",
+          "type": "mainstream",
+          "groupe_media": null
         },
         {
           "nom": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Yahoo (AOL / Oath)",
+            "proprietaire": "Apollo Global Management",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "The Register",
+          "url": "https://www.theregister.com/systems/2026/12/01/south-korean-think-tank-plots-how-to-preserve-memory-dominance-as-chinese-tech-catches-up/5313545",
+          "type": "etranger"
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Amazon lance des outils de productivité dopés aux agents IA",
+      "sous_section": "annonces",
+      "resume": "AWS a dévoilé ses versions IA-natives de Docs, Sheets et Slides pour concurrencer Microsoft et Google (TechCrunch). Ces outils intègrent des agents nommés « Quick » capables d'éditer des documents ou d'analyser des présentations de manière autonome (Ars Technica).",
+      "pourquoi_ca_compte": "L'automatisation du travail de bureau franchit une étape : l'IA ne se contente plus de suggérer, elle agit directement sur les fichiers de travail.",
+      "sources": [
+        {
+          "nom": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Yahoo (AOL / Oath)",
+            "proprietaire": "Apollo Global Management",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "Ars Technica",
+          "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Condé Nast",
+            "proprietaire": "Famille Newhouse (Advance Publications)",
+            "type_proprietaire": "famille",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Anthropic ralentit ses lancements pour privilégier la sécurité",
+      "sous_section": "societe",
+      "resume": "La startup Anthropic a officiellement freiné le développement de ses prochains modèles d'IA (Ouest-France). Le PDG Dario Amodei justifie ce choix par la nécessité de renforcer les garde-fous éthiques et les tests de sécurité avant toute mise sur le marché (La Croix).",
+      "pourquoi_ca_compte": "C'est un signal rare dans une industrie obsédée par la vitesse. Cela pose la question de savoir si la sécurité peut être un avantage compétitif ou un frein face à des rivaux plus agressifs.",
+      "sources": [
+        {
+          "nom": "Ouest-France",
+          "url": "https://www.ouest-france.fr/high-tech/intelligence-artificielle/anthropic-a-ralenti-le-rythme-de-developpement-de-son-nouveau-modele-dintelligence-artificielle-40065f84-ed13-11f1-8e4e-f44a9b15a834",
+          "type": "mainstream",
+          "groupe_media": null
+        },
+        {
+          "nom": "La Croix",
+          "url": "https://www.la-croix.com/societe/ia-anthropic-ralentit-le-rythme-de-developpement-de-ses-nouveaux-modeles-pour-les-securiser-20261130",
+          "type": "mainstream",
+          "groupe_media": null
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Nuvacore, startup de puces nouvelle génération, valorisée à 2,2 milliards",
+      "sous_section": "business",
+      "resume": "Huit mois seulement après sa création par des anciens d'Apple et Qualcomm, Nuvacore a levé 200 millions de dollars (TechCrunch). L'entreprise adopte une approche « core-first » pour repenser l'architecture des processeurs IA (The Register).",
+      "pourquoi_ca_compte": "Le marché cherche désespérément des alternatives à l'hégémonie de Nvidia, attirant des capitaux massifs vers de nouveaux concepts matériels.",
+      "sources": [
+        {
+          "nom": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Yahoo (AOL / Oath)",
+            "proprietaire": "Apollo Global Management",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "The Register",
+          "url": "https://www.theregister.com/systems/2026/11/30/nuvacore-200m-funding-round-putting-isa-on-the-back-burner/5313515",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "The Register",
+            "proprietaire": "Situation Publishing",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "L'IA générative piégée par les erreurs de calcul des ordinateurs",
+      "sous_section": "recherche",
+      "resume": "Une étude souligne que les erreurs des IA génératives en mathématiques ne sont pas seulement dues à la logique, mais à l'impossibilité pour les ordinateurs actuels de calculer certaines additions de manière exacte (Next). Parallèlement, des chercheurs observent une « capitulation cognitive » chez les utilisateurs qui acceptent les réponses des chatbots même quand elles sont fausses (20 Minutes).",
+      "pourquoi_ca_compte": "Cela remet en question la fiabilité de l'IA pour des tâches critiques et pointe un risque d'atrophie du sens critique chez les citoyens.",
+      "sources": [
+        {
+          "nom": "Next",
+          "url": "https://next.ink/270755/les-ordinateurs-ne-savent-pas-bien-compter-et-ca-perturbe-les-ia-generatives/",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "20 Minutes",
+          "url": "https://www.20minutes.fr/societe/4266056-20261130-ia-rend-stupides-peu-chercheurs-preferent-parler-capitulation",
+          "type": "mainstream",
+          "groupe_media": null
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Eric Bothorel proposé à la tête de l'Arcep",
+      "sous_section": "regulation",
+      "resume": "Emmanuel Macron a désigné le député Eric Bothorel, spécialiste du numérique chez Renaissance, pour présider le gendarme des télécoms (franceinfo). Il doit encore être auditionné par le Parlement pour confirmer sa nomination (Next).",
+      "pourquoi_ca_compte": "L'Arcep régule les infrastructures essentielles (fibre, 5G). Le choix d'un profil politique marqué sur la cybersécurité influencera la stratégie numérique française.",
+      "sources": [
+        {
+          "nom": "franceinfo",
+          "url": "https://www.franceinfo.fr/politique/le-depute-eric-bothorel-propose-par-emmanuel-macron-pour-etre-president-de-l-arcep-gendarme-des-telecoms_8307348.html",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "France Télévisions",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "Next",
+          "url": "https://next.ink/271063/eric-bothorel-bloque-en-adsl-propose-a-la-presidence-de-larcep/",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Google déploie la vérification SMS pour les comptes bloqués",
+      "sous_section": "societe",
+      "resume": "Google étend l'utilisation de la vérification par SMS pour permettre aux utilisateurs de débloquer leurs comptes suspendus automatiquement (TechCrunch). Cette mesure vise à simplifier la récupération d'accès tout en luttant contre les robots (Ars Technica).",
+      "pourquoi_ca_compte": "Pour les citoyens, la perte d'accès à un compte Google est souvent une « mort numérique ». Faciliter la récupération est essentiel, mais renforce la dépendance au numéro de téléphone comme identité.",
+      "sources": [
+        {
+          "nom": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Yahoo (AOL / Oath)",
+            "proprietaire": "Apollo Global Management",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "Ars Technica",
+          "url": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Condé Nast",
+            "proprietaire": "Famille Newhouse (Advance Publications)",
+            "type_proprietaire": "famille",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Apple Music Replay 2026 : la bataille des données musicales",
+      "sous_section": "annonces",
+      "resume": "Apple a lancé sa rétrospective annuelle « Replay 2026 », devançant Spotify Wrapped (TechCrunch). Le service propose un nouveau tableau de bord historique retraçant les écoutes depuis l'inscription (Numerama).",
+      "pourquoi_ca_compte": "Ces outils transforment nos données de consommation culturelle en objets marketing viraux, renforçant l'emprise des plateformes sur nos goûts.",
+      "sources": [
+        {
+          "nom": "Numerama",
+          "url": "https://www.numerama.com/pop-culture/2388137-apple-music-replay-2026-est-disponible-comment-acceder-a-votre-retrospective-de-lannee.html",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "Humanoid",
+            "proprietaire": "Humanoid (indépendant)",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
           "type": "etranger",
           "groupe_media": {
             "nom": "Yahoo (AOL / Oath)",
@@ -86,163 +301,20 @@
       "lien": null
     },
     {
-      "titre": "Cyber Monday : l'IA s'invite dans les produits grand public",
-      "sous_section": "annonces",
-      "resume": "Les promotions du Cyber Monday mettent en avant une nouvelle génération de produits 'AI-ready', notamment les nouveaux MacBook Neo et des accessoires audio comme les Nothing Ear 3A. Amazon et les revendeurs français (Boulanger prolongent leurs offres massives.",
-      "pourquoi_ca_compte": "L'intégration systématique de puces dédiées à l'IA dans le matériel grand public normalise la collecte de données et l'usage d'assistants intelligents au quotidien.",
-      "sources": [
-        {
-          "nom": "Wired",
-          "url": "https://www.wired.com/story/best-cyber-monday-macbook-deals-11-29-2026/",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Condé Nast",
-            "proprietaire": "Famille Newhouse (Advance Publications)",
-            "type_proprietaire": "famille",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "Numerama",
-          "url": "https://www.numerama.com/tech/2385563-black-friday-on-a-trie-les-100-meilleures-offres-de-levenement-et-on-continue-den-ajouter-en-direct.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Humanoid",
-            "proprietaire": "Humanoid (indépendant)",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Vox Media",
-            "proprietaire": "Vox Media Inc.",
-            "type_proprietaire": "independant",
-            "orientation": "centre-gauche"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "L'éducation au numérique dès 5 ans en Angleterre",
-      "sous_section": "societe",
-      "resume": "Le programme national anglais est en cours de refonte pour inclure l'apprentissage des compétences numériques dès l'âge de cinq ans. L'objectif est d'apprendre aux enfants à créer du contenu numérique et, surtout, à repérer la désinformation.",
-      "pourquoi_ca_compte": "Face à la prolifération des contenus générés par IA, l'éducation aux médias devient une compétence civique de survie démocrique dès le plus jeune âge.",
-      "sources": [
-        {
-          "nom": "The Guardian",
-          "url": "https://www.theguardian.com/education/2026/nov/30/children-as-young-as-five-to-learn-digital-skills-in-national-curriculum-revamp-in-england",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Scott Trust",
-            "proprietaire": "Scott Trust Limited",
-            "type_proprietaire": "fondation",
-            "orientation": "centre-gauche"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Nvidia : Jensen Huang au cœur d'une tempête politique",
+      "titre": "Jefferies mise sur les projets IA de L'Oréal",
       "sous_section": "business",
-      "resume": "Le retour de Jensen Huang aux commandes opérationnelles de Nvidia, sous la pression de Donald Trump, soulève des questions sur l'exportation de puces vers la Chine. Nvidia est accusée d'avoir contourné des interdictions pour maintenir ses parts de marché.",
-      "pourquoi_ca_compte": "Nvidia est devenue l'entreprise la plus stratégique au monde pour le développement de l'IA ; sa dépendance aux décisions politiques américaines fragilise l'équilibre technologique mondial.",
+      "resume": "Le cabinet d'analyse Jefferies a relevé son conseil sur l'action L'Oréal, pariant sur l'intégration massive de l'IA dans la stratégie du groupe de cosmétiques (BFM Business).",
+      "pourquoi_ca_compte": "L'IA n'est plus seulement un sujet tech mais devient un levier de valorisation boursière pour les fleurons de l'industrie traditionnelle française.",
       "sources": [
         {
-          "nom": "Arrêt sur images",
-          "url": "https://www.arretsurimages.net/chroniques/clic-gauche/the-united-states-of-huang",
-          "type": "investigation",
-          "groupe_media": null
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Fuite massive de données chez Jagex (RuneScape)",
-      "sous_section": "societe",
-      "resume": "Le développeur Jagex a confirmé une intrusion dans ses systèmes ayant exposé des millions d'adresses e-mail et potentiellement des mots de passe hachés de joueurs de RuneScape. Les utilisateurs sont invités à changer leurs accès immédiatement.",
-      "pourquoi_ca_compte": "Cette faille rappelle la vulnérabilité persistante des bases de données massives dans l'industrie du divertissement, cibles privilégiées pour le phishing à grande échelle.",
-      "sources": [
-        {
-          "nom": "The Verge",
-          "url": "https://www.theverge.com/tech/1045947/runescape-breach",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Vox Media",
-            "proprietaire": "Vox Media Inc.",
-            "type_proprietaire": "independant",
-            "orientation": "centre-gauche"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "GTA 6 : entre création artistique et dérives comportementales",
-      "sous_section": "societe",
-      "resume": "Alors que certains joueurs utilisent le mode photo de GTA 6 pour des projets artistiques, d'autres exploitent le réalisme du jeu pour s'acharner violemment sur les personnages féminins. Ces comportements inquiètent sur l'impact de l'hyper-réalisme numérique.",
-      "pourquoi_ca_compte": "Le réalisme extrême permis par les nouveaux moteurs graphiques et l'IA interroge sur la frontière entre simulation ludique et normalisation des violences sexistes.",
-      "sources": [
-        {
-          "nom": "Numerama",
-          "url": "https://www.numerama.com/pop-culture/2386555-et-si-gta-6-etait-aussi-un-formidable-outil-de-creation-artistique-ces-joueurs-repoussent-les-limites-du-jeu-grace-a-son-mode-photo.html",
+          "nom": "BFM Business",
+          "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/video-on-refait-la-seance-jefferies-releve-son-conseil-en-misant-sur-les-projets-ia-de-l-oreal-30-11_VN-202611300669.html",
           "type": "mainstream",
           "groupe_media": {
-            "nom": "Humanoid",
-            "proprietaire": "Humanoid (indépendant)",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "20 Minutes",
-          "url": "https://www.20minutes.fr/societe/4265763-20261129-gta-6-intentions-malsaines-pourquoi-certains-joueurs-acharnent-personnages-feminins?at_medium=display&at_campaign=149",
-          "type": "mainstream",
-          "groupe_media": null
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Des drones 'fantômes' impliqués dans des frappes en Somalie",
-      "sous_section": "regulation",
-      "resume": "Une enquête révèle l'usage de drones non déclarés par les Émirats arabes unis, coordonnés avec les États-Unis, lors de frappes contre l'État islamique en Somalie. Ces opérations auraient causé la mort de civils sans cadre légal transparent.",
-      "pourquoi_ca_compte": "L'automatisation et l'opacité des guerres de drones posent un défi majeur au droit international et à la responsabilité des États dans les dommages collatéraux.",
-      "sources": [
-        {
-          "nom": "The Guardian",
-          "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Scott Trust",
-            "proprietaire": "Scott Trust Limited",
-            "type_proprietaire": "fondation",
-            "orientation": "centre-gauche"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Accusations de plagiat contre Jilly Cooper via des mémoires",
-      "sous_section": "societe",
-      "resume": "L'autrice à succès Jilly Cooper est accusée d'avoir emprunté des passages entiers de mémoires de cavaliers pour son best-seller 'Riders'. Cette affaire relance le débat sur les limites de l'emprunt littéraire à l'ère de la détection numérique.",
-      "pourquoi_ca_compte": "À l'heure où l'IA générative est accusée de plagiat massif, ces affaires sur des œuvres humaines rappellent que la protection de la propriété intellectuelle est un défi de longue date.",
-      "sources": [
-        {
-          "nom": "The Guardian",
-          "url": "https://www.theguardian.com/books/2026/nov/29/fresh-plagiarism-claims-made-against-jilly-cooper-over-her-bestseller-riders",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Scott Trust",
-            "proprietaire": "Scott Trust Limited",
-            "type_proprietaire": "fondation",
-            "orientation": "centre-gauche"
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
           }
         }
       ],
@@ -250,30 +322,25 @@
     }
   ],
   "regard_croise_ia": {
-    "sujet": "L'IA militaire et la robotisation des armées",
-    "contexte": "L'armée française annonce une multiplication par 3,5 de sa flotte de drones en un an, tandis que des enquêtes révèlent des frappes de drones opaques en Somalie et que des experts comme Geoffrey Hinton alertent sur les IA comme 'successeurs' de l'humain.",
+    "sujet": "La cyberattaque assistée par l'IA contre le gouvernement canadien",
+    "contexte": "Le 1er décembre 2026, Ottawa a révélé avoir subi des cyberattaques sophistiquées visant notamment ses systèmes de défense et d'exportation militaire, en utilisant des outils d'IA.",
     "couvertures": [
       {
-        "source": "BFM Business",
+        "source": "Le Figaro",
         "type": "mainstream",
-        "angle": "Économique et stratégique : la France doit rattraper son retard technologique.",
-        "ton": "neutre",
-        "url": "https://www.bfmtv.com/economie/entreprises/defense/on-change-de-monde-on-tatonne-un-peu-comment-l-armee-de-terre-tente-de-s-adapter-a-la-revolution-des-drones-et-de-l-ia_AD-202611290291.html",
-        "citation_cle": "Le chef d'état-major a érigé le 'défi technologique' comme priorité pour ses 120.000 militaires.",
-        "groupe_media": {
-          "nom": "CMA CGM",
-          "proprietaire": "Rodolphe Saadé",
-          "type_proprietaire": "milliardaire",
-          "orientation": "centre-droit"
-        }
+        "angle": "Sécurité nationale et défense",
+        "ton": "factuel",
+        "url": "https://www.lefigaro.fr/secteur/high-tech/le-gouvernement-canadien-affirme-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia-20261201",
+        "citation_cle": "Celles-ci ont notamment touché un site fédéral chargé des licences d’exportations militaires.",
+        "groupe_media": null
       },
       {
         "source": "The Guardian",
         "type": "etranger",
-        "angle": "Droits humains : les conséquences létales des frappes de drones non déclarées.",
-        "ton": "critique",
-        "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
-        "citation_cle": "Guardian investigation reveals undeclared UAE strikes... which appear to have caused the deaths of innocent people.",
+        "angle": "Impact sur les services publics",
+        "ton": "alarmiste",
+        "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+        "citation_cle": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
         "groupe_media": {
           "nom": "Scott Trust",
           "proprietaire": "Scott Trust Limited",
@@ -282,31 +349,31 @@
         }
       },
       {
-        "source": "Futura Sciences",
-        "type": "mainstream",
-        "angle": "Philosophique et sécuritaire : le danger d'une IA qui échappe au contrôle humain.",
-        "ton": "alarmiste",
-        "url": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-pas-outil-mais-successeur-avertissement-glacant-geoffrey-hinton-parrain-ia-g6r7-139698/#xtor%3DRSS-8",
-        "citation_cle": "Pas un outil, mais un successeur : l’avertissement glaçant de Geoffrey Hinton.",
+        "source": "Al Jazeera",
+        "type": "etranger",
+        "angle": "Commerce et économie",
+        "ton": "neutre",
+        "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks",
+        "citation_cle": "Foreign minister says Canada's trade portal was temporarily suspended following a security breach.",
         "groupe_media": {
-          "nom": "Futura",
-          "proprietaire": "Futura (indépendant)",
-          "type_proprietaire": "independant",
-          "orientation": "centre"
+          "nom": "Al Jazeera Media Network",
+          "proprietaire": "État du Qatar",
+          "type_proprietaire": "etat",
+          "orientation": "variable"
         }
       }
     ],
-    "analyse_coherence": "On observe une dissonance marquée entre le discours institutionnel et les réalités de terrain. D'un côté, les médias économiques (BFM Business) et les instances militaires promeuvent l'IA et les drones comme une 'révolution' nécessaire et inéluctable pour la survie nationale, avec un ton axé sur la performance. De l'autre, la presse d'investigation internationale (The Guardian) documente les dérives concrètes de cette technologie lorsqu'elle est utilisée hors de tout cadre transparent, soulignant l'impuissance du droit face aux 'frappes fantômes'. Enfin, le discours scientifique (Futura Sciences via Hinton) apporte une dimension existentielle, suggérant que l'outil pourrait dépasser ses créateurs. La cohérence se trouve dans le constat d'une accélération technologique qui devance largement les capacités de régulation et de réflexion éthique des États.",
+    "analyse_coherence": "La couverture de cette attaque est cohérente sur les faits techniques mais diverge sur les conséquences prioritaires. Les médias français (Le Figaro, Le Monde) se concentrent sur la dimension régalienne et la vulnérabilité des licences d'armes. À l'inverse, la presse internationale anglo-saxonne (The Guardian, Al Jazeera) met l'accent sur la perturbation concrète des services web pour les citoyens et l'impact sur les échanges commerciaux. Cette divergence illustre deux manières de percevoir la menace cyber : comme une atteinte à la souveraineté d'un côté, et comme une rupture de service public de l'autre. Le terme 'AI-enabled' est utilisé de manière systématique sans toutefois détailler la nature exacte de l'IA employée, ce qui pourrait suggérer une part de communication politique pour justifier la faille.",
     "biais_detectes": [
-      "Biais pro-innovation dans la presse économique française (minimisation des risques éthiques au profit de l'urgence stratégique).",
-      "Biais de cadrage sécuritaire occultant les victimes civiles dans les sources institutionnelles."
+      "Usage du mot 'IA' comme un terme générique sans précision technique",
+      "Focalisation sur la menace étrangère sans mentionner de possibles failles internes"
     ],
-    "ce_quil_faut_retenir": "L'IA militaire n'est plus une perspective futuriste mais une réalité opérationnelle massive qui redéfinit la souveraineté, tout en créant des zones d'ombre juridiques où la responsabilité humaine s'efface derrière l'algorithme."
+    "ce_quil_faut_retenir": "L'IA n'est plus une menace théorique pour les États ; elle est activement utilisée pour paralyser des systèmes administratifs et militaires, forçant les gouvernements à une transparence inédite sur leurs vulnérabilités."
   },
   "dernier_decryptage_slug": null,
   "meta": {
-    "nb_articles_ia": 93,
-    "nb_topics_ia": 42,
+    "nb_articles_ia": 211,
+    "nb_topics_ia": 65,
     "modele": "gemini/gemini-3-flash-preview",
     "version_pipeline": "5.0.0"
   }
