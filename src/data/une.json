@@ -1,25 +1,31 @@
 {
   "sujet_du_jour": {
-    "titre": "Sarkozy condamné en appel : 5 ans ferme dans l'affaire libyenne",
-    "rubrique": "politique",
-    "pourquoi_important": "C'est la première fois qu'un ancien président est condamné pour association de malfaiteurs, actant l'existence d'un pacte de corruption avec une dictature étrangère.",
+    "titre": "Décès de Warren Buffett : la fin d'une icône du capitalisme et de la philanthropie",
+    "rubrique": "economie",
+    "pourquoi_important": "La disparition de l'« Oracle d'Omaha » marque la fin d'une ère pour la finance mondiale et pose la question de l'avenir de son empire, Berkshire Hathaway.",
     "faits": [
-      "La cour d'appel de Paris confirme la condamnation de Nicolas Sarkozy pour association de malfaiteurs, mais sans mandat de dépôt immédiat (Cour d'appel de Paris, Le Monde).",
-      "L'ex-président est condamné solidairement avec Claude Guéant et Brice Hortefeux à verser 5 099 380 euros à l'État libyen, partie civile (Mediapart.",
-      "La cour a retenu l'immunité présidentielle pour les faits de corruption postérieurs à son élection le 16 mai 2007 (L'Humanité, Libération).",
-      "Nicolas Sarkozy a annoncé un pourvoi en cassation, ce qui suspend l'exécution de la peine de prison (La Croix, RFI)."
+      "Warren Buffett est décédé paisiblement le 1er décembre 2026 à l'âge de 96 ans à Omaha, Nebraska (Berkshire Hathaway, .",
+      "Il occupait le poste de président émérite de sa holding, valorisée à environ 1 250 milliards de dollars (France 24, Le Figaro).",
+      "Classé 7e fortune mondiale, il s'était engagé dès 2006 à léguer plus de 99 % de sa richesse à des œuvres caritatives (The Giving Pledge, RFI).",
+      "Son héritage intellectuel repose sur une stratégie d'investissement à long terme et une exigence de transparence vis-à-vis de ses actionnaires (Le Monde, franceinfo)."
     ],
-    "contexte": "Cette affaire porte sur le financement présumé de la campagne présidentielle de 2007 par le régime de Mouammar Kadhafi. La justice estime que des fonds libyens ont circulé via un réseau occulte. Si la peine est historiquement lourde, l'immunité constitutionnelle (article 67) a fait obstacle à la condamnation pour corruption passive durant le mandat, une nuance juridique soulignée par la défense et critiquée par les parties civiles.",
+    "contexte": "Né en 1930, Warren Buffett a transformé une modeste entreprise textile en un conglomérat tentaculaire. Au-delà de ses succès boursiers, il s'était illustré par des prises de position atypiques pour son milieu, plaidant notamment pour une taxation accrue des plus riches et affichant un mode de vie frugal. Son décès intervient alors qu'il avait préparé sa succession en quittant ses fonctions exécutives en septembre dernier.",
     "sources": [
       {
-        "nom": "Cour d’appel de Paris",
-        "url": "https://www.cours-appel.justice.fr/sites/default/files/2026-11/communiqu%C3%A9%20de%20presse%20-%20affaire%20du%20financement%20libyen%20CA%20Paris.pdf",
+        "nom": "Berkshire Hathaway",
+        "url": "https://www.berkshirehathaway.com/dec0126.pdf",
+        "type": "institutionnel",
+        "groupe_media": null
+      },
+      {
+        "nom": "The Giving Pledge",
+        "url": "https://www.givingpledge.org/pledger/warren-buffett/",
         "type": "institutionnel",
         "groupe_media": null
       },
       {
         "nom": "Le Monde",
-        "url": "https://www.lemonde.fr/societe/article/2026/12/01/proces-en-appel-du-financement-libyen-de-la-campagne-de-nicolas-sarkozy-une-extreme-gravite-des-faits-uniques-dans-l-histoire-de-la-v-republique_6816984_3224.html",
+        "url": "https://www.lemonde.fr/disparitions/article/2026/12/02/warren-buffett-le-grand-oracle-de-la-finance-est-mort_6817310_3382.html",
         "type": "mainstream",
         "groupe_media": {
           "nom": "Groupe Le Monde",
@@ -29,156 +35,97 @@
         }
       },
       {
-        "nom": "Mediapart",
-        "url": "https://www.mediapart.fr/journal/france/301126/nicolas-sarkozy-conclu-un-pacte-corruptif-avec-le-regime-libyen-la-cour-d-appel-confirme-la-condamnation-d",
-        "type": "investigation",
-        "groupe_media": {
-          "nom": "Mediapart",
-          "proprietaire": "Fonds pour une presse libre",
-          "type_proprietaire": "fondation",
-          "orientation": "gauche"
-        }
-      },
-      {
-        "nom": "L'Humanité",
-        "url": "https://www.humanite.fr/societe/corruption/nicolas-sarkozy-condamne-a-5-ans-de-prison-le-decryptage-de-la-decision-de-la-cour-dappel",
+        "nom": "RFI",
+        "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261201-%C3%A9tats-unis-mort-de-l-investisseur-warren-buffett-l-un-des-hommes-les-plus-riches-du-monde",
         "type": "mainstream",
         "groupe_media": {
-          "nom": "L'Humanité",
-          "proprietaire": "Société des lecteurs et salariés",
-          "type_proprietaire": "cooperative",
-          "orientation": "gauche"
+          "nom": "France Médias Monde",
+          "proprietaire": "État français",
+          "type_proprietaire": "etat",
+          "orientation": "centre"
         }
       },
       {
-        "nom": "Libération",
-        "url": "https://www.liberation.fr/economie/medias/larcom-met-en-demeure-meta-telegram-et-x-de-bloquer-les-comptes-de-medias-russes-sous-sanctions-europeennes-20261130_PRHGL7HCUJEULHYNQKGDHJBUQE/",
+        "nom": "France 24 FR",
+        "url": "https://www.france24.com/fr/moyen-orient/20261202-en-direct-moyen-orient-yemen-houthis-frappes-arabie-saoudite-iran-liban",
         "type": "mainstream"
       },
       {
-        "nom": "La Croix",
-        "url": "https://www.la-croix.com/international/nvidia-son-pdg-jensen-huang-appele-a-s-expliquer-devant-le-congres-americain-20261130",
+        "nom": "Le Figaro",
+        "url": "https://www.lefigaro.fr/flash-eco/le-plus-grand-investisseur-de-tous-les-temps-unique-en-son-genre-les-hommages-affluent-apres-la-mort-de-warren-buffett-20261202",
         "type": "mainstream"
       },
       {
-        "nom": "RFI",
-        "url": "https://www.rfi.fr/fr/afrique/20261201-tanzanie-apr%C3%A8s-un-an-et-demi-de-suspension-le-r%C3%A9seau-social-x-est-de-nouveau-accessible",
+        "nom": "franceinfo",
+        "url": "https://www.franceinfo.fr/culture/spectacles/danse/decouvrez-notre-selection-les-spectacles-de-danse-et-les-comedies-musicales-qui-font-petiller-les-fetes-a-paris_8299755.html#xtor=RSS-3-[lestitres]",
         "type": "mainstream"
       }
     ],
-    "lien": "https://www.cours-appel.justice.fr/sites/default/files/2026-11/communiqu%C3%A9%20de%20presse%20-%20affaire%20du%20financement%20libyen%20CA%20Paris.pdf"
+    "lien": "https://www.berkshirehathaway.com/news/2026news.html"
   },
   "france": [
     {
-      "titre": "Émilie König condamnée à 16 ans de réclusion",
-      "rubrique": "societe",
-      "resume": "L'ancienne figure de la propagande de l'État islamique a été condamnée par la cour d'assises spéciale pour association de malfaiteurs terroriste. La peine, assortie d'une période de sûreté des deux tiers, est légèrement inférieure aux 17 ans requis (RFI, Franceinfo, Le Figaro).",
+      "titre": "Emmanuel Macron n'exclut pas un retour en 2032",
+      "rubrique": "politique",
+      "resume": "Dans un entretien à Politico, le président affirme qu'il est « trop tôt pour savoir » s'il se représentera après une interruption de mandat, la Constitution n'interdisant que trois mandats consécutifs. Ses opposants y voient une volonté de saturer l'espace politique jusqu'au bout de son quinquennat.",
       "sources": [
         {
-          "nom": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261130-france-16-ans-de-prison-pour-la-revenante-%C3%A9milie-k%C3%B6nig-pour-association-de-malfaiteurs-terroriste",
-          "type": "mainstream",
+          "nom": "Politico EU",
+          "url": "https://www.politico.eu/article/un-retour-en-2032-emmanuel-macron-laisse-la-porte-ouverte/",
+          "type": "etranger",
           "groupe_media": {
-            "nom": "France Médias Monde",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/l-ancienne-jihadiste-emilie-konig-est-condamnee-a-seize-ans-de-reclusion-pour-association-de-malfaiteurs-terroriste_8307165.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "France Télévisions",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
+            "nom": "Axel Springer / KKR",
+            "proprietaire": "KKR (fonds d'investissement), Mathias Döpfner",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
           }
         },
         {
           "nom": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/le-gouvernement-canadien-affirme-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia-20261201",
-          "type": "mainstream"
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Grève nationale du 1er décembre pour les salaires",
-      "rubrique": "economie",
-      "resume": "L'intersyndicale de la fonction publique et des syndicats du privé appellent à une journée de mobilisation partout en France. Les revendications portent principalement sur une hausse générale des salaires face à l'inflation (L'Obs, L'Humanité, Libération).",
-      "sources": [
-        {
-          "nom": "L'Humanité",
-          "url": "https://www.humanite.fr/social-et-economie/droit-de-greve/greve-du-1er-decembre-pour-les-salaires-a-quoi-faut-il-sattendre-ce-mardi",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "L'Humanité",
-            "proprietaire": "Société des lecteurs et salariés",
-            "type_proprietaire": "cooperative",
-            "orientation": "gauche"
-          }
-        },
-        {
-          "nom": "Libération",
-          "url": "https://www.liberation.fr/societe/greve-transports-ecoles-a-quoi-faut-il-sattendre-ce-mardi-1er-decembre-20261130_HKBNLMVGYNC7ZKGFBWSSB423DQ/",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Libération",
-            "proprietaire": "Fonds de dotation",
-            "type_proprietaire": "fondation",
-            "orientation": "centre-gauche"
-          }
-        },
-        {
-          "nom": "L'Obs",
-          "url": "https://www.nouvelobs.com/justice/20261130.OBS121479/emilie-konig-condamnee-a-16-ans-de-prison-a-l-issue-d-un-proces-qui-a-mis-en-lumiere-le-sort-des-femmes-ventres-de-l-etat-islamique.html",
-          "type": "mainstream"
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Échec du dîner de l'union à droite et au centre",
-      "rubrique": "politique",
-      "resume": "Gérard Larcher a réuni Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau pour tenter de définir un mode de départage pour 2027. Le président du Sénat a acté que « les divergences demeurent » sur la méthode (BFM TV, Ouest-France).",
-      "sources": [
-        {
-          "nom": "Ouest-France",
-          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-les-divergences-demeurent-deplore-gerard-larcher-hote-des-candidats-de-la-droite-et-du-centre-c61b1c80-ed19-11f1-8e4e-f44a9b15a834",
+          "url": "https://www.lefigaro.fr/politique/je-ne-sais-pas-encore-emmanuel-macron-ne-ferme-pas-la-porte-a-une-candidature-en-2032-20261201",
           "type": "mainstream",
           "groupe_media": null
         },
         {
-          "nom": "BFM TV",
-          "url": "https://www.bfmtv.com/tech/le-gouvernement-canadien-affirme-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia_AN-202612010109.html",
-          "type": "mainstream"
+          "nom": "Légifrance",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019241002/2026-05-03",
+          "type": "institutionnel",
+          "groupe_media": null
         }
       ],
+      "lien": null
+    },
+    {
+      "titre": "Relance massive du nucléaire civil",
+      "rubrique": "economie",
+      "resume": "L'Élysée doit annoncer la construction de huit nouveaux réacteurs EPR, s'ajoutant aux six déjà prévus, afin de soutenir les besoins croissants en électricité, notamment pour l'intelligence artificielle. Ce choix réaffirme la stratégie de souveraineté énergétique française malgré les critiques sur les coûts et les délais.",
+      "sources": [
+        {
+          "nom": "Ouest-France",
+          "url": "https://www.ouest-france.fr/environnement/nucleaire/nucleaire-en-france-emmanuel-macron-va-annoncer-dans-quelques-jours-huit-nouveaux-reacteurs-a8606e70-edfa-11f1-abac-4b71c6510ef6",
+          "type": "mainstream",
+          "groupe_media": null
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Action collective contre les Frères des écoles chrétiennes",
+      "rubrique": "societe",
+      "resume": "Une action civile coordonnée inédite a été lancée par des victimes de violences physiques et sexuelles subies dans les établissements lasalliens depuis les années 1960. 125 agresseurs ont été identifiés par le collectif, qui réclame réparation à la congrégation.",
+      "sources": [],
       "lien": null
     }
   ],
   "monde": [
     {
-      "titre": "L'Espagne bascule à droite et à l'extrême droite",
-      "pays": "Espagne",
-      "resume": "Le Parti populaire et Vox remportent la majorité absolue aux législatives, mettant fin à huit ans de gouvernement socialiste. Pedro Sánchez a démissionné de la tête du PSOE (Libération, Mediapart).",
+      "titre": "Gadi Eisenkot vers un gouvernement sans Nétanyahou",
+      "pays": "Israël",
+      "resume": "L'ancien chef d'état-major a scellé un accord avec Naftali Bennett et Yaïr Lapid pour former une coalition. Cependant, sans majorité claire, l'éviction de Benyamin Nétanyahou dépendra du soutien crucial des partis arabes.",
       "sources": [
         {
-          "nom": "Libération",
-          "url": "https://www.liberation.fr/international/europe/en-direct-legislatives-en-espagne-suivez-les-resultats-de-ces-elections-importantes-pour-leurope-selon-le-premier-ministre-pedro-sanchez-20261129_PLVY5QDAZJAMRMH7TV2LF5IQ3A/",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Libération",
-            "proprietaire": "Fonds de dotation",
-            "type_proprietaire": "fondation",
-            "orientation": "centre-gauche"
-          }
-        },
-        {
           "nom": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/international/301126/en-espagne-la-nette-progression-de-l-extreme-droite-ejecte-le-socialiste-sanchez-du-pouvoir",
+          "url": "https://www.mediapart.fr/journal/international/011226/en-israel-gadi-eisenkot-aux-portes-du-pouvoir",
           "type": "investigation",
           "groupe_media": {
             "nom": "Mediapart",
@@ -186,187 +133,177 @@
             "type_proprietaire": "fondation",
             "orientation": "gauche"
           }
+        },
+        {
+          "nom": "Courrier international",
+          "url": "https://www.courrierinternational.com/article/politique-en-israel-un-accord-en-vue-d-un-gouvernement-eisenkot-sans-netanyahou_292092",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
         }
       ],
       "lien": null
     },
     {
-      "titre": "Israël : abrogation partielle de la réforme judiciaire",
-      "pays": "Israël",
-      "resume": "La Knesset a voté en première lecture l'annulation d'une mesure clé qui politisait la nomination des juges, détricotant ainsi la réforme controversée de Benyamin Nétanyahou (Le Monde, RFI).",
-      "sources": [
-        {
-          "nom": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/01/en-espagne-santiago-abascal-l-artisan-du-retour-de-l-extreme-droite-aux-portes-du-pouvoir_6817078_3210.html",
-          "type": "mainstream"
-        },
-        {
-          "nom": "RFI",
-          "url": "https://www.rfi.fr/fr/afrique/20261201-tanzanie-apr%C3%A8s-un-an-et-demi-de-suspension-le-r%C3%A9seau-social-x-est-de-nouveau-accessible",
-          "type": "mainstream"
-        }
-      ],
+      "titre": "Rodrigo Duterte plaide non coupable devant la CPI",
+      "pays": "Philippines",
+      "resume": "L'ancien président philippin est jugé à La Haye pour crimes contre l'humanité dans le cadre de sa « guerre contre la drogue ». Malgré les milliers de victimes documentées, Duterte conserve une popularité importante dans son pays.",
+      "sources": [],
       "lien": null
     }
   ],
   "regard_croise": {
-    "sujet": "Condamnation de Rima Hassan pour apologie du terrorisme",
-    "rubrique": "politique",
-    "contexte": "L'eurodéputée LFI Rima Hassan a été condamnée à six mois de prison avec sursis pour avoir retweeté une citation d'un membre du commando auteur de l'attentat de Tel-Aviv en 1972.",
+    "sujet": "Contestation contre le groupe d'enseignement privé Galileo",
+    "rubrique": "societe",
+    "contexte": "Le 1er décembre, des enseignants-chercheurs et étudiants ont envahi le campus parisien de Galileo Global Education, leader mondial du secteur privé lucratif, pour dénoncer le déséquilibre des financements publics.",
     "couvertures": [
       {
-        "source": "La Croix",
+        "source": "Le Monde",
         "type": "mainstream",
-        "angle": "Focus sur les faits juridiques et le lien avec l'attentat de 1972.",
+        "angle": "Focus sur l'action coup de poing des universitaires et la dénonciation des subventions publiques.",
         "ton": "factuel",
-        "url": "https://www.la-croix.com/politique/apologie-du-terrorisme-rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-20261130",
-        "citation_cle": "Condamnée [...] en lien avec un tweet sur Kozo Okamoto, auteur du massacre de l’aéroport de Lod-Tel Aviv.",
-        "auteur": "La Croix",
-        "proprietaire_contexte": "Groupe Bayard",
-        "orientation_source": "centre",
-        "groupe_media": null
+        "url": "https://www.lemonde.fr/campus/article/2026/12/01/a-paris-des-universitaires-envahissent-les-locaux-du-groupe-d-enseignement-superieur-prive-galileo_6817288_4401467.html",
+        "citation_cle": "Une centaine d’enseignants-chercheurs se sont introduits [...] pour dénoncer les milliards d’euros de subventions publiques.",
+        "auteur": "Rédaction Le Monde",
+        "proprietaire_contexte": "Groupe Le Monde (Niel, Kretinsky, Pigasse)",
+        "orientation_source": "Centre-droit",
+        "groupe_media": {
+          "nom": "Groupe Le Monde",
+          "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+          "type_proprietaire": "milliardaire",
+          "orientation": "centre-droit"
+        }
       },
       {
         "source": "Mediapart",
         "type": "investigation",
-        "angle": "Souligne l'absence de peine d'inéligibilité malgré la condamnation.",
-        "ton": "factuel",
-        "url": "https://www.mediapart.fr/journal/france/301126/apologie-du-terrorisme-six-mois-avec-sursis-pour-rima-hassan-mais-pas-d-ineligibilite",
-        "citation_cle": "Le tribunal a toutefois écarté l’inéligibilité réclamée par le parquet.",
-        "auteur": "Sarah Benhaïda",
-        "proprietaire_contexte": "Fonds pour une presse libre (milliardaires exclus)",
-        "orientation_source": "gauche",
+        "angle": "Analyse structurelle du sous-financement de l'université publique face à l'essor du secteur marchand.",
+        "ton": "critique",
+        "url": "https://www.mediapart.fr/journal/france/011226/l-argent-qui-manque-l-universite-publique-il-est-la-la-contestation-s-invite-dans-un-campus-prive",
+        "citation_cle": "«L’argent qui manque à l’université publique, il est là»",
+        "auteur": "Mathilde Goanec",
+        "proprietaire_contexte": "Fonds pour une presse libre (Indépendant)",
+        "orientation_source": "Gauche",
         "groupe_media": {
           "nom": "Mediapart",
           "proprietaire": "Fonds pour une presse libre",
           "type_proprietaire": "fondation",
           "orientation": "gauche"
         }
-      },
-      {
-        "source": "Blast",
-        "type": "investigation",
-        "angle": "Met en avant l'annonce de l'appel et l'annulation d'une autre procédure.",
-        "ton": "engage",
-        "url": "https://www.blast-info.fr/articles/2026/rima-hassan-condamnee-pour-apologie-du-terrorisme-elle-annonce-faire-appel-PaCk6jn0TsaTs9S70dRFjQ",
-        "citation_cle": "Dans le même jugement, le tribunal correctionnel de Paris a annulé sa mise en examen dans un autre volet.",
-        "auteur": null,
-        "proprietaire_contexte": "Indépendant",
-        "orientation_source": "gauche",
-        "groupe_media": {
-          "nom": "Blast",
-          "proprietaire": "Blast",
-          "type_proprietaire": "independant",
-          "orientation": "gauche"
-        }
       }
     ],
-    "analyse_coherence": "L'analyse des couvertures médiatiques révèle un traitement contrasté. Les médias mainstream comme La Croix se concentrent sur la matérialité de l'offense (le lien avec le terrorisme historique), tandis que les médias d'investigation ou engagés (Mediapart, Blast) insistent sur les nuances de la peine : l'absence d'inéligibilité et le non-inscription au fichier des auteurs d'infractions terroristes, perçus comme un désaveu partiel des réquisitions du parquet. On observe un double standard latent dans le paysage médiatique global : alors que la condamnation de Nicolas Sarkozy pour des faits de corruption massive (affaire libyenne) est parfois traitée sous l'angle du 'combat politique' par certains titres de droite (Le Figaro), la condamnation de Rima Hassan pour un retweet est immédiatement qualifiée de 'terroriste' sans toujours mentionner la dimension de liberté d'expression ou le caractère symbolique du partage. La décision du tribunal de ne pas prononcer d'inéligibilité suggère que la justice a voulu éviter une mort politique immédiate, une subtilité que les sources plus conservatrices tendent à minimiser au profit de la flétrissure morale.",
+    "analyse_coherence": "La couverture de cet événement révèle une divergence de profondeur analytique. Tandis que Le Monde (propriété de milliardaires investis dans divers secteurs) se concentre sur le caractère spectaculaire de l'invasion des locaux, Mediapart souligne le paradoxe systémique : l'État finance indirectement, via les aides à l'apprentissage, des groupes privés lucratifs alors que les universités publiques font face à une pénurie de moyens. On observe ici un angle mort fréquent dans la presse mainstream : le lien entre les politiques d'exonérations fiscales (apprentissage) et la dégradation du service public d'enseignement. La critique du modèle « lucratif » de l'éducation est portée par les médias indépendants, là où les médias de groupe (comme Le Monde) tendent à traiter le sujet sous l'angle du désordre social plutôt que de l'équité budgétaire.",
     "biais_detectes": [
-      "Focalisation asymétrique sur l'inéligibilité",
-      "Différence de ton entre médias indépendants et mainstream"
+      "Biais institutionnel",
+      "Omission des causes structurelles budgétaires dans le mainstream"
     ],
-    "ce_quil_faut_retenir": "La condamnation est réelle mais la justice a refusé de l'exclure du champ politique, signe d'une volonté d'équilibre entre sanction d'apologie et préservation du mandat démocratique."
+    "ce_quil_faut_retenir": "La mobilisation dénonce un transfert de fonds publics vers des intérêts privés lucratifs , alors que l'université publique accueille toujours la majorité des étudiants avec des budgets stagnants."
   },
   "regard_etranger": [
     {
-      "source": "Le Temps (via Courrier International)",
-      "pays": "Suisse",
-      "titre": "David Lisnard, le libertaire de la Côte d’Azur qui s’impose",
-      "titre_original": "David Lisnard, le libertaire de la Côte d’Azur qui s’impose dans la course à l’Élysée",
-      "angle": "Ils voient en lui un 'Javier Milei à la française', un libéral radical émergeant hors du système étatique traditionnel.",
-      "url": "https://www.courrierinternational.com/article/vu-de-suisse-david-lisnard-le-libertaire-de-la-cote-d-azur-qui-s-impose-dans-la-course-a-l-elysee_290516",
-      "groupe_media": null
+      "source": "Al Jazeera",
+      "pays": "Qatar",
+      "titre": "Le Sénégal demande l'ouverture des archives du massacre de Thiaroye",
+      "titre_original": "Senegal calls on France to open archives on 1944 massacre",
+      "angle": "Un regard critique sur le passé colonial français et l'exigence de vérité de la part de Bassirou Diomaye Faye.",
+      "url": "https://www.franceinfo.fr/monde/afrique/senegal/le-senegal-appelle-la-france-a-ouvrir-l-integralite-des-archives-sur-le-massacre-de-tirailleurs-a-thiaroye-en-1944_8310045.html",
+      "groupe_media": {
+        "nom": "Al Jazeera Media Network",
+        "proprietaire": "État du Qatar",
+        "type_proprietaire": "etat",
+        "orientation": "variable"
+      }
+    },
+    {
+      "source": "The Guardian",
+      "pays": "Royaume-Uni",
+      "titre": "GTA VI : une satire mordante de la culture américaine",
+      "titre_original": "GTA VI: an excellent game and a biting satire of US culture",
+      "angle": "Le jeu vidéo est analysé comme un miroir politique déformant de la société américaine actuelle.",
+      "url": "https://www.courrierinternational.com/article/decryptage-gta-vi-un-excellent-jeu-video-et-une-mordante-satire-de-la-culture-americaine_291997",
+      "groupe_media": {
+        "nom": "Scott Trust",
+        "proprietaire": "Scott Trust Limited",
+        "type_proprietaire": "fondation",
+        "orientation": "centre-gauche"
+      }
     }
   ],
   "chiffre_du_jour": {
-    "valeur": "16 ans",
-    "contexte": "Peine de réclusion criminelle prononcée contre Émilie König par la cour d'assises spéciale de Paris pour association de malfaiteurs terroriste.",
-    "source": "Le Monde",
-    "source_url": "https://www.lemonde.fr/societe/article/2026/11/30/l-ex-djihadiste-emilie-konig-condamnee-a-16-ans-de-reclusion-pour-assurer-son-avenir-il-faut-completement-assumer-son-passe_6816688_3224.html"
+    "valeur": "21 000",
+    "contexte": "Nombre de foyers d'incendies recensés en Amazonie brésilienne en novembre, un record depuis vingt ans.",
+    "source": "franceinfo",
+    "source_url": "https://www.franceinfo.fr"
   },
   "a_surveiller": [
     {
-      "date": "2026-12-01",
-      "evenement": "Deuxième lecture à l'Assemblée nationale de la loi sur l'indemnisation des victimes des essais nucléaires.",
-      "type": "vote",
-      "lien": "https://lcp.fr/actualites/indemnisation-des-victimes-d-essais-nucleaires-deux-deputes-denoncent-un-revirement"
+      "date": "2026-12-05",
+      "evenement": "Concert du Bagad de Vannes aux Trans Musicales de Rennes sur fond d'enquête pour violences sexuelles",
+      "type": "conference",
+      "lien": "https://www.lestrans.com/wp-content/uploads/2026/11/trans26-grille-prog.pdf"
     }
   ],
   "signal_faible": [
     {
-      "titre": "Intervention de CRS à l'université Lyon 2",
-      "rubrique": "societe",
-      "resume": "La présidence de Lyon 2 a fait appel aux forces de l'ordre pour évacuer les campus bloqués par des étudiants. Des scènes de poursuites et de contrôles à l'intérieur même des locaux sont rapportées (Rue89 Lyon, Médiacités).",
+      "titre": "Travailleurs des plateformes : la France manque l'échéance européenne",
+      "rubrique": "economie",
+      "resume": "Au 2 décembre 2026, la France n'a pas transposé la directive (UE) 2024/2831 instaurant une présomption de salariat pour les livreurs et chauffeurs VTC. Le gouvernement privilégie un statu quo qui oblige les travailleurs à saisir les prud'hommes individuellement.",
       "sources": [
         {
-          "nom": "Rue89 Lyon",
-          "url": "https://www.rue89lyon.fr/2026/11/30/expulsion-universite-lyon-2-jamais-vu-autant-repression/",
+          "nom": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/economie-et-social/011226/travailleurs-des-plateformes-et-presomption-de-salariat-la-france-est-la-traine",
           "type": "investigation"
         },
         {
-          "nom": "Médiacités",
-          "url": "https://www.mediacites.fr/breve/lyon/2026/11/30/la-presidence-de-luniversite-lyon-2-fait-entrer-la-police-sur-les-campus/",
-          "type": "investigation"
+          "nom": "EUR-Lex",
+          "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32024L2831",
+          "type": "institutionnel"
         }
       ],
-      "pourquoi_signal": "Le recours systématique à la force publique pour briser des mouvements étudiants est une rupture avec la tradition d'autonomie universitaire, peu commentée au niveau national."
+      "pourquoi_signal": "Ce retard de transposition, peu couvert par les médias généralistes, favorise le modèle économique des plateformes au détriment de la protection sociale des travailleurs."
     }
   ],
   "alerte_editoriale": [
     {
-      "titre": "Revirement gouvernemental sur les victimes du nucléaire",
-      "rubrique": "politique",
-      "resume": "Le gouvernement tente d'affaiblir une proposition de loi transpartisane visant à faciliter l'indemnisation des victimes des essais nucléaires en Polynésie et au Sahara (Reporterre).",
+      "titre": "L'ONU documente des crimes de guerre au Liban",
+      "rubrique": "international",
+      "resume": "Un rapport du HCDH conclut à des motifs raisonnables de croire qu'Israël a commis des crimes de guerre et potentiellement des crimes contre l'humanité au Liban. Le Hezbollah est également épinglé pour des attaques indiscriminées.",
       "axes_concernes": [
-        "colonialisme",
-        "justice_sociale"
+        "droit_international",
+        "droits_humains"
       ],
-      "analyse": "Ce revirement sur la 'présomption d'exposition' est dénoncé comme un argument colonial par les députés polynésiens. Il illustre la difficulté de l'État français à assumer pleinement les conséquences sanitaires de son passé impérial et nucléaire, privilégiant des économies budgétaires au détriment de la reconnaissance due aux populations civiles exposées.",
+      "analyse": "Ce rapport est crucial car il sort d'une simple comptabilité des victimes pour qualifier juridiquement les actes. En tant que rédaction, nous alertons sur le risque d'impunité internationale si ces conclusions ne sont pas suivies d'effets judiciaires. L'universalité du droit international est ici à l'épreuve : les standards appliqués à d'autres conflits doivent l'être strictement ici.",
       "sources": [
         {
-          "nom": "Reporterre",
-          "url": null,
-          "type": "investigation"
-        }
-      ]
-    },
-    {
-      "titre": "Le manifeste pour une alimentation saine face à 2027",
-      "rubrique": "societe",
-      "resume": "141 associations et 300 scientifiques interpellent les candidats à la présidentielle avec 12 mesures pour transformer le système alimentaire (Reporterre, La Croix).",
-      "axes_concernes": [
-        "justice_sociale",
-        "ecologie_sociale"
-      ],
-      "analyse": "L'enjeu est de sortir l'alimentation du seul prisme du marché pour en faire un droit. La proposition de 100 produits sains à prix coûtant pose la question du partage des marges de l'agro-industrie et de la protection de la santé publique face aux lobbies.",
-      "sources": [
-        {
-          "nom": "Reporterre",
-          "url": null,
-          "type": "investigation"
+          "nom": "OHCHR",
+          "url": "https://www.rte.ie/documents/news/2026/12/ohchr-lebanon-assessment-mission-report-2026.pdf",
+          "type": "institutionnel"
         },
         {
-          "nom": "Fédération Française des Diabétiques",
-          "url": null,
-          "type": "institutionnel"
+          "nom": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261201-liban-l-onu-d%C3%A9nonce-de-probables-crimes-contre-l-humanit%C3%A9-commis-par-isra%C3%ABl",
+          "type": "mainstream"
         }
       ]
     }
   ],
-  "date": "2026-12-01",
-  "genere_a": "2026-12-01T05:34:56.553Z",
+  "date": "2026-12-02",
+  "genere_a": "2026-12-02T05:34:45.601Z",
   "meta": {
-    "nb_articles_analyses": 728,
-    "nb_topics": 188,
+    "nb_articles_analyses": 721,
+    "nb_topics": 223,
     "nb_topics_selectionnes": 16,
-    "nb_articles_dans_selection": 67,
-    "sources_francaises": 472,
-    "sources_etrangeres": 256,
+    "nb_articles_dans_selection": 44,
+    "sources_francaises": 480,
+    "sources_etrangeres": 241,
     "rubriques_couvertes": [
+      "economie",
       "politique",
       "societe",
-      "economie",
       "international"
     ],
     "modele": "openai/gpt-5.2+web-search (rédaction: gemini/gemini-3-flash-preview)",

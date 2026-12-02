@@ -1,22 +1,162 @@
 {
-  "date": "2026-12-01",
-  "genere_a": "2026-12-01T05:35:13.186Z",
+  "date": "2026-12-02",
+  "genere_a": "2026-12-02T05:35:10.714Z",
   "faits_ia": [
     {
-      "titre": "Le gouvernement canadien ciblé par une cyberattaque assistée par l'IA",
+      "titre": "Amazon lance Ergo, son premier modèle d'IA en « open-weight »",
+      "sous_section": "annonces",
+      "resume": "Amazon Web Services (AWS) a dévoilé Ergo, son premier modèle d'intelligence artificielle dont les poids sont accessibles (open-weight). Ce modèle vise à offrir une alternative américaine performante face aux modèles propriétaires et aux avancées chinoises, tout en garantissant aux entreprises que leurs données et requêtes ne seront pas partagées avec des tiers (TechCrunch, Wired).",
+      "pourquoi_ca_compte": "Cela offre une souveraineté technique accrue aux entreprises qui craignent l'espionnage industriel ou la dépendance exclusive aux modèles fermés des géants de l'IA.",
+      "sources": [
+        {
+          "nom": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Yahoo (AOL / Oath)",
+            "proprietaire": "Apollo Global Management",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "Wired",
+          "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Condé Nast",
+            "proprietaire": "Famille Newhouse (Advance Publications)",
+            "type_proprietaire": "famille",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Google transforme son moteur de recherche en « agent de connaissance »",
+      "sous_section": "annonces",
+      "resume": "Selon une feuille de route interne, Google prévoit de transformer radicalement Search pour en faire un agent personnel capable d'agir au nom de l'utilisateur en fonction de ses intérêts (The Verge). Parallèlement, l'entreprise renforce les outils d'analyse pour les éditeurs afin de compenser la baisse du trafic traditionnel liée aux réponses générées par l'IA (TechCrunch).",
+      "pourquoi_ca_compte": "C'est la fin du Web de navigation tel qu'on le connaît : l'utilisateur ne cherche plus l'information, l'IA la synthétise et l'interprète pour lui.",
+      "sources": [
+        {
+          "nom": "The Verge",
+          "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Vox Media",
+            "proprietaire": "Vox Media Inc.",
+            "type_proprietaire": "independant",
+            "orientation": "centre-gauche"
+          }
+        },
+        {
+          "nom": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+          "type": "etranger"
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Macron plaide pour une responsabilité accrue des entreprises d'IA",
       "sous_section": "regulation",
-      "resume": "Ottawa a détecté une intrusion majeure dans ses réseaux numériques, touchant particulièrement le portail de contrôle des licences d'exportation d'armes. Selon les autorités, cette attaque a été menée par des entités malveillantes utilisant l'intelligence artificielle pour accroître leur efficacité (Le Figaro, BFM TV). La ministre des Affaires étrangères a prévenu que certains services publics pourraient rester indisponibles le temps de sécuriser les infrastructures (The Guardian, Al Jazeera).",
-      "pourquoi_ca_compte": "C'est une preuve concrète que l'IA est désormais une arme offensive utilisée contre des infrastructures étatiques critiques, menaçant la sécurité nationale et la continuité des services aux citoyens.",
+      "resume": "Dans un entretien, le président Emmanuel Macron a affirmé que les entreprises d'IA doivent être tenues pour responsables des dérapages de leurs modèles (Le Figaro). Il a également critiqué le rythme et l'échelle des financements européens face aux blocs américain et chinois, prônant une indépendance stratégique renforcée (Politico EU).",
+      "pourquoi_ca_compte": "Le débat se déplace de la simple éthique vers la responsabilité juridique directe des concepteurs d'algorithmes devant les citoyens.",
       "sources": [
         {
           "nom": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/le-gouvernement-canadien-affirme-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia-20261201",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/emmanuel-macron-souhaite-que-les-entreprises-d-ia-soient-tenues-responsables-des-derapages-de-leurs-modeles-20261201",
           "type": "mainstream",
           "groupe_media": null
         },
         {
-          "nom": "BFM TV",
-          "url": "https://www.bfmtv.com/tech/le-gouvernement-canadien-affirme-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia_AN-202612010109.html",
+          "nom": "Politico EU",
+          "url": "https://www.politico.eu/article/5-choses-a-retenir-de-notre-entretien-avec-emmanuel-macron-sur-lia-et-la-tech/",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Axel Springer / KKR",
+            "proprietaire": "KKR (fonds d'investissement), Mathias Döpfner",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Scandale Nvidia : Jensen Huang auditionné par le Congrès américain",
+      "sous_section": "regulation",
+      "resume": "Le patron de Nvidia, Jensen Huang, a dû s'expliquer devant les élus américains suite à des accusations de transfert d'informations sensibles vers la Chine via une relation personnelle (Sud-Ouest, La Croix). Bien qu'il nie toute fuite de puces sous embargo, des membres du Congrès l'ont jugé « naïf » face au Parti communiste chinois (Ouest-France, Libération).",
+      "pourquoi_ca_compte": "Ce dossier illustre l'imbrication extrême entre vie privée des dirigeants tech, intérêts géopolitiques et sécurité nationale.",
+      "sources": [
+        {
+          "nom": "Ouest-France",
+          "url": "https://www.ouest-france.fr/monde/etats-unis/etats-unis-jensen-huang-juge-tres-naif-et-peu-transparent-par-des-poids-lourds-du-congres-americain-3ed2d5f0-ee00-11f1-abac-4b71c6510ef6",
+          "type": "mainstream",
+          "groupe_media": null
+        },
+        {
+          "nom": "Sud-Ouest",
+          "url": "https://www.sudouest.fr/international/affaire-nvidia-le-patron-jensen-huang-assure-au-congres-n-avoir-transmis-aucune-information-sensible-a-sa-maitresse-chinoise-31746244.php",
+          "type": "mainstream",
+          "groupe_media": null
+        },
+        {
+          "nom": "La Croix",
+          "url": "https://www.la-croix.com/sous-pression-le-patron-de-nvidia-jensen-huang-s-explique-devant-le-congres-americain-20261201",
+          "type": "mainstream",
+          "groupe_media": null
+        },
+        {
+          "nom": "Libération",
+          "url": "https://www.liberation.fr/economie/economie-numerique/nvidia-jensen-huang-assure-quil-na-pas-transmis-dinformations-sensibles-a-sa-maitresse-chinoise-20261201_WANIR6QFLNGQXF44JZLPL42RNA/",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "Libération",
+            "proprietaire": "Fonds de dotation",
+            "type_proprietaire": "fondation",
+            "orientation": "centre-gauche"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "L'informatique quantique française lève 245 millions d'euros",
+      "sous_section": "business",
+      "resume": "Les start-up Quandela et Quobly ont respectivement levé 130 et 115 millions d'euros pour accélérer le développement de l'informatique quantique en France (Next). Ces investissements s'inscrivent dans une bataille mondiale où la France tente de maintenir son rang grâce à des figures comme Pascale Senellart (Ouest-France).",
+      "pourquoi_ca_compte": "La maîtrise du quantique est la prochaine frontière de la puissance de calcul, indispensable pour la cryptographie et la recherche médicale de demain.",
+      "sources": [
+        {
+          "nom": "Next",
+          "url": "https://next.ink/271192/quantique-les-start-up-levent-des-millions-la-france-et-leurope-misent-des-milliards/",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "Ouest-France",
+          "url": "https://www.ouest-france.fr/sciences/portrait-dans-la-bataille-quantique-mondiale-la-francaise-pascale-senellart-est-en-premiere-ligne-7a70cc18-d166-11f1-95ba-26d2045f6620",
+          "type": "mainstream",
+          "groupe_media": null
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "L'IA générative bouscule le modèle économique des logiciels SaaS",
+      "sous_section": "business",
+      "resume": "L'essor des agents autonomes et des nouvelles interfaces d'IA remet en question le modèle classique du Software as a Service (SaaS). Les entreprises du secteur, comme ServiceNow, doivent adapter leurs interfaces pour intégrer ces agents qui transforment la manière dont les employés interagissent avec les outils numériques (BFM Business, BFM TV).",
+      "pourquoi_ca_compte": "Si l'IA remplace l'interface utilisateur, c'est toute l'économie de l'abonnement logiciel qui doit se réinventer.",
+      "sources": [
+        {
+          "nom": "BFM Business",
+          "url": "https://www.bfmtv.com/economie/replay-emissions/01-business/l-ia-va-t-elle-tuer-le-modele-saas-01-12_EN-202612010919.html",
           "type": "mainstream",
           "groupe_media": {
             "nom": "CMA CGM",
@@ -26,207 +166,39 @@
           }
         },
         {
-          "nom": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/01/au-canada-le-gouvernement-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia_6816979_3210.html",
+          "nom": "BFM TV",
+          "url": "https://www.bfmtv.com/economie/replay-emissions/01-business/video-l-ia-va-t-elle-tuer-le-modele-saas-01-12_VN-202612010942.html",
           "type": "mainstream",
           "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
             "type_proprietaire": "milliardaire",
             "orientation": "centre-droit"
           }
-        },
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Google permet enfin de refuser l'entraînement IA sans perdre son historique",
+      "sous_section": "societe",
+      "resume": "Google fait machine arrière sur sa politique de confidentialité en introduisant un paramètre permettant de conserver son historique de recherche tout en bloquant l'entraînement de ses modèles d'IA sur ces données (The Verge). Ce changement évite aux utilisateurs de choisir entre commodité et protection de la vie privée (Next).",
+      "pourquoi_ca_compte": "C'est une victoire pour le droit à la confidentialité : l'usage d'un service ne doit pas automatiquement valoir consentement pour l'exploitation de nos données personnelles par l'IA.",
+      "sources": [
         {
-          "nom": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+          "nom": "The Verge",
+          "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
           "type": "etranger",
           "groupe_media": {
-            "nom": "Scott Trust",
-            "proprietaire": "Scott Trust Limited",
-            "type_proprietaire": "fondation",
+            "nom": "Vox Media",
+            "proprietaire": "Vox Media Inc.",
+            "type_proprietaire": "independant",
             "orientation": "centre-gauche"
           }
         },
         {
-          "nom": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Al Jazeera Media Network",
-            "proprietaire": "État du Qatar",
-            "type_proprietaire": "etat",
-            "orientation": "variable"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Le PDG de Nvidia auditionné par le Congrès américain sur la Chine",
-      "sous_section": "regulation",
-      "resume": "Jensen Huang doit répondre aux commissions de la Chambre et du Sénat concernant des soupçons d'espionnage et le contournement des restrictions d'exportation de puces vers la Chine (Le Figaro, La Croix). En parallèle, Nvidia a annoncé de nouvelles mesures de traçabilité stricte de ses processeurs graphiques pour freiner le trafic illégal via des « neoclouds » (The Register, TechCrunch).",
-      "pourquoi_ca_compte": "Nvidia est le pivot de la puissance de calcul mondiale. Un durcissement législatif impacte directement l'équilibre géopolitique et la souveraineté technologique occidentale face à la Chine.",
-      "sources": [
-        {
-          "nom": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/affaire-nvidia-les-questions-qui-attendent-jensen-huang-au-congres-20261201",
-          "type": "mainstream",
-          "groupe_media": null
-        },
-        {
-          "nom": "La Croix",
-          "url": "https://www.la-croix.com/international/nvidia-son-pdg-jensen-huang-appele-a-s-expliquer-devant-le-congres-americain-20261130",
-          "type": "mainstream",
-          "groupe_media": null
-        },
-        {
-          "nom": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Yahoo (AOL / Oath)",
-            "proprietaire": "Apollo Global Management",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "The Register",
-          "url": "https://www.theregister.com/systems/2026/12/01/south-korean-think-tank-plots-how-to-preserve-memory-dominance-as-chinese-tech-catches-up/5313545",
-          "type": "etranger"
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Amazon lance des outils de productivité dopés aux agents IA",
-      "sous_section": "annonces",
-      "resume": "AWS a dévoilé ses versions IA-natives de Docs, Sheets et Slides pour concurrencer Microsoft et Google (TechCrunch). Ces outils intègrent des agents nommés « Quick » capables d'éditer des documents ou d'analyser des présentations de manière autonome (Ars Technica).",
-      "pourquoi_ca_compte": "L'automatisation du travail de bureau franchit une étape : l'IA ne se contente plus de suggérer, elle agit directement sur les fichiers de travail.",
-      "sources": [
-        {
-          "nom": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Yahoo (AOL / Oath)",
-            "proprietaire": "Apollo Global Management",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "Ars Technica",
-          "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Condé Nast",
-            "proprietaire": "Famille Newhouse (Advance Publications)",
-            "type_proprietaire": "famille",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Anthropic ralentit ses lancements pour privilégier la sécurité",
-      "sous_section": "societe",
-      "resume": "La startup Anthropic a officiellement freiné le développement de ses prochains modèles d'IA (Ouest-France). Le PDG Dario Amodei justifie ce choix par la nécessité de renforcer les garde-fous éthiques et les tests de sécurité avant toute mise sur le marché (La Croix).",
-      "pourquoi_ca_compte": "C'est un signal rare dans une industrie obsédée par la vitesse. Cela pose la question de savoir si la sécurité peut être un avantage compétitif ou un frein face à des rivaux plus agressifs.",
-      "sources": [
-        {
-          "nom": "Ouest-France",
-          "url": "https://www.ouest-france.fr/high-tech/intelligence-artificielle/anthropic-a-ralenti-le-rythme-de-developpement-de-son-nouveau-modele-dintelligence-artificielle-40065f84-ed13-11f1-8e4e-f44a9b15a834",
-          "type": "mainstream",
-          "groupe_media": null
-        },
-        {
-          "nom": "La Croix",
-          "url": "https://www.la-croix.com/societe/ia-anthropic-ralentit-le-rythme-de-developpement-de-ses-nouveaux-modeles-pour-les-securiser-20261130",
-          "type": "mainstream",
-          "groupe_media": null
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Nuvacore, startup de puces nouvelle génération, valorisée à 2,2 milliards",
-      "sous_section": "business",
-      "resume": "Huit mois seulement après sa création par des anciens d'Apple et Qualcomm, Nuvacore a levé 200 millions de dollars (TechCrunch). L'entreprise adopte une approche « core-first » pour repenser l'architecture des processeurs IA (The Register).",
-      "pourquoi_ca_compte": "Le marché cherche désespérément des alternatives à l'hégémonie de Nvidia, attirant des capitaux massifs vers de nouveaux concepts matériels.",
-      "sources": [
-        {
-          "nom": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Yahoo (AOL / Oath)",
-            "proprietaire": "Apollo Global Management",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "The Register",
-          "url": "https://www.theregister.com/systems/2026/11/30/nuvacore-200m-funding-round-putting-isa-on-the-back-burner/5313515",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "The Register",
-            "proprietaire": "Situation Publishing",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "L'IA générative piégée par les erreurs de calcul des ordinateurs",
-      "sous_section": "recherche",
-      "resume": "Une étude souligne que les erreurs des IA génératives en mathématiques ne sont pas seulement dues à la logique, mais à l'impossibilité pour les ordinateurs actuels de calculer certaines additions de manière exacte (Next). Parallèlement, des chercheurs observent une « capitulation cognitive » chez les utilisateurs qui acceptent les réponses des chatbots même quand elles sont fausses (20 Minutes).",
-      "pourquoi_ca_compte": "Cela remet en question la fiabilité de l'IA pour des tâches critiques et pointe un risque d'atrophie du sens critique chez les citoyens.",
-      "sources": [
-        {
           "nom": "Next",
-          "url": "https://next.ink/270755/les-ordinateurs-ne-savent-pas-bien-compter-et-ca-perturbe-les-ia-generatives/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "20 Minutes",
-          "url": "https://www.20minutes.fr/societe/4266056-20261130-ia-rend-stupides-peu-chercheurs-preferent-parler-capitulation",
-          "type": "mainstream",
-          "groupe_media": null
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Eric Bothorel proposé à la tête de l'Arcep",
-      "sous_section": "regulation",
-      "resume": "Emmanuel Macron a désigné le député Eric Bothorel, spécialiste du numérique chez Renaissance, pour présider le gendarme des télécoms (franceinfo). Il doit encore être auditionné par le Parlement pour confirmer sa nomination (Next).",
-      "pourquoi_ca_compte": "L'Arcep régule les infrastructures essentielles (fibre, 5G). Le choix d'un profil politique marqué sur la cybersécurité influencera la stratégie numérique française.",
-      "sources": [
-        {
-          "nom": "franceinfo",
-          "url": "https://www.franceinfo.fr/politique/le-depute-eric-bothorel-propose-par-emmanuel-macron-pour-etre-president-de-l-arcep-gendarme-des-telecoms_8307348.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "France Télévisions",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "Next",
-          "url": "https://next.ink/271063/eric-bothorel-bloque-en-adsl-propose-a-la-presidence-de-larcep/",
+          "url": "https://next.ink/271090/google-va-finalement-permettre-de-garder-son-historique-de-recherche-sans-entrainer-son-ia/",
           "type": "investigation",
           "groupe_media": {
             "nom": "Next (ex-Next INpact)",
@@ -239,14 +211,14 @@
       "lien": null
     },
     {
-      "titre": "Google déploie la vérification SMS pour les comptes bloqués",
+      "titre": "Le Canada menacé par des cyberattaques dopées à l'IA",
       "sous_section": "societe",
-      "resume": "Google étend l'utilisation de la vérification par SMS pour permettre aux utilisateurs de débloquer leurs comptes suspendus automatiquement (TechCrunch). Cette mesure vise à simplifier la récupération d'accès tout en luttant contre les robots (Ars Technica).",
-      "pourquoi_ca_compte": "Pour les citoyens, la perte d'accès à un compte Google est souvent une « mort numérique ». Faciliter la récupération est essentiel, mais renforce la dépendance au numéro de téléphone comme identité.",
+      "resume": "Le gouvernement canadien a averti qu'il pourrait suspendre certains services publics en ligne suite à une série d'attaques informatiques sophistiquées utilisant des outils d'IA (TechCrunch, NYT World). Ces attaques visent plusieurs ministères depuis plusieurs semaines, illustrant une nouvelle ère de menaces automatisées.",
+      "pourquoi_ca_compte": "L'IA démocratise les cyberattaques de haut niveau, mettant en péril l'accès des citoyens aux services de l'État.",
       "sources": [
         {
           "nom": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/",
+          "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
           "type": "etranger",
           "groupe_media": {
             "nom": "Yahoo (AOL / Oath)",
@@ -256,12 +228,12 @@
           }
         },
         {
-          "nom": "Ars Technica",
-          "url": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
+          "nom": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
           "type": "etranger",
           "groupe_media": {
-            "nom": "Condé Nast",
-            "proprietaire": "Famille Newhouse (Advance Publications)",
+            "nom": "The New York Times Company",
+            "proprietaire": "Famille Ochs-Sulzberger",
             "type_proprietaire": "famille",
             "orientation": "centre"
           }
@@ -270,14 +242,14 @@
       "lien": null
     },
     {
-      "titre": "Apple Music Replay 2026 : la bataille des données musicales",
-      "sous_section": "annonces",
-      "resume": "Apple a lancé sa rétrospective annuelle « Replay 2026 », devançant Spotify Wrapped (TechCrunch). Le service propose un nouveau tableau de bord historique retraçant les écoutes depuis l'inscription (Numerama).",
-      "pourquoi_ca_compte": "Ces outils transforment nos données de consommation culturelle en objets marketing viraux, renforçant l'emprise des plateformes sur nos goûts.",
+      "titre": "GTA VI : un succès commercial doublé d'une satire sociale",
+      "sous_section": "societe",
+      "resume": "Sorti le 19 novembre, Grand Theft Auto VI bat des records, y compris pour sa bande-son (Numerama). Au-delà du jeu, la presse souligne une satire féroce de la culture américaine contemporaine, épinglant autant les dérives des réseaux sociaux que les clivages politiques (Courrier international).",
+      "pourquoi_ca_compte": "Le jeu vidéo s'impose comme le miroir le plus influent — et parfois le plus critique — de nos sociétés numériques.",
       "sources": [
         {
           "nom": "Numerama",
-          "url": "https://www.numerama.com/pop-culture/2388137-apple-music-replay-2026-est-disponible-comment-acceder-a-votre-retrospective-de-lannee.html",
+          "url": "https://www.numerama.com/pop-culture/2389041-meme-la-bande-son-de-gta-6-entre-dans-lhistoire-avec-un-nouveau-record.html",
           "type": "mainstream",
           "groupe_media": {
             "nom": "Humanoid",
@@ -287,34 +259,45 @@
           }
         },
         {
-          "nom": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
+          "nom": "Courrier international",
+          "url": "https://www.courrierinternational.com/article/decryptage-gta-vi-un-excellent-jeu-video-et-une-mordante-satire-de-la-culture-americaine_291997",
           "type": "etranger",
           "groupe_media": {
-            "nom": "Yahoo (AOL / Oath)",
-            "proprietaire": "Apollo Global Management",
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
             "type_proprietaire": "milliardaire",
-            "orientation": "centre"
+            "orientation": "centre-droit"
           }
         }
       ],
       "lien": null
     },
     {
-      "titre": "Jefferies mise sur les projets IA de L'Oréal",
-      "sous_section": "business",
-      "resume": "Le cabinet d'analyse Jefferies a relevé son conseil sur l'action L'Oréal, pariant sur l'intégration massive de l'IA dans la stratégie du groupe de cosmétiques (BFM Business).",
-      "pourquoi_ca_compte": "L'IA n'est plus seulement un sujet tech mais devient un levier de valorisation boursière pour les fleurons de l'industrie traditionnelle française.",
+      "titre": "Climat : le seuil des 2°C franchi temporairement pour la première fois",
+      "sous_section": "societe",
+      "resume": "Les températures mondiales ont dépassé de 2°C les niveaux préindustriels pendant une semaine complète en novembre, un événement sans précédent moderne (Ars Technica). Bien que temporaire, ce franchissement est considéré comme un signe alarmant de l'accélération du réchauffement (NYT World).",
+      "pourquoi_ca_compte": "Ce jalon symbolique rappelle l'urgence climatique alors que les infrastructures technologiques (datacenters) pèsent de plus en plus lourd dans le bilan énergétique.",
       "sources": [
         {
-          "nom": "BFM Business",
-          "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/video-on-refait-la-seance-jefferies-releve-son-conseil-en-misant-sur-les-projets-ia-de-l-oreal-30-11_VN-202611300669.html",
-          "type": "mainstream",
+          "nom": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/",
+          "type": "etranger",
           "groupe_media": {
-            "nom": "CMA CGM",
-            "proprietaire": "Rodolphe Saadé",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
+            "nom": "Condé Nast",
+            "proprietaire": "Famille Newhouse (Advance Publications)",
+            "type_proprietaire": "famille",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "The New York Times Company",
+            "proprietaire": "Famille Ochs-Sulzberger",
+            "type_proprietaire": "famille",
+            "orientation": "centre"
           }
         }
       ],
@@ -322,58 +305,58 @@
     }
   ],
   "regard_croise_ia": {
-    "sujet": "La cyberattaque assistée par l'IA contre le gouvernement canadien",
-    "contexte": "Le 1er décembre 2026, Ottawa a révélé avoir subi des cyberattaques sophistiquées visant notamment ses systèmes de défense et d'exportation militaire, en utilisant des outils d'IA.",
+    "sujet": "L'audition de Jensen Huang (Nvidia) au Congrès : entre espionnage et souveraineté",
+    "contexte": "Le PDG de Nvidia, pilier mondial de l'IA, est auditionné par le Congrès américain suite à des soupçons de liens troubles avec une femme d'affaires chinoise et de possibles contournements d'embargos sur les puces.",
     "couvertures": [
       {
-        "source": "Le Figaro",
+        "source": "Libération",
         "type": "mainstream",
-        "angle": "Sécurité nationale et défense",
+        "angle": "Focus sur les accusations d'adultère et de contrebande de puces.",
         "ton": "factuel",
-        "url": "https://www.lefigaro.fr/secteur/high-tech/le-gouvernement-canadien-affirme-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia-20261201",
-        "citation_cle": "Celles-ci ont notamment touché un site fédéral chargé des licences d’exportations militaires.",
-        "groupe_media": null
-      },
-      {
-        "source": "The Guardian",
-        "type": "etranger",
-        "angle": "Impact sur les services publics",
-        "ton": "alarmiste",
-        "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
-        "citation_cle": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+        "url": "https://www.liberation.fr/economie/economie-numerique/nvidia-jensen-huang-assure-quil-na-pas-transmis-dinformations-sensibles-a-sa-maitresse-chinoise-20261201_WANIR6QFLNGQXF44JZLPL42RNA/",
+        "citation_cle": "Le patron de Nvidia a assuré que son entreprise n’avait jamais vendu de puces sous embargo à des clients liés à la Chine.",
         "groupe_media": {
-          "nom": "Scott Trust",
-          "proprietaire": "Scott Trust Limited",
+          "nom": "Libération",
+          "proprietaire": "Fonds de dotation",
           "type_proprietaire": "fondation",
           "orientation": "centre-gauche"
         }
       },
       {
-        "source": "Al Jazeera",
+        "source": "The Verge",
         "type": "etranger",
-        "angle": "Commerce et économie",
+        "angle": "Analyse de la pression politique et du chaos médiatique autour de l'audition.",
         "ton": "neutre",
-        "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks",
-        "citation_cle": "Foreign minister says Canada's trade portal was temporarily suspended following a security breach.",
+        "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+        "citation_cle": "Le parcours du combattant de Jensen Huang au Congrès ne fait que commencer.",
         "groupe_media": {
-          "nom": "Al Jazeera Media Network",
-          "proprietaire": "État du Qatar",
-          "type_proprietaire": "etat",
-          "orientation": "variable"
+          "nom": "Vox Media",
+          "proprietaire": "Vox Media Inc.",
+          "type_proprietaire": "independant",
+          "orientation": "centre-gauche"
         }
+      },
+      {
+        "source": "Ouest-France",
+        "type": "mainstream",
+        "angle": "Relais des critiques des élus sur la 'naïveté' du dirigeant.",
+        "ton": "critique",
+        "url": "https://www.ouest-france.fr/monde/etats-unis/etats-unis-jensen-huang-juge-tres-naif-et-peu-transparent-par-des-poids-lourds-du-congres-americain-3ed2d5f0-ee00-11f1-abac-4b71c6510ef6",
+        "citation_cle": "Des élus américains ont accusé mardi Jensen Huang d’avoir fait preuve de « naïveté » envers le Parti communiste chinois.",
+        "groupe_media": null
       }
     ],
-    "analyse_coherence": "La couverture de cette attaque est cohérente sur les faits techniques mais diverge sur les conséquences prioritaires. Les médias français (Le Figaro, Le Monde) se concentrent sur la dimension régalienne et la vulnérabilité des licences d'armes. À l'inverse, la presse internationale anglo-saxonne (The Guardian, Al Jazeera) met l'accent sur la perturbation concrète des services web pour les citoyens et l'impact sur les échanges commerciaux. Cette divergence illustre deux manières de percevoir la menace cyber : comme une atteinte à la souveraineté d'un côté, et comme une rupture de service public de l'autre. Le terme 'AI-enabled' est utilisé de manière systématique sans toutefois détailler la nature exacte de l'IA employée, ce qui pourrait suggérer une part de communication politique pour justifier la faille.",
+    "analyse_coherence": "La couverture de l'affaire Huang montre une convergence sur les faits bruts (l'audition et les démentis), mais les angles divergent selon la proximité géographique et thématique. La presse française (Libération, Sud-Ouest) insiste sur le côté 'scandale' (adultère/espionnage), tandis que les sources américaines (The Verge, TechCrunch) se concentrent sur les implications politiques à long terme pour Nvidia. On note un biais de méfiance marqué dans les sources citant les élus du Congrès (Ouest-France), où le terme 'naïveté' revient systématiquement pour qualifier la défense de Huang, suggérant une volonté politique d'encadrer plus strictement les fleurons de la tech pour des raisons de sécurité nationale.",
     "biais_detectes": [
-      "Usage du mot 'IA' comme un terme générique sans précision technique",
-      "Focalisation sur la menace étrangère sans mentionner de possibles failles internes"
+      "Personnalisation excessive du conflit géopolitique à travers le scandale privé",
+      "Ton soupçonneux des sources institutionnelles américaines relayé par la presse généraliste"
     ],
-    "ce_quil_faut_retenir": "L'IA n'est plus une menace théorique pour les États ; elle est activement utilisée pour paralyser des systèmes administratifs et militaires, forçant les gouvernements à une transparence inédite sur leurs vulnérabilités."
+    "ce_quil_faut_retenir": "L'IA n'est plus seulement une question de code, c'est un enjeu de sécurité d'État où la loyauté des dirigeants tech est désormais scrutée par le pouvoir politique."
   },
   "dernier_decryptage_slug": null,
   "meta": {
-    "nb_articles_ia": 211,
-    "nb_topics_ia": 65,
+    "nb_articles_ia": 196,
+    "nb_topics_ia": 68,
     "modele": "gemini/gemini-3-flash-preview",
     "version_pipeline": "5.0.0"
   }
