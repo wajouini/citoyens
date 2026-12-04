@@ -1,36 +1,47 @@
 {
   "sujet_du_jour": {
-    "titre": "Arrestation du général syrien Bassam al-Hassan : la justice française en action",
-    "rubrique": "international",
-    "pourquoi_important": "C'est une étape historique pour la justice internationale : un haut gradé du régime Assad est désormais aux mains de la France pour répondre d'attaques chimiques.",
+    "titre": "Nvidia : Jensen Huang sur le grill du Sénat américain",
+    "rubrique": "tech",
+    "pourquoi_important": "Le leader mondial des puces IA est accusé de failles de sécurité nationale majeures impliquant de la contrebande vers la Chine.",
     "faits": [
-      "L'ex-général Bassam al-Hassan a été extradé du Liban vers la France le 2 décembre 2026, après son arrestation à Beyrouth le 18 novembre.",
-      "Il a été immédiatement placé en rétention à l'aéroport de Roissy-Charles-de-Gaulle par l'Office central de lutte contre les crimes contre l'humanité .",
-      "Ancien conseiller de Bachar al-Assad, il est soupçonné de complicité de crimes contre l'humanité et de crimes de guerre pour son rôle dans les attaques chimiques de la Ghouta orientale en 2013.",
-      "Le Parquet national antiterroriste (PNAT) avait sollicité son extradition par voie diplomatique dès le 5 octobre 2026."
+      "Jensen Huang a admis devant la commission bancaire du Sénat que des puces Nvidia font l'objet d'un trafic vers la Chine via des réseaux de contrebande.",
+      "Le PDG a nié toute dissimulation intentionnelle mais a reconnu avoir manqué de prudence face aux risques d'espionnage.",
+      "L'audition fait suite à des révélations sur sa liaison avec Alice Huang, une femme d'affaires soupçonnée d'être un agent d'influence pour Pékin.",
+      "Une nouvelle audition, cette fois classifiée (secrète), est déjà programmée pour le 9 décembre devant la commission du renseignement de la Chambre."
     ],
-    "contexte": "Cette arrestation s'inscrit dans une enquête ouverte en France visant les responsabilités du régime syrien dans l'usage d'armes chimiques contre sa population. Bassam al-Hassan était sous le coup d'un mandat d'arrêt international depuis deux ans. Son extradition par le Liban marque un tournant dans la coopération judiciaire régionale sur les dossiers de crimes de guerre syriens.",
+    "contexte": "Cette audition du 3 décembre 2026 marque un tournant : une controverse d'entreprise devient une affaire d'État. Les élus américains, de façon bipartisane, s'inquiètent que l'avance technologique des États-Unis en IA soit compromise par des détournements de matériel vers les complexes militaires chinois, malgré les restrictions à l'exportation en vigueur.",
     "sources": [
       {
-        "nom": "Le Figaro",
-        "url": "https://www.lefigaro.fr/flash-actu/extrade-par-le-liban-l-ex-general-syrien-bassam-al-hassan-est-arrive-en-france-et-a-ete-place-en-retention-20261202",
-        "type": "mainstream",
+        "nom": "Senate Banking Committee",
+        "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+        "type": "institutionnel",
         "groupe_media": null
       },
       {
-        "nom": "The Guardian",
-        "url": "https://www.theguardian.com/world/2026/dec/02/syria-general-arrested-france-chemical-attacks-2013-bassam-al-hassan",
-        "type": "etranger",
+        "nom": "Le Monde",
+        "url": "https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html",
+        "type": "mainstream",
         "groupe_media": {
-          "nom": "Scott Trust",
-          "proprietaire": "Scott Trust Limited",
-          "type_proprietaire": "fondation",
-          "orientation": "centre-gauche"
+          "nom": "Groupe Le Monde",
+          "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+          "type_proprietaire": "milliardaire",
+          "orientation": "centre-droit"
+        }
+      },
+      {
+        "nom": "Courrier international",
+        "url": "https://www.courrierinternational.com/article/economie-le-patron-de-nvidia-passe-un-sale-quart-d-heure-devant-les-senateurs-americains_292515",
+        "type": "mainstream",
+        "groupe_media": {
+          "nom": "Groupe Le Monde",
+          "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+          "type_proprietaire": "milliardaire",
+          "orientation": "centre-droit"
         }
       },
       {
         "nom": "RFI",
-        "url": "https://www.rfi.fr/fr/moyen-orient/20261202-syrie-un-ancien-g%C3%A9n%C3%A9ral-du-r%C3%A9gime-assad-extrad%C3%A9-vers-la-france-depuis-le-liban",
+        "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261203-les-puces-nvidia-font-l-objet-d-une-contrebande-vers-l-%C3%A9tranger-reconna%C3%AEt-jensen-huang-lors-de-son-audition-au-s%C3%A9nat",
         "type": "mainstream",
         "groupe_media": {
           "nom": "France Médias Monde",
@@ -38,143 +49,71 @@
           "type_proprietaire": "etat",
           "orientation": "centre"
         }
-      },
-      {
-        "nom": "Anadolu Agency",
-        "url": "https://www.aa.com.tr/fr/moyen-orient/syrie-attaques-chimiques-de-2013-bassam-al-hassan-remis-par-le-liban-%C3%A0-la-justice-francaise/4145948",
-        "type": "etranger",
-        "groupe_media": null
       }
     ],
-    "lien": null
+    "lien": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf"
   },
   "france": [
     {
-      "titre": "Relance du nucléaire : Macron annonce 8 nouveaux EPR2",
-      "rubrique": "economie",
-      "resume": "Emmanuel Macron a annoncé la construction de huit réacteurs nucléaires supplémentaires, s'ajoutant aux six déjà programmés depuis le discours de Belfort en 2022. Cette décision intervient alors que RTE alerte sur l'explosion des besoins électriques liés à la décarbonation de l'économie.",
+      "titre": "Vers la reconnaissance du cancer du sein comme maladie professionnelle",
+      "rubrique": "societe",
+      "resume": "L'Assemblée nationale a adopté à l'unanimité une résolution invitant le gouvernement à inscrire le cancer du sein dans les tableaux de maladies professionnelles. Porté par Danielle Simonnet, ce texte cible particulièrement les risques liés au travail de nuit, classé comme cancérogène probable.",
       "sources": [
         {
-          "nom": "Numerama",
-          "url": "https://www.numerama.com/sciences/2390411-la-france-aura-besoin-de-plus-delectricite-macron-promet-8-reacteurs-nucleaires-epr2-en-plus.html",
+          "nom": "L'Obs",
+          "url": "https://www.nouvelobs.com/politique/20261203.OBS128771/la-reconnaissance-du-cancer-du-sein-comme-maladie-professionnelle-facilitee-par-l-assemblee-ce-que-ca-va-changer.html",
           "type": "mainstream",
-          "groupe_media": {
-            "nom": "Humanoid",
-            "proprietaire": "Humanoid (indépendant)",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
+          "groupe_media": null
         },
         {
-          "nom": "Reporterre",
-          "url": "https://reporterre.net/8-nouveaux-reacteurs-nucleaires-EPR2-annonces-par-Macron",
+          "nom": "Basta!",
+          "url": "https://basta.media/Proposition-Parlement-reconnaitre-cancer-sein-comme-maladie-professionelle-entretien-Anne-Marchand",
           "type": "investigation",
           "groupe_media": {
-            "nom": "Reporterre",
-            "proprietaire": "Association La Pile",
+            "nom": "Basta!",
+            "proprietaire": "Association Basta!",
             "type_proprietaire": "independant",
             "orientation": "gauche"
           }
-        },
-        {
-          "nom": "RTE",
-          "url": "https://assets.rte-france.com/prod/public/2026-12/2026-12-02-dossier-fe-point-etape.pdf",
-          "type": "institutionnel",
-          "groupe_media": null
         }
       ],
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0386_texte-adopte-seance"
+    },
+    {
+      "titre": "Air France-KLM devient Aravel Group",
+      "rubrique": "economie",
+      "resume": "Le groupe aérien a dévoilé sa nouvelle identité, Aravel Group (pour 'Art of Travel'). Ce changement de nom vise à clarifier l'organisation du groupe alors qu'il envisage l'intégration de Scandinavian Airlines (SAS) sous la direction de Benjamin Smith.",
+      "sources": [],
       "lien": null
     },
     {
-      "titre": "Cyberattaque majeure à la BRED Banque Populaire",
-      "rubrique": "tech",
-      "resume": "La banque a confirmé une fuite de données et a suspendu préventivement ses services en ligne (site et applications) depuis le 1er décembre. Certaines transactions ont été bloquées pour protéger les avoirs des clients après une intrusion informatique ciblée.",
-      "sources": [
-        {
-          "nom": "Next",
-          "url": "https://next.ink/brief-article/bred-banque-populaire-victime-dune-cyberattaque-le-site-web-et-les-apps-suspendus/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "Numerama",
-          "url": "https://www.numerama.com/cyberguerre/2390289-cyberattaque-a-la-bred-banque-populaire-letablissement-coupe-lacces-a-ses-services-en-ligne.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Humanoid",
-            "proprietaire": "Humanoid (indépendant)",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Édouard Philippe étrille le second quinquennat Macron",
-      "rubrique": "politique",
-      "resume": "L'ancien Premier ministre a qualifié le second mandat d'Emmanuel Macron de « plus raté de la Ve République ». En perte de vitesse dans les sondages pour 2027, il dénonce une gestion budgétaire laxiste post-Covid.",
-      "sources": [
-        {
-          "nom": "Le Figaro",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-sondage-second-tour-edouard-philippe-teddy-riner-20261202",
-          "type": "mainstream",
-          "groupe_media": null
-        },
-        {
-          "nom": "BFM TV",
-          "url": "https://www.bfmtv.com/politique/elections/presidentielle/je-pense-qu-il-sera-le-plus-rate-de-la-ve-republique-edouard-philippe-tacle-le-second-quinquennat-d-emmanuel-macron_AN-202612020973.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "CMA CGM",
-            "proprietaire": "Rodolphe Saadé",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        }
-      ],
+      "titre": "Indemnisation des maisons fissurées : un pas en avant",
+      "rubrique": "societe",
+      "resume": "Les députés ont voté à l'unanimité une proposition de loi pour mieux indemniser les propriétaires de maisons victimes du retrait-gonflement des argiles lié à la sécheresse. Le texte, porté par les Écologistes, doit maintenant retourner devant le Sénat.",
+      "sources": [],
       "lien": null
     }
   ],
   "monde": [
     {
-      "titre": "Ukraine : frappes russes meurtrières et ambassade allemande touchée",
-      "pays": "Ukraine",
-      "resume": "Des frappes russes diurnes ont fait au moins 24 morts à travers le pays, dont dix à Kiev. L'ambassade d'Allemagne dans la capitale a été endommagée, tandis que l'Otan reste divisée sur la défense antiaérienne directe du territoire ukrainien.",
+      "titre": "Venezuela : Edmundo González rentre d'exil",
+      "pays": "Venezuela",
+      "resume": "Le leader de l'opposition, considéré par une partie de la communauté internationale comme le vainqueur légitime de l'élection de 2024, est de retour au pays après avoir fui en Espagne. Ce retour intervient dans un climat de tension extrême avec le régime de Nicolás Maduro.",
       "sources": [
         {
-          "nom": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261202-ukraine-17-morts-dans-des-frappes-russes-l-ambassade-allemande-endommag%C3%A9e-%C3%A0-kiev",
-          "type": "mainstream",
+          "nom": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+          "type": "etranger",
           "groupe_media": {
-            "nom": "France Médias Monde",
-            "proprietaire": "État français",
+            "nom": "BBC",
+            "proprietaire": "État britannique",
             "type_proprietaire": "etat",
             "orientation": "centre"
           }
         },
         {
-          "nom": "La Croix",
-          "url": "https://www.la-croix.com/international/ukraine-russie-jour-1743-point-conflit-ukrainien-poutine-aujourdhui-20261202",
-          "type": "mainstream",
-          "groupe_media": null
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Liban : Colère de la rue face au désarmement du Hezbollah",
-      "pays": "Liban",
-      "resume": "Des partisans du Hezbollah ont bloqué les axes routiers de Beyrouth après la décision inédite du gouvernement de renvoyer certains membres du mouvement devant la justice. Le climat social se tend face aux pressions pour réformer le statut de la milice pro-iranienne.",
-      "sources": [
-        {
           "nom": "NYT World",
-          "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+          "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
           "type": "etranger",
           "groupe_media": {
             "nom": "The New York Times Company",
@@ -185,200 +124,239 @@
         }
       ],
       "lien": null
+    },
+    {
+      "titre": "Éthiopie : Abiy Ahmed renforce son pouvoir par la Constitution",
+      "pays": "Éthiopie",
+      "resume": "Le Parlement éthiopien a adopté une réforme fusionnant les postes de Premier ministre et de président. Abiy Ahmed devient ainsi un chef d'État aux pouvoirs considérablement élargis, une première réforme constitutionnelle en 32 ans dénoncée comme une dérive autoritaire.",
+      "sources": [
+        {
+          "nom": "RFI",
+          "url": "https://www.rfi.fr/fr/afrique/20261204-%C3%A9thiopie-gr%C3%A2ce-%C3%A0-une-r%C3%A9forme-de-la-constitution-abiy-ahmed-cumulera-les-postes-de-premier-ministre-et-de-pr%C3%A9sident",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "France Médias Monde",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "BBC",
+            "proprietaire": "État britannique",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": null
     }
   ],
   "regard_croise": {
-    "sujet": "L'audition de Jensen Huang (Nvidia) devant le Congrès américain",
-    "rubrique": "tech",
-    "contexte": "Le PDG de Nvidia, Jensen Huang, a été auditionné pendant douze heures par les élus américains au sujet du détournement de ses puces vers la Chine et de ses liens politiques.",
+    "sujet": "Mise en examen de Bassam al-Hassan pour crimes de guerre en Syrie",
+    "rubrique": "international",
+    "contexte": "L'ex-général syrien Bassam al-Hassan, proche conseiller de Bachar al-Assad, a été extradé du Liban vers la France. Il est mis en examen pour sa responsabilité présumée dans les attaques au gaz sarin de 2013.",
     "couvertures": [
-      {
-        "source": "Next",
-        "type": "investigation",
-        "angle": "Focus sur les aveux de failles techniques et stratégiques.",
-        "ton": "critique",
-        "url": "https://next.ink/271488/nvidia-jensen-huang-admet-de-graves-erreurs-mais-il-a-du-mal-a-convaincre/",
-        "citation_cle": "Jensen Huang admet « de graves erreurs », mais il a du mal à convaincre.",
-        "auteur": "Mickael Bazoge",
-        "proprietaire_contexte": "Équipe fondatrice (indépendant)",
-        "orientation_source": "Tech indépendante",
-        "groupe_media": {
-          "nom": "Next (ex-Next INpact)",
-          "proprietaire": "Équipe fondatrice",
-          "type_proprietaire": "independant",
-          "orientation": "centre"
-        }
-      },
-      {
-        "source": "L'Obs",
-        "type": "mainstream",
-        "angle": "Mise en avant des scandales personnels et politiques (Trump, adultère).",
-        "ton": "alarmiste",
-        "url": "https://www.nouvelobs.com/monde/20261202.OBS122027/puces-adultere-trump-jensen-huang-pdg-de-nvidia-etrille-par-des-poids-lourds-du-parlement-americain-apres-son-audition.html",
-        "citation_cle": "Jensen Huang étrillé par des poids lourds du Parlement américain après son audition.",
-        "auteur": "Service Actu",
-        "proprietaire_contexte": "Groupe L'Obs",
-        "orientation_source": "Centre-gauche",
-        "groupe_media": null
-      },
       {
         "source": "franceinfo",
         "type": "mainstream",
-        "angle": "Synthèse factuelle sur la naïveté supposée face à Pékin.",
+        "angle": "Focus sur la dimension judiciaire et les chefs d'accusation.",
         "ton": "factuel",
-        "url": "https://www.franceinfo.fr/internet/nvidia/il-a-ete-tres-naif-ce-qu-il-faut-retenir-de-l-audition-du-pdg-de-nvidia-jensen-huang-devant-le-congres-americain_8310798.html#xtor=RSS-3-[lestitres]",
-        "citation_cle": "Il a admis sous serment que des produits de sa société avaient bien été détournées vers la Chine.",
+        "url": "https://www.franceinfo.fr/monde/revolte-en-syrie/attaques-chimiques-en-syrie-l-ex-general-bassam-al-hassan-mis-en-examen-en-france-pour-complicite-de-crimes-contre-l-humanite_8313012.html#xtor=RSS-3-[lestitres]",
+        "citation_cle": "L'ex-conseiller aux affaires stratégiques de Bachar al-Assad est soupçonné d'être impliqué dans des attaques au gaz sarin qui ont fait plus de 1 400 morts.",
         "auteur": null,
         "proprietaire_contexte": "État français",
-        "orientation_source": "Service public",
+        "orientation_source": "Centre",
         "groupe_media": {
           "nom": "France Télévisions",
           "proprietaire": "État français",
           "type_proprietaire": "etat",
           "orientation": "centre"
         }
+      },
+      {
+        "source": "France 24 FR",
+        "type": "mainstream",
+        "angle": "Mise en perspective historique avec le régime d'Assad.",
+        "ton": "factuel",
+        "url": "https://www.france24.com/fr/france/20261203-attaques-chimiques-syrie-2013-ex-g%C3%A9n%C3%A9ral-al-hassan-mis-examen-%C3%A9crou%C3%A9-france",
+        "citation_cle": "Mis en examen jeudi pour complicité de crimes contre l'humanité et de guerre.",
+        "auteur": "FRANCE 24",
+        "proprietaire_contexte": "État français",
+        "orientation_source": "Centre",
+        "groupe_media": {
+          "nom": "France Médias Monde",
+          "proprietaire": "État français",
+          "type_proprietaire": "etat",
+          "orientation": "centre"
+        }
+      },
+      {
+        "source": "France 24 EN",
+        "type": "etranger",
+        "angle": "Souligne l'importance de l'extradition depuis le Liban.",
+        "ton": "neutre",
+        "url": "https://www.france24.com/en/france/20261203-france-holds-former-assad-adviser-for-war-crimes-over-2013-syria-chemical-attacks",
+        "citation_cle": "Hassan was placed in detention after he was extradited to France from Lebanon on Wednesday.",
+        "auteur": "FRANCE 24",
+        "proprietaire_contexte": "État français",
+        "orientation_source": "Centre",
+        "groupe_media": {
+          "nom": "France Médias Monde",
+          "proprietaire": "État français",
+          "type_proprietaire": "etat",
+          "orientation": "centre"
+        }
       }
     ],
-    "analyse_coherence": "L'analyse des couvertures révèle un traitement à deux vitesses. Tandis que les médias spécialisés comme Next se concentrent sur la responsabilité industrielle et l'incapacité de Nvidia à contrôler sa chaîne d'approvisionnement, la presse généraliste (L'Obs, franceinfo) bascule rapidement vers le sensationnalisme politique et personnel. On observe un double standard flagrant dans le traitement de la 'naïveté' de Huang : présentée comme une erreur stratégique par certains, elle est instrumentalisée par d'autres pour souligner une proximité ambiguë avec l'administration Trump. La dimension impérialiste du dossier — le contrôle des technologies de pointe comme arme géopolitique — est largement évacuée au profit d'une mise en scène théâtrale de l'audition. Le ton varie du factuel institutionnel au réquisitoire moral, illustrant la difficulté des médias à traiter de la souveraineté technologique sans tomber dans la personnalisation du conflit.",
+    "analyse_coherence": "L'analyse de la couverture médiatique de la mise en examen de Bassam al-Hassan révèle une rare unanimité factuelle, centrée sur la compétence universelle de la justice française pour les crimes contre l'humanité. Cependant, on note un silence relatif sur le rôle politique de cette extradition dans le contexte des relations franco-libanaises actuelles. Alors que les médias de service public (France 24, franceinfo) insistent lourdement sur le bilan humain des attaques chimiques (1 400 morts), ils omettent de questionner pourquoi cette procédure aboutit seulement 13 ans après les faits. Le traitement reste très institutionnel, sans remise en question des délais de la justice internationale ou des pressions diplomatiques qui ont permis cette extradition soudaine. On observe une cohérence dans l'application du droit international ici, contrastant parfois avec la timidité de ces mêmes sources lorsqu'il s'agit de crimes de guerre documentés dans d'autres zones de conflit où les alliances diplomatiques françaises sont plus directes.",
     "biais_detectes": [
-      "Sensationnalisme sur la vie privée",
-      "Personnalisation des enjeux géopolitiques",
-      "Biais atlantiste sur la menace chinoise"
+      "Cadrage institutionnel",
+      "Absence d'analyse des délais judiciaires"
     ],
-    "ce_quil_faut_retenir": "Le leader mondial de l'IA reconnaît avoir perdu le contrôle de la distribution de ses puces les plus sensibles, un aveu qui fragilise la position de force des États-Unis dans la guerre technologique avec la Chine."
+    "ce_quil_faut_retenir": "La France utilise sa compétence universelle pour juger un haut dignitaire syrien, marquant une étape majeure pour la justice des victimes du gaz sarin, malgré le temps écoulé."
   },
   "regard_etranger": [
     {
+      "source": "The Guardian",
+      "pays": "Royaume-Uni",
+      "titre": "Le Canada abandonne ses objectifs climatiques de 2030",
+      "titre_original": "Carney ditches Canada’s 2030 emissions target",
+      "angle": "Analyse de l'échec de la politique environnementale canadienne sous Mark Carney.",
+      "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+      "groupe_media": {
+        "nom": "Scott Trust",
+        "proprietaire": "Scott Trust Limited",
+        "type_proprietaire": "fondation",
+        "orientation": "centre-gauche"
+      }
+    },
+    {
       "source": "Al Jazeera",
       "pays": "Qatar",
-      "titre": "Achraf Hakimi et Temwa Chawinga sacrés joueurs africains de l'année 2026",
-      "titre_original": "Achraf Hakimi, Temwa Chawinga win 2026 African Player of the Year awards",
-      "angle": "Célébration de l'excellence sportive du Sud global, avec un focus sur le doublé du Maroc.",
-      "url": "https://www.aljazeera.com/sports/2026/12/2/achraf-hakimi-temwa-chawinga-win-2026-african-player-of-the-year-awards?traffic_source=rss",
+      "titre": "Démission au Musée canadien des droits de la personne après une polémique sur la Nakba",
+      "titre_original": "Canadian Museum for Human Rights CEO quits following Nakba exhibit backlash",
+      "angle": "Regard critique sur la liberté d'expression et les pressions mémorielles au Canada.",
+      "url": "https://www.aljazeera.com/news/2026/12/4/canadian-museum-for-human-rights-ceo-quits-following-nakba-exhibit-backlash?traffic_source=rss",
       "groupe_media": {
         "nom": "Al Jazeera Media Network",
         "proprietaire": "État du Qatar",
         "type_proprietaire": "etat",
         "orientation": "variable"
       }
-    },
-    {
-      "source": "The Register",
-      "pays": "Royaume-Uni",
-      "titre": "Des joueurs de Borderlands 3 aident à cartographier les maladies intestinales",
-      "titre_original": "Scientists enlisted gamers to help uncover gut disease links in poop data",
-      "angle": "Un regard amusé mais rigoureux sur la science participative via le jeu vidéo.",
-      "url": "https://www.theregister.com/science/2026/12/02/scientists-enlisted-gamers-to-help-uncover-gut-disease-links-in-poop-data/5314038",
-      "groupe_media": {
-        "nom": "The Register",
-        "proprietaire": "Situation Publishing",
-        "type_proprietaire": "independant",
-        "orientation": "centre"
-      }
     }
   ],
   "chiffre_du_jour": {
-    "valeur": "5 366",
-    "contexte": "Nombre total de morts confirmés lors des inondations d'août au Népal, après la déclaration officielle du décès de 3 915 disparus.",
-    "source": "franceinfo",
-    "source_url": "https://www.franceinfo.fr"
+    "valeur": "2026",
+    "contexte": "L'année 2026 est officiellement classée comme la plus chaude jamais enregistrée en France par Météo-France.",
+    "source": "Mediapart",
+    "source_url": "https://www.mediapart.fr"
   },
   "a_surveiller": [
     {
-      "date": "2026-12-08",
-      "evenement": "Conseil de politique nucléaire pour préciser le calendrier des 8 nouveaux réacteurs",
-      "type": "commission",
-      "lien": null
+      "date": "2026-12-09",
+      "evenement": "Audition classifiée de Jensen Huang (Nvidia) devant la commission du renseignement de la Chambre",
+      "type": "audition",
+      "lien": "https://intelligence.house.gov/2026/12/02/crawford-requests-nvidias-jensen-huang-appear-for-classified-hearing-before-house-intel-committee/"
     }
   ],
   "signal_faible": [
     {
-      "titre": "L'angle mort de la transition : 43% des batteries usagées disparaissent",
-      "rubrique": "economie",
-      "resume": "Un rapport de l'ONU (UNITAR) révèle que sur 15,6 millions de tonnes de batteries en fin de vie en 2024, près de la moitié échappe à tout traçage et recyclage officiel, menaçant de créer une pollution massive.",
+      "titre": "Lille : la résurgence violente de l'ultradroite",
+      "rubrique": "societe",
+      "resume": "Deux enquêtes révèlent que malgré la dissolution du bar 'La Citadelle', la mouvance néofasciste lilloise s'est réorganisée sous le nom de 'Nouvelle Droite', multipliant les agressions contre des étudiants.",
       "sources": [
         {
-          "nom": "Reporterre",
-          "url": "https://reporterre.net/Le-monde-s-electrifie-et-les-batteries-s-accumulent-sans-qu-on-sache-quoi-en-faire",
+          "nom": "StreetPress",
+          "url": "https://www.streetpress.com/1796143137-lille-extreme-droite-identitaires-offensive-ville-resiste-arnaud-deslandes-groupuscules/",
+          "type": "investigation"
+        },
+        {
+          "nom": "Médiacités",
+          "url": "https://www.mediacites.fr/enquete/lille/2026/12/03/a-lille-une-extreme-droite-a-loffensive-dans-une-ville-qui-resiste/",
           "type": "investigation"
         }
       ],
-      "pourquoi_signal": "Ce sujet est politiquement invisible car il questionne la durabilité réelle de l'électrification massive prônée par les gouvernements."
+      "pourquoi_signal": "Le sujet est traité localement mais signale une défaillance de l'État dans l'application réelle des décrets de dissolution."
     },
     {
-      "titre": "Désert médical carcéral à Strasbourg",
-      "rubrique": "societe",
-      "resume": "Depuis fin novembre, la maison d'arrêt de Strasbourg ne dispose plus de médecin au sein de son unité sanitaire. Les soignants alertent sur des risques vitaux pour les détenus.",
+      "titre": "Moldavie : l'ingérence russe via l'IPTV et les VPN",
+      "rubrique": "tech",
+      "resume": "Une étude de l'IRSEM documente comment la propagande russe contourne les blocages en Moldavie via des boîtiers IPTV et des applications comme HaiTV, créant un 'dernier kilomètre' de désinformation.",
       "sources": [
         {
-          "nom": "Rue89 Strasbourg",
-          "url": "https://www.rue89strasbourg.com/prison-strasbourg-detenus-ont-plus-medecin-411435",
+          "nom": "Next",
+          "url": "https://next.ink/270680/en-moldavie-lingerence-russe-passe-aussi-par-les-iptv-et-les-vpn/",
           "type": "investigation"
         }
       ],
-      "pourquoi_signal": "L'absence de soins en prison est un sujet systématiquement relégué au second plan malgré les obligations de l'État."
+      "pourquoi_signal": "Cette méthode technique de contournement est souvent ignorée au profit de l'analyse des réseaux sociaux classiques."
     }
   ],
   "alerte_editoriale": [
     {
-      "titre": "RN : L'ombre de Frédéric Chatillon plane toujours sur Marine Le Pen",
-      "rubrique": "politique",
-      "resume": "Des images révèlent la présence d'Andréa Kotarac, porte-parole de Marine Le Pen, au mariage de Frédéric Chatillon, ex-leader du GUD et figure centrale des affaires financières du parti.",
+      "titre": "Calvaire des veaux : le scandale du transport maritime",
+      "rubrique": "societe",
+      "resume": "Des vidéos révèlent des maltraitances systématiques sur des veaux non sevrés transitant par Cherbourg : animaux frappés, affamés et privés de repos en violation des règles européennes.",
       "axes_concernes": [
-        "antifascisme",
-        "justice_sociale"
+        "justice_sociale",
+        "ecologie_sociale"
       ],
-      "analyse": "Cette proximité contredit frontalement la stratégie de 'dédiabolisation' du RN. Elle souligne la persistance de réseaux radicaux au cœur du dispositif de pouvoir de Marine Le Pen, alors même que ces acteurs sont impliqués dans des enquêtes pour fuites au ministère de l'Intérieur.",
+      "analyse": "Ce sujet illustre la primauté de la rentabilité de l'agro-industrie sur le droit européen et le bien-être animal. Le manque de contrôles effectifs de l'État français au poste de Couville constitue une faute majeure que nous dénonçons au nom de l'éthique du vivant.",
       "sources": [
         {
-          "nom": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/france/021226/video-le-porte-parole-de-marine-le-pen-au-mariage-du-nazi-convaincu-frederic-chatillon",
-          "type": "investigation"
+          "nom": "Libération",
+          "url": "https://www.liberation.fr/environnement/animaux/frappes-jetes-au-sol-prives-de-nourriture-le-calvaire-des-veaux-transportes-de-lirlande-a-cherbourg-20261203_UANO7YADYVCZDHB625POG4FAW4/",
+          "type": "mainstream"
         },
         {
-          "nom": "Libération",
-          "url": "https://www.liberation.fr/politique/elections/le-porte-parole-de-la-campagne-de-marine-le-pen-etait-present-au-mariage-du-neofasciste-frederic-chatillon-20261202_JZIQJTVNIFH6FP5KQ26SBVYKZM/",
-          "type": "mainstream"
+          "nom": "Reporterre",
+          "url": null,
+          "type": "investigation"
         }
       ]
     },
     {
-      "titre": "Bougainville : Le déni d'indépendance par la force",
-      "rubrique": "international",
-      "resume": "La Papouasie-Nouvelle-Guinée a officiellement rejeté les résultats du référendum d'indépendance de 2019 à Bougainville (98% pour le oui), ravivant les tensions coloniales.",
+      "titre": "Guyane : Restitution de dépouilles victimes de 'zoos humains'",
+      "rubrique": "societe",
+      "resume": "La France restitue à la Guyane six dépouilles d'Amérindiens Kali’na et Arawak, morts à Paris il y a 130 ans après avoir été exposés comme des attractions.",
       "axes_concernes": [
-        "droit_international",
-        "colonialisme"
+        "colonialisme",
+        "droits_humains"
       ],
-      "analyse": "Le refus de respecter un processus démocratique d'autodétermination, motivé par des intérêts miniers et géopolitiques (Chine), constitue une violation flagrante du droit international. Le silence de la communauté internationale sur ce dossier illustre un double standard par rapport à d'autres luttes d'indépendance.",
+      "analyse": "Cette restitution tardive rappelle l'horreur des zoos humains et la nécessité d'une décolonisation des musées nationaux. C'est un acte de justice mémorielle essentiel pour les peuples autochtones de Guyane.",
       "sources": [
         {
-          "nom": "L'Humanité",
-          "url": "https://www.humanite.fr/environnement/asie-pacifique/la-papouasie-nouvelle-guinee-rejette-lindependance-de-bougainville-et-ravive-le-spectre-de-la-guerre-civile",
+          "nom": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261204-paris-restitue-%C3%A0-la-guyane-six-d%C3%A9pouilles-d-am%C3%A9rindiens-gard%C3%A9es-au-mus%C3%A9e-de-l-homme",
           "type": "mainstream"
         },
         {
-          "nom": "La Croix",
-          "url": "https://www.la-croix.com/international/ile-bougainville-la-papouasie-nouvelle-guinee-refuse-l-independance-tant-attendue-20261202",
+          "nom": "Sud-Ouest",
+          "url": "https://www.sudouest.fr/societe/les-restes-de-six-amerindiens-morts-dans-des-zoos-humains-a-paris-restitues-a-la-guyane-130-ans-apres-31775596.php",
           "type": "mainstream"
         }
       ]
     }
   ],
-  "date": "2026-12-03",
-  "genere_a": "2026-12-03T05:35:20.605Z",
+  "date": "2026-12-04",
+  "genere_a": "2026-12-04T05:35:08.305Z",
   "meta": {
-    "nb_articles_analyses": 728,
-    "nb_topics": 237,
+    "nb_articles_analyses": 758,
+    "nb_topics": 227,
     "nb_topics_selectionnes": 14,
-    "nb_articles_dans_selection": 35,
-    "sources_francaises": 500,
-    "sources_etrangeres": 228,
+    "nb_articles_dans_selection": 37,
+    "sources_francaises": 496,
+    "sources_etrangeres": 262,
     "rubriques_couvertes": [
-      "international",
-      "economie",
       "tech",
-      "politique"
+      "societe",
+      "economie",
+      "international"
     ],
     "modele": "openai/gpt-5.2+web-search (rédaction: gemini/gemini-3-flash-preview)",
     "version_pipeline": "4.1.0-gpt-search"
