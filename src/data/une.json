@@ -1,138 +1,144 @@
 {
   "sujet_du_jour": {
-    "titre": "Nvidia : Jensen Huang sur le grill du Sénat américain",
-    "rubrique": "tech",
-    "pourquoi_important": "Le leader mondial des puces IA est accusé de failles de sécurité nationale majeures impliquant de la contrebande vers la Chine.",
+    "titre": "Andreas Malm : l'expulsion d'un intellectuel qui fracture le débat public",
+    "rubrique": "societe",
+    "pourquoi_important": "Elle marque un tournant dans l'usage des mesures administratives d'expulsion contre des universitaires étrangers pour leurs opinions politiques.",
     "faits": [
-      "Jensen Huang a admis devant la commission bancaire du Sénat que des puces Nvidia font l'objet d'un trafic vers la Chine via des réseaux de contrebande.",
-      "Le PDG a nié toute dissimulation intentionnelle mais a reconnu avoir manqué de prudence face aux risques d'espionnage.",
-      "L'audition fait suite à des révélations sur sa liaison avec Alice Huang, une femme d'affaires soupçonnée d'être un agent d'influence pour Pékin.",
-      "Une nouvelle audition, cette fois classifiée (secrète), est déjà programmée pour le 9 décembre devant la commission du renseignement de la Chambre."
+      "L'universitaire suédois Andreas Malm, théoricien de l'écologie radicale, a été interpellé à Paris le 3 décembre et expulsé vers Stockholm le 4 décembre (Le Parisien.",
+      "Le ministre de l'Intérieur, Laurent Nuñez, a justifié l'arrêté par une 'atteinte aux intérêts de la France' liée aux propos de Malm sur le 7-Octobre (France 24, RFI).",
+      "L'Université Paris 1 Panthéon-Sorbonne a dû annuler la conférence prévue avec le chercheur suite à son arrestation .",
+      "Un recours a été déposé devant le tribunal administratif de Paris, avec une audience prévue le 5 décembre (Le Monde)."
     ],
-    "contexte": "Cette audition du 3 décembre 2026 marque un tournant : une controverse d'entreprise devient une affaire d'État. Les élus américains, de façon bipartisane, s'inquiètent que l'avance technologique des États-Unis en IA soit compromise par des détournements de matériel vers les complexes militaires chinois, malgré les restrictions à l'exportation en vigueur.",
+    "contexte": "Andreas Malm est une figure mondiale de l'écologie radicale, auteur de 'Comment saboter un pipeline'. Son expulsion intervient dans un climat de tension croissante autour de la solidarité avec la Palestine et de la criminalisation des mouvements écologistes. Ses soutiens dénoncent une dérive autoritaire et un précédent dangereux pour la liberté académique, tandis que le gouvernement invoque la préservation de l'ordre public face à des discours jugés apologétiques du terrorisme.",
     "sources": [
       {
-        "nom": "Senate Banking Committee",
-        "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
-        "type": "institutionnel",
+        "nom": "Le Monde",
+        "url": "https://www.lemonde.fr/societe/article/2026/12/04/l-arrestation-a-paris-suivie-de-l-expulsion-du-chercheur-suedois-controverse-andreas-malm-suscitent-l-indignation_6818305_3224.html",
+        "type": "mainstream",
+        "groupe_media": {
+          "nom": "Groupe Le Monde",
+          "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+          "type_proprietaire": "milliardaire",
+          "orientation": "centre-droit"
+        }
+      },
+      {
+        "nom": "Reporterre",
+        "url": "https://reporterre.net/Ecologie-radicale-Palestine-qui-est-Andreas-Malm-l-intellectuel-suedois-expulse-de-France",
+        "type": "investigation",
+        "groupe_media": {
+          "nom": "Reporterre",
+          "proprietaire": "Association La Pile",
+          "type_proprietaire": "independant",
+          "orientation": "gauche"
+        }
+      },
+      {
+        "nom": "France 24",
+        "url": "https://www.france24.com/fr/france/20261204-militant-propalestinien-suedois-andreas-malm-interpellation-paris-france-expulsion-stockholm-laurent-nunez",
+        "type": "mainstream",
         "groupe_media": null
       },
       {
-        "nom": "Le Monde",
-        "url": "https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html",
-        "type": "mainstream",
-        "groupe_media": {
-          "nom": "Groupe Le Monde",
-          "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-          "type_proprietaire": "milliardaire",
-          "orientation": "centre-droit"
-        }
-      },
-      {
-        "nom": "Courrier international",
-        "url": "https://www.courrierinternational.com/article/economie-le-patron-de-nvidia-passe-un-sale-quart-d-heure-devant-les-senateurs-americains_292515",
-        "type": "mainstream",
-        "groupe_media": {
-          "nom": "Groupe Le Monde",
-          "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-          "type_proprietaire": "milliardaire",
-          "orientation": "centre-droit"
-        }
-      },
-      {
         "nom": "RFI",
-        "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261203-les-puces-nvidia-font-l-objet-d-une-contrebande-vers-l-%C3%A9tranger-reconna%C3%AEt-jensen-huang-lors-de-son-audition-au-s%C3%A9nat",
-        "type": "mainstream",
-        "groupe_media": {
-          "nom": "France Médias Monde",
-          "proprietaire": "État français",
-          "type_proprietaire": "etat",
-          "orientation": "centre"
-        }
+        "url": "https://www.rfi.fr/fr/moyen-orient/20261205-forum-de-doha-un-rendez-vous-diplomatique-aux-enjeux-multiples-sur-fond-de-guerres-r%C3%A9gionales",
+        "type": "mainstream"
       }
     ],
-    "lien": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf"
+    "lien": null
   },
   "france": [
     {
-      "titre": "Vers la reconnaissance du cancer du sein comme maladie professionnelle",
-      "rubrique": "societe",
-      "resume": "L'Assemblée nationale a adopté à l'unanimité une résolution invitant le gouvernement à inscrire le cancer du sein dans les tableaux de maladies professionnelles. Porté par Danielle Simonnet, ce texte cible particulièrement les risques liés au travail de nuit, classé comme cancérogène probable.",
+      "titre": "Campagnes RN : mise en examen de Chatillon et Loustau",
+      "rubrique": "politique",
+      "resume": "Frédéric Chatillon et Axel Loustau, figures de l'ex-GUD et proches de Marine Le Pen, sont poursuivis pour détournement de fonds publics et escroquerie en bande organisée (RFI, La Croix). Ils sont soupçonnés de surfacturations lors des campagnes électorales de 2022 et 2024 (Mediapart, franceinfo).",
       "sources": [
         {
-          "nom": "L'Obs",
-          "url": "https://www.nouvelobs.com/politique/20261203.OBS128771/la-reconnaissance-du-cancer-du-sein-comme-maladie-professionnelle-facilitee-par-l-assemblee-ce-que-ca-va-changer.html",
-          "type": "mainstream",
-          "groupe_media": null
-        },
-        {
-          "nom": "Basta!",
-          "url": "https://basta.media/Proposition-Parlement-reconnaitre-cancer-sein-comme-maladie-professionelle-entretien-Anne-Marchand",
+          "nom": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/politique/041226/soupcons-de-surfacturation-lors-des-campagnes-du-rn-frederic-chatillon-et-axel-loustau-anciens-cadres-d",
           "type": "investigation",
           "groupe_media": {
-            "nom": "Basta!",
-            "proprietaire": "Association Basta!",
-            "type_proprietaire": "independant",
+            "nom": "Mediapart",
+            "proprietaire": "Fonds pour une presse libre",
+            "type_proprietaire": "fondation",
             "orientation": "gauche"
           }
-        }
-      ],
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0386_texte-adopte-seance"
-    },
-    {
-      "titre": "Air France-KLM devient Aravel Group",
-      "rubrique": "economie",
-      "resume": "Le groupe aérien a dévoilé sa nouvelle identité, Aravel Group (pour 'Art of Travel'). Ce changement de nom vise à clarifier l'organisation du groupe alors qu'il envisage l'intégration de Scandinavian Airlines (SAS) sous la direction de Benjamin Smith.",
-      "sources": [],
-      "lien": null
-    },
-    {
-      "titre": "Indemnisation des maisons fissurées : un pas en avant",
-      "rubrique": "societe",
-      "resume": "Les députés ont voté à l'unanimité une proposition de loi pour mieux indemniser les propriétaires de maisons victimes du retrait-gonflement des argiles lié à la sécheresse. Le texte, porté par les Écologistes, doit maintenant retourner devant le Sénat.",
-      "sources": [],
-      "lien": null
-    }
-  ],
-  "monde": [
-    {
-      "titre": "Venezuela : Edmundo González rentre d'exil",
-      "pays": "Venezuela",
-      "resume": "Le leader de l'opposition, considéré par une partie de la communauté internationale comme le vainqueur légitime de l'élection de 2024, est de retour au pays après avoir fui en Espagne. Ce retour intervient dans un climat de tension extrême avec le régime de Nicolás Maduro.",
-      "sources": [
+        },
         {
-          "nom": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-          "type": "etranger",
+          "nom": "franceinfo",
+          "url": "https://www.franceinfo.fr/politique/front-national/frederic-chatillon-et-axel-loustau-deux-anciens-proches-de-marine-le-pen-ont-ete-mis-en-examen-soupconnes-de-surfacturations-dans-de-recentes-campagnes-du-rn_8314914.html",
+          "type": "mainstream",
           "groupe_media": {
-            "nom": "BBC",
-            "proprietaire": "État britannique",
+            "nom": "France Télévisions",
+            "proprietaire": "État français",
             "type_proprietaire": "etat",
             "orientation": "centre"
           }
         },
         {
-          "nom": "NYT World",
-          "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "The New York Times Company",
-            "proprietaire": "Famille Ochs-Sulzberger",
-            "type_proprietaire": "famille",
-            "orientation": "centre"
-          }
+          "nom": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261205-forum-de-doha-un-rendez-vous-diplomatique-aux-enjeux-multiples-sur-fond-de-guerres-r%C3%A9gionales",
+          "type": "mainstream"
+        },
+        {
+          "nom": "La Croix",
+          "url": "https://www.la-croix.com/religion/le-tout-puissant-a-besoin-d-ouvriers-commentaire-de-levangile-du-samedi-5-decembre-20261203",
+          "type": "mainstream"
         }
       ],
       "lien": null
     },
     {
-      "titre": "Éthiopie : Abiy Ahmed renforce son pouvoir par la Constitution",
-      "pays": "Éthiopie",
-      "resume": "Le Parlement éthiopien a adopté une réforme fusionnant les postes de Premier ministre et de président. Abiy Ahmed devient ainsi un chef d'État aux pouvoirs considérablement élargis, une première réforme constitutionnelle en 32 ans dénoncée comme une dérive autoritaire.",
+      "titre": "Périscolaire à Paris : 281 suspensions d'agents",
+      "rubrique": "societe",
+      "resume": "La Ville de Paris a annoncé la suspension de 281 animateurs depuis début 2026, dont 108 pour suspicions de violences sexuelles sur mineurs (Libération, La Croix). Ce bilan s'inscrit dans un plan de refondation du secteur visant à renforcer la protection de l'enfance (franceinfo).",
+      "sources": [
+        {
+          "nom": "Libération",
+          "url": "https://www.liberation.fr/economie/transports/air-france-klm-rebaptise-aravel-group-avec-ce-changement-lentreprise-vise-a-rassurer-les-investisseurs-et-les-marches-financiers-20261204_BGPGO5EQ3FAKXB6H2GYBA3PA5Q/",
+          "type": "mainstream"
+        },
+        {
+          "nom": "La Croix",
+          "url": "https://www.la-croix.com/religion/le-tout-puissant-a-besoin-d-ouvriers-commentaire-de-levangile-du-samedi-5-decembre-20261203",
+          "type": "mainstream"
+        },
+        {
+          "nom": "franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/direct-suivez-la-ceremonie-d-hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-presidee-par-sebastien-lecornu_8312757.html#xtor=RSS-3-[lestitres]",
+          "type": "mainstream"
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Reconstruction post-catastrophe : une loi adoptée",
+      "rubrique": "politique",
+      "resume": "Le Parlement a définitivement adopté une proposition de loi favorisant les 'réparations résilientes' (franceinfo). Le texte permet aux assurances de financer des travaux améliorant la résistance des bâtiments au-delà de la simple remise à l'état initial (Sénat).",
+      "sources": [
+        {
+          "nom": "franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/direct-suivez-la-ceremonie-d-hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-presidee-par-sebastien-lecornu_8312757.html#xtor=RSS-3-[lestitres]",
+          "type": "mainstream"
+        },
+        {
+          "nom": "Sénat",
+          "url": "http://www.senat.fr/leg/ppl26-237.html",
+          "type": "institutionnel"
+        }
+      ],
+      "lien": null
+    }
+  ],
+  "monde": [
+    {
+      "titre": "John Bolton condamné à 6 mois de prison",
+      "pays": "États-Unis",
+      "resume": "L'ancien conseiller à la sécurité nationale a été condamné pour rétention de documents classifiés (La Croix, Le Monde). Devenu opposant à Donald Trump, ce dernier s'est réjoui du verdict en le qualifiant de 'raclure' (France 24, RFI).",
       "sources": [
         {
           "nom": "RFI",
-          "url": "https://www.rfi.fr/fr/afrique/20261204-%C3%A9thiopie-gr%C3%A2ce-%C3%A0-une-r%C3%A9forme-de-la-constitution-abiy-ahmed-cumulera-les-postes-de-premier-ministre-et-de-pr%C3%A9sident",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261204-%C3%A9tats-unis-john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamn%C3%A9-%C3%A0-six-mois-de-prison-ferme",
           "type": "mainstream",
           "groupe_media": {
             "nom": "France Médias Monde",
@@ -142,220 +148,211 @@
           }
         },
         {
-          "nom": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
-          "type": "etranger",
+          "nom": "France 24",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261204-donald-trump-se-f%C3%A9licite-de-la-condamnation-de-john-bolton-son-ex-conseiller-qualifi%C3%A9-de-raclure",
+          "type": "mainstream",
+          "groupe_media": null
+        },
+        {
+          "nom": "La Croix",
+          "url": "https://www.la-croix.com/religion/le-tout-puissant-a-besoin-d-ouvriers-commentaire-de-levangile-du-samedi-5-decembre-20261203",
+          "type": "mainstream"
+        },
+        {
+          "nom": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/05/deux-meetings-deux-dynamiques-le-match-a-distance-entre-jean-luc-melenchon-et-raphael-glucksmann_6818514_823448.html",
+          "type": "mainstream"
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Mandat d'arrêt contre Andry Rajoelina",
+      "pays": "Madagascar",
+      "resume": "La justice malgache a émis un mandat d'arrêt international contre l'ex-président Rajoelina et son ancien Premier ministre Christian Ntsay (RFI). Ils sont recherchés pour l'exportation clandestine de cinq avions Boeing vers l'Iran (La Croix).",
+      "sources": [
+        {
+          "nom": "RFI",
+          "url": "https://www.rfi.fr/fr/afrique/20261205-madagascar-l-ex-pr%C3%A9sident-andry-rajoelina-vis%C3%A9-par-un-mandat-d-arr%C3%AAt-international",
+          "type": "mainstream",
           "groupe_media": {
-            "nom": "BBC",
-            "proprietaire": "État britannique",
+            "nom": "France Médias Monde",
+            "proprietaire": "État français",
             "type_proprietaire": "etat",
             "orientation": "centre"
           }
+        },
+        {
+          "nom": "La Croix",
+          "url": "https://www.la-croix.com/international/madagascar-emet-un-mandat-d-arret-contre-lex-president-rajoelina-20261204",
+          "type": "mainstream",
+          "groupe_media": null
         }
       ],
       "lien": null
     }
   ],
   "regard_croise": {
-    "sujet": "Mise en examen de Bassam al-Hassan pour crimes de guerre en Syrie",
-    "rubrique": "international",
-    "contexte": "L'ex-général syrien Bassam al-Hassan, proche conseiller de Bachar al-Assad, a été extradé du Liban vers la France. Il est mis en examen pour sa responsabilité présumée dans les attaques au gaz sarin de 2013.",
+    "sujet": "Critiques du Téléthon : charité vs droits des handicapés",
+    "rubrique": "societe",
+    "contexte": "Alors que le Téléthon 2026 débute, des collectifs de personnes handicapées dénoncent la mise en scène de leur situation à des fins de collecte de fonds.",
     "couvertures": [
       {
-        "source": "franceinfo",
-        "type": "mainstream",
-        "angle": "Focus sur la dimension judiciaire et les chefs d'accusation.",
-        "ton": "factuel",
-        "url": "https://www.franceinfo.fr/monde/revolte-en-syrie/attaques-chimiques-en-syrie-l-ex-general-bassam-al-hassan-mis-en-examen-en-france-pour-complicite-de-crimes-contre-l-humanite_8313012.html#xtor=RSS-3-[lestitres]",
-        "citation_cle": "L'ex-conseiller aux affaires stratégiques de Bachar al-Assad est soupçonné d'être impliqué dans des attaques au gaz sarin qui ont fait plus de 1 400 morts.",
-        "auteur": null,
-        "proprietaire_contexte": "État français",
-        "orientation_source": "Centre",
+        "source": "Reporterre",
+        "type": "investigation",
+        "angle": "Dénonciation d'une représentation misérabiliste qui occulte les revendications politiques.",
+        "ton": "critique",
+        "url": "https://reporterre.net/Le-Telethon-veut-nos-larmes-pas-nos-revendications-pourquoi-les-militants-antivalidistes-disent-stop-au-marathon-du-handicap",
+        "citation_cle": "Le Téléthon veut nos larmes, pas nos revendications.",
+        "auteur": "Émilie Massemin",
+        "proprietaire_contexte": "Association La Pile (Indépendant)",
+        "orientation_source": "gauche, écologie",
         "groupe_media": {
-          "nom": "France Télévisions",
-          "proprietaire": "État français",
-          "type_proprietaire": "etat",
-          "orientation": "centre"
-        }
-      },
-      {
-        "source": "France 24 FR",
-        "type": "mainstream",
-        "angle": "Mise en perspective historique avec le régime d'Assad.",
-        "ton": "factuel",
-        "url": "https://www.france24.com/fr/france/20261203-attaques-chimiques-syrie-2013-ex-g%C3%A9n%C3%A9ral-al-hassan-mis-examen-%C3%A9crou%C3%A9-france",
-        "citation_cle": "Mis en examen jeudi pour complicité de crimes contre l'humanité et de guerre.",
-        "auteur": "FRANCE 24",
-        "proprietaire_contexte": "État français",
-        "orientation_source": "Centre",
-        "groupe_media": {
-          "nom": "France Médias Monde",
-          "proprietaire": "État français",
-          "type_proprietaire": "etat",
-          "orientation": "centre"
-        }
-      },
-      {
-        "source": "France 24 EN",
-        "type": "etranger",
-        "angle": "Souligne l'importance de l'extradition depuis le Liban.",
-        "ton": "neutre",
-        "url": "https://www.france24.com/en/france/20261203-france-holds-former-assad-adviser-for-war-crimes-over-2013-syria-chemical-attacks",
-        "citation_cle": "Hassan was placed in detention after he was extradited to France from Lebanon on Wednesday.",
-        "auteur": "FRANCE 24",
-        "proprietaire_contexte": "État français",
-        "orientation_source": "Centre",
-        "groupe_media": {
-          "nom": "France Médias Monde",
-          "proprietaire": "État français",
-          "type_proprietaire": "etat",
-          "orientation": "centre"
+          "nom": "Reporterre",
+          "proprietaire": "Association La Pile",
+          "type_proprietaire": "independant",
+          "orientation": "gauche"
         }
       }
     ],
-    "analyse_coherence": "L'analyse de la couverture médiatique de la mise en examen de Bassam al-Hassan révèle une rare unanimité factuelle, centrée sur la compétence universelle de la justice française pour les crimes contre l'humanité. Cependant, on note un silence relatif sur le rôle politique de cette extradition dans le contexte des relations franco-libanaises actuelles. Alors que les médias de service public (France 24, franceinfo) insistent lourdement sur le bilan humain des attaques chimiques (1 400 morts), ils omettent de questionner pourquoi cette procédure aboutit seulement 13 ans après les faits. Le traitement reste très institutionnel, sans remise en question des délais de la justice internationale ou des pressions diplomatiques qui ont permis cette extradition soudaine. On observe une cohérence dans l'application du droit international ici, contrastant parfois avec la timidité de ces mêmes sources lorsqu'il s'agit de crimes de guerre documentés dans d'autres zones de conflit où les alliances diplomatiques françaises sont plus directes.",
+    "analyse_coherence": "L'analyse des couvertures révèle une tension profonde entre le modèle historique de la solidarité par la charité (incarné par le Téléthon) et l'émergence d'un discours fondé sur les droits humains et l'autonomie. Reporterre et Libération convergent pour donner la parole aux militants 'antivalidistes' qui critiquent le 'misérabilisme' de l'émission. Ces sources soulignent que l'État se défausse de ses responsabilités en matière de services publics et d'accessibilité sur la générosité privée. Le double standard est ici structurel : alors que d'autres causes sociales sont traitées sous l'angle de la justice, le handicap reste majoritairement enfermé dans une narration tragique par les médias mainstream (non cités ici mais visés par les critiques), transformant les citoyens en 'mascottes'. Cette couverture critique marque une rupture avec l'unanimisme habituel autour de cet événement, exigeant que le handicap soit traité comme une question politique de redistribution et non comme une fatalité biologique à apitoyer.",
     "biais_detectes": [
-      "Cadrage institutionnel",
-      "Absence d'analyse des délais judiciaires"
+      "Validisme systémique",
+      "Substitution de la charité aux services publics"
     ],
-    "ce_quil_faut_retenir": "La France utilise sa compétence universelle pour juger un haut dignitaire syrien, marquant une étape majeure pour la justice des victimes du gaz sarin, malgré le temps écoulé."
+    "ce_quil_faut_retenir": "Le mouvement antivalidiste demande le passage d'une logique de pitié à une logique de droits effectifs garantis par l'État."
   },
   "regard_etranger": [
     {
+      "source": "France 24 EN",
+      "pays": "France/International",
+      "titre": "Hommage aux victimes de l'attaque raciste dans les Yvelines",
+      "titre_original": "France: Tribute to the victims of the racist attack in the Yvelines",
+      "angle": "Focus sur la dénonciation d'une 'nationalité à deux vitesses' par la mère d'une victime noire.",
+      "url": "https://www.france24.com/en/video/20261204-france-tribute-to-the-victims-of-the-racist-attack-in-the-yvelines",
+      "groupe_media": {
+        "nom": "France Médias Monde",
+        "proprietaire": "État français",
+        "type_proprietaire": "etat",
+        "orientation": "centre"
+      }
+    },
+    {
       "source": "The Guardian",
       "pays": "Royaume-Uni",
-      "titre": "Le Canada abandonne ses objectifs climatiques de 2030",
-      "titre_original": "Carney ditches Canada’s 2030 emissions target",
-      "angle": "Analyse de l'échec de la politique environnementale canadienne sous Mark Carney.",
-      "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+      "titre": "Une fillette meurt lors d'une traversée de la Manche en petite embarcation",
+      "titre_original": "Girl dies after incident on small boat trying to cross Channel",
+      "angle": "Couverture factuelle et tragique soulignant l'échec des politiques migratoires sécuritaires.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
       "groupe_media": {
         "nom": "Scott Trust",
         "proprietaire": "Scott Trust Limited",
         "type_proprietaire": "fondation",
         "orientation": "centre-gauche"
       }
-    },
-    {
-      "source": "Al Jazeera",
-      "pays": "Qatar",
-      "titre": "Démission au Musée canadien des droits de la personne après une polémique sur la Nakba",
-      "titre_original": "Canadian Museum for Human Rights CEO quits following Nakba exhibit backlash",
-      "angle": "Regard critique sur la liberté d'expression et les pressions mémorielles au Canada.",
-      "url": "https://www.aljazeera.com/news/2026/12/4/canadian-museum-for-human-rights-ceo-quits-following-nakba-exhibit-backlash?traffic_source=rss",
-      "groupe_media": {
-        "nom": "Al Jazeera Media Network",
-        "proprietaire": "État du Qatar",
-        "type_proprietaire": "etat",
-        "orientation": "variable"
-      }
     }
   ],
   "chiffre_du_jour": {
-    "valeur": "2026",
-    "contexte": "L'année 2026 est officiellement classée comme la plus chaude jamais enregistrée en France par Météo-France.",
-    "source": "Mediapart",
-    "source_url": "https://www.mediapart.fr"
+    "valeur": "105,6 milliards d’euros",
+    "contexte": "Le coût estimé des 474 niches fiscales en France, dénoncé comme un manque à gagner majeur pour les services publics.",
+    "source": "L'Humanité / Alternatives Économiques",
+    "source_url": "https://www.alternatives-economiques.fr"
   },
   "a_surveiller": [
     {
-      "date": "2026-12-09",
-      "evenement": "Audition classifiée de Jensen Huang (Nvidia) devant la commission du renseignement de la Chambre",
-      "type": "audition",
-      "lien": "https://intelligence.house.gov/2026/12/02/crawford-requests-nvidias-jensen-huang-appear-for-classified-hearing-before-house-intel-committee/"
+      "date": "2026-12-05",
+      "evenement": "Audience au Tribunal Administratif de Paris sur l'expulsion d'Andreas Malm",
+      "type": "commission",
+      "lien": null
+    },
+    {
+      "date": "2026-12-05",
+      "evenement": "Élection présidentielle en Gambie : test pour la démocratie post-Jammeh",
+      "type": "vote",
+      "lien": "https://www.rfi.fr/fr/afrique/20261205-les-gambiens-se-rendent-aux-urnes-pour-%C3%A9lire-leur-pr%C3%A9sident-dans-un-test-pour-la-d%C3%A9mocratie"
     }
   ],
   "signal_faible": [
     {
-      "titre": "Lille : la résurgence violente de l'ultradroite",
+      "titre": "LRA de Nanterre : l'accès aux droits reste un mirage",
       "rubrique": "societe",
-      "resume": "Deux enquêtes révèlent que malgré la dissolution du bar 'La Citadelle', la mouvance néofasciste lilloise s'est réorganisée sous le nom de 'Nouvelle Droite', multipliant les agressions contre des étudiants.",
+      "resume": "Une enquête révèle que les étrangers enfermés au local de rétention administrative de Nanterre ne peuvent exercer leurs droits de recours faute d'assistance juridique effective (Politis). Un arrêté préfectoral de 2022 encadre pourtant ce lieu pour 12 personnes, mais les audiences y restent expéditives.",
       "sources": [
         {
-          "nom": "StreetPress",
-          "url": "https://www.streetpress.com/1796143137-lille-extreme-droite-identitaires-offensive-ville-resiste-arnaud-deslandes-groupuscules/",
-          "type": "investigation"
-        },
-        {
-          "nom": "Médiacités",
-          "url": "https://www.mediacites.fr/enquete/lille/2026/12/03/a-lille-une-extreme-droite-a-loffensive-dans-une-ville-qui-resiste/",
+          "nom": "Politis",
+          "url": "https://www.politis.fr/articles/2026/12/reportage-pour-les-etrangers-enfermes-au-local-de-retention-administrative-de-nanterre-lacces-aux-droits-reste-un-mirage/",
           "type": "investigation"
         }
       ],
-      "pourquoi_signal": "Le sujet est traité localement mais signale une défaillance de l'État dans l'application réelle des décrets de dissolution."
+      "pourquoi_signal": "Le sort des 'locaux' de rétention (LRA) est moins documenté que celui des grands centres (CRA), créant des zones de non-droit invisibles."
     },
     {
-      "titre": "Moldavie : l'ingérence russe via l'IPTV et les VPN",
-      "rubrique": "tech",
-      "resume": "Une étude de l'IRSEM documente comment la propagande russe contourne les blocages en Moldavie via des boîtiers IPTV et des applications comme HaiTV, créant un 'dernier kilomètre' de désinformation.",
+      "titre": "Antilles : rejet persistant du Rassemblement National",
+      "rubrique": "politique",
+      "resume": "Malgré sa progression électorale, Jordan Bardella a été accueilli par des manifestations hostiles en Martinique et Guadeloupe (Blast). Des appels au droit de retrait ont été lancés par des syndicats dans les hôtels où il résidait (RCI).",
       "sources": [
         {
-          "nom": "Next",
-          "url": "https://next.ink/270680/en-moldavie-lingerence-russe-passe-aussi-par-les-iptv-et-les-vpn/",
+          "nom": "Blast",
+          "url": "https://www.blast-info.fr/articles/2026/bardella-non-le-rn-nest-toujours-pas-le-bienvenu-aux-antilles-cPXIZsajSOWAsDoxvITLWA",
           "type": "investigation"
         }
       ],
-      "pourquoi_signal": "Cette méthode technique de contournement est souvent ignorée au profit de l'analyse des réseaux sociaux classiques."
+      "pourquoi_signal": "L'opposition de terrain aux Antilles montre que la 'normalisation' du RN se heurte à une mémoire coloniale et sociale vive."
     }
   ],
   "alerte_editoriale": [
     {
-      "titre": "Calvaire des veaux : le scandale du transport maritime",
-      "rubrique": "societe",
-      "resume": "Des vidéos révèlent des maltraitances systématiques sur des veaux non sevrés transitant par Cherbourg : animaux frappés, affamés et privés de repos en violation des règles européennes.",
+      "titre": "Ebola en RDC : l'épidémie oubliée dépasse les 6 000 morts",
+      "rubrique": "international",
+      "resume": "Depuis mai 2026, le virus Bundibugyo ravage l'est de la République démocratique du Congo. La riposte est paralysée par l'insécurité et une défiance communautaire massive (Mediapart, France 24).",
       "axes_concernes": [
         "justice_sociale",
-        "ecologie_sociale"
+        "droit_international"
       ],
-      "analyse": "Ce sujet illustre la primauté de la rentabilité de l'agro-industrie sur le droit européen et le bien-être animal. Le manque de contrôles effectifs de l'État français au poste de Couville constitue une faute majeure que nous dénonçons au nom de l'éthique du vivant.",
+      "analyse": "Cette crise sanitaire illustre l'iniquité vaccinale et l'échec de la coopération internationale dans les zones de conflit. Le silence médiatique sur 6 000 décès en six mois révèle un double standard géographique : une telle mortalité en Europe déclencherait un état d'urgence mondial. La méfiance des populations, nourrie par des décennies de délaissement, rend la riposte impossible sans une approche respectant la souveraineté locale.",
       "sources": [
         {
-          "nom": "Libération",
-          "url": "https://www.liberation.fr/environnement/animaux/frappes-jetes-au-sol-prives-de-nourriture-le-calvaire-des-veaux-transportes-de-lirlande-a-cherbourg-20261203_UANO7YADYVCZDHB625POG4FAW4/",
-          "type": "mainstream"
+          "nom": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/international/041226/en-six-mois-ebola-tue-au-moins-6-000-personnes-et-garde-une-longueur-d-avance",
+          "type": "investigation"
         },
         {
-          "nom": "Reporterre",
-          "url": null,
-          "type": "investigation"
+          "nom": "OMS",
+          "url": "https://www.who.int/fr/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research",
+          "type": "institutionnel"
         }
       ]
     },
     {
-      "titre": "Guyane : Restitution de dépouilles victimes de 'zoos humains'",
-      "rubrique": "societe",
-      "resume": "La France restitue à la Guyane six dépouilles d'Amérindiens Kali’na et Arawak, morts à Paris il y a 130 ans après avoir été exposés comme des attractions.",
+      "titre": "Gabriel Zucman : vers une taxe mondiale sur les ultra-riches",
+      "rubrique": "economie",
+      "resume": "L'économiste appelle à une 'internationale démocratique' pour taxer les milliardaires et stopper l'évasion fiscale (Mediapart, 20 Minutes).",
       "axes_concernes": [
-        "colonialisme",
-        "droits_humains"
+        "justice_sociale",
+        "equite_economique"
       ],
-      "analyse": "Cette restitution tardive rappelle l'horreur des zoos humains et la nécessité d'une décolonisation des musées nationaux. C'est un acte de justice mémorielle essentiel pour les peuples autochtones de Guyane.",
+      "analyse": "Le combat de Zucman est crucial pour la survie des services publics. En dénonçant l'aberration fiscale du budget 2027, il souligne que la redistribution n'est pas qu'un choix économique, mais une condition de la démocratie face à l'oligarchie financière. Son travail outille le citoyen pour exiger une souveraineté fiscale réelle contre l'évasion organisée.",
       "sources": [
         {
-          "nom": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261204-paris-restitue-%C3%A0-la-guyane-six-d%C3%A9pouilles-d-am%C3%A9rindiens-gard%C3%A9es-au-mus%C3%A9e-de-l-homme",
-          "type": "mainstream"
-        },
-        {
-          "nom": "Sud-Ouest",
-          "url": "https://www.sudouest.fr/societe/les-restes-de-six-amerindiens-morts-dans-des-zoos-humains-a-paris-restitues-a-la-guyane-130-ans-apres-31775596.php",
-          "type": "mainstream"
+          "nom": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/culture-et-idees/041226/contre-l-oligarchie-internationale-le-combat-de-gabriel-zucman",
+          "type": "investigation"
         }
       ]
     }
   ],
-  "date": "2026-12-04",
-  "genere_a": "2026-12-04T05:35:08.305Z",
+  "date": "2026-12-05",
+  "genere_a": "2026-12-05T05:34:35.811Z",
   "meta": {
-    "nb_articles_analyses": 758,
-    "nb_topics": 227,
-    "nb_topics_selectionnes": 14,
-    "nb_articles_dans_selection": 37,
-    "sources_francaises": 496,
-    "sources_etrangeres": 262,
+    "nb_articles_analyses": 692,
+    "nb_topics": 211,
+    "nb_topics_selectionnes": 16,
+    "nb_articles_dans_selection": 44,
+    "sources_francaises": 476,
+    "sources_etrangeres": 216,
     "rubriques_couvertes": [
-      "tech",
       "societe",
-      "economie",
+      "politique",
       "international"
     ],
     "modele": "openai/gpt-5.2+web-search (rédaction: gemini/gemini-3-flash-preview)",

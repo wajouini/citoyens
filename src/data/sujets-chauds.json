@@ -1,105 +1,136 @@
 {
-  "date": "2026-12-04",
-  "genere_a": "2026-12-04T05:35:52.714Z",
+  "date": "2026-12-05",
+  "genere_a": "2026-12-05T05:35:20.895Z",
   "sujets_actifs": [
     {
-      "titre": "Audition de Jensen Huang au Sénat américain sur l'affaire Nvidia",
-      "slug": "nvidia-jensen-huang-audition-senat-puces-chine",
+      "titre": "Affaire Nvidia : Jensen Huang face au Congrès et aveux de failles internes",
+      "slug": "affaire-nvidia-jensen-huang-audition-congres",
       "rubrique": "tech",
       "tldr": [
-        "Jensen Huang admet un trafic de puces vers la Chine devant le Sénat.",
-        "Le PDG de Nvidia reconnaît un manque de prudence face aux réseaux de contrebande.",
-        "L'affaire passe d'un scandale privé à un enjeu de sécurité nationale américaine."
+        "Jensen Huang a affirmé ne pas se souvenir de faits clés plus de 250 fois lors de son audition.",
+        "Nvidia reconnaît officiellement des « faiblesses importantes » dans ses contrôles financiers internes.",
+        "Donald Trump maintient son soutien au PDG malgré le scandale d'espionnage et d'adultère."
       ],
-      "resume": "Le PDG de Nvidia, Jensen Huang, a été auditionné pendant trois heures par la commission bancaire du Sénat américain dans un climat de tension extrême. Interrogé sur le contournement des restrictions commerciales, Huang a admis que des puces de haute technologie avaient fait l'objet d'un trafic vers la Chine, reconnaissant qu'il « aurait dû être plus prudent ». Cette audition marque un tournant car elle transforme une affaire de mœurs et d'espionnage industriel en une menace directe pour la sécurité nationale (Le Monde, Le Figaro). Les sénateurs accusent l'entreprise de ne pas avoir suffisamment contrôlé ses chaînes de distribution secondaires face aux ambitions technologiques chinoises.",
-      "contexte_historique": "Depuis 2022, les États-Unis ont imposé des restrictions strictes sur l'exportation de semi-conducteurs avancés vers la Chine (CHIPS Act). Nvidia avait déjà dû concevoir des versions bridées de ses puces (H20) pour se conformer à la loi, mais l'existence de réseaux de contrebande via des pays tiers est documentée depuis 2023 par plusieurs rapports du Département du Commerce.",
+      "resume": "Le PDG de Nvidia, Jensen Huang, traverse une séquence critique après plusieurs jours d'auditions devant le Sénat américain. Les transcriptions récemment publiées révèlent une stratégie de défense basée sur l'évasion, Huang ayant déclaré « ne pas savoir » ou « ne pas se souvenir » à plus de 250 reprises en 12 heures de témoignage (BBC News, Al Jazeera). Parallèlement, l'entreprise a admis dans un document déposé auprès de la SEC des défaillances majeures dans son « ton au sommet » et ses procédures de contrôle financier, retardant la publication de ses rapports trimestriels (TechCrunch). Le dossier mêle des accusations de détournement de ressources à des fins personnelles et des soupçons d'espionnage industriel, créant une fracture au sein du camp républicain entre les partisans d'une régulation stricte et Donald Trump, qui continue de qualifier Huang d'atout stratégique pour la nation.",
+      "contexte_historique": "Nvidia est devenue en 2024 la plus grosse capitalisation boursière mondiale grâce à l'explosion de l'IA générative. Ce type d'audition parlementaire rappelle celle de l'affaire Enron (2001) sur les failles de contrôle interne, ou plus récemment les auditions des dirigeants de Big Tech en 2020 sur les pratiques monopolistiques. Le soutien de Trump s'inscrit dans la doctrine de 'sécurité nationale technologique' visant à protéger les champions américains face à la Chine (Le Monde).",
       "implications": [
-        "Renforcement probable des contrôles à l'exportation pour les entreprises de la Silicon Valley.",
-        "Risque de sanctions financières lourdes ou de restrictions opérationnelles pour Nvidia.",
-        "Impact sur la confiance des investisseurs suite aux aveux de failles dans la chaîne logistique."
+        "Risque de sanctions de la SEC pour défaut de surveillance financière et manque de transparence envers les actionnaires.",
+        "Instabilité boursière potentielle de Nvidia, pilier de l'indice S&P 500, en cas de destitution ou de retrait forcé de Huang."
       ],
       "chronologie": [
         {
-          "date": "2026-12-04",
-          "texte": "Jensen Huang admet devant le Sénat que des puces Nvidia ont été détournées vers la Chine.",
-          "source": "Le Monde"
+          "date": "2026-12-10",
+          "texte": "Nouvelle audition de Jensen Huang prévue à huis clos devant le Congrès.",
+          "source": "20 Minutes"
         },
         {
-          "date": "2026-12-03",
-          "texte": "Audition préliminaire à la Chambre des représentants sur les risques de sécurité.",
-          "source": "Courrier international"
+          "date": "2026-12-05",
+          "texte": "Nvidia reconnaît des défaillances de contrôle interne dans un document SEC.",
+          "source": "TechCrunch"
+        },
+        {
+          "date": "2026-12-04",
+          "texte": "Publication des transcriptions montrant les évasions répétées de Huang lors des premières auditions.",
+          "source": "BBC News"
         },
         {
           "date": "2026-12-01",
-          "texte": "Début de l'affaire mêlant scandale personnel et soupçons d'espionnage industriel.",
-          "source": "Citoyens.ai"
+          "texte": "Ouverture de l'enquête parlementaire sur l'utilisation des ressources de l'entreprise.",
+          "source": "BFM TV"
         }
       ],
       "couvertures": [
         {
+          "source": "BBC News",
+          "type": "mainstream",
+          "angle": "Focus sur l'obstruction factuelle du PDG via les statistiques de ses réponses évasives.",
+          "ton": "factuel",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "citation_cle": "Le patron de Nvidia a déclaré 'je ne me souviens pas' 138 fois et 'je ne sais pas' 122 fois.",
+          "groupe_media": {
+            "nom": "BBC",
+            "proprietaire": "État britannique",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        },
+        {
+          "source": "TechCrunch",
+          "type": "etranger",
+          "angle": "Analyse des conséquences financières et de la responsabilité de la gouvernance de l'entreprise.",
+          "ton": "critique",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "citation_cle": "La société a pointé un problème avec le 'ton au sommet' pour expliquer le retard de ses rapports.",
+          "groupe_media": {
+            "nom": "Yahoo (AOL / Oath)",
+            "proprietaire": "Apollo Global Management",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre"
+          }
+        },
+        {
           "source": "Le Monde",
           "type": "mainstream",
-          "angle": "Focus sur les failles de sécurité nationale et l'aveu d'imprudence du PDG.",
+          "angle": "Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang",
           "ton": "factuel",
-          "url": "https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html",
-          "citation_cle": "J’aurais dû être plus prudent.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html",
+          "citation_cle": "Le patron du géant américain des puces d’intelligence artificielle doit de nouveau être entendu par des parlementaires a",
           "groupe_media": {
             "nom": "Groupe Le Monde",
             "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
             "type_proprietaire": "milliardaire",
             "orientation": "centre-droit"
           }
-        },
-        {
-          "source": "Courrier international",
-          "type": "etranger",
-          "angle": "Analyse de la pression politique exercée par les sénateurs sur les géants de la tech.",
-          "ton": "critique",
-          "url": "https://www.courrierinternational.com/article/economie-le-patron-de-nvidia-passe-un-sale-quart-d-heure-devant-les-senateurs-americains_292515",
-          "citation_cle": "Jensen Huang a essuyé jeudi les questions incisives des sénateurs américains.",
-          "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        },
-        {
-          "source": "Le Figaro",
-          "type": "mainstream",
-          "angle": "Affaire Nvidia : Jensen Huang auditionné sans ménagement au Sénat",
-          "ton": "factuel",
-          "url": "https://www.lefigaro.fr/international/quel-a-ete-le-premier-indice-sherlock-jensen-huang-auditionne-sans-menagement-au-senat-20261204",
-          "citation_cle": "Le patron de Nvidia a dû répondre pendant trois heures aux questions des sénateurs sur son rôle dans un scandale devenu ",
-          "groupe_media": null
         }
       ],
       "ce_quon_ne_sait_pas": [
-        "Le volume exact de puces ayant transité illégalement vers la Chine.",
-        "Si des employés internes de Nvidia ont facilité activement ces réseaux de contrebande."
+        "L'étendue exacte des données ou technologies potentiellement compromises dans le volet 'espionnage' de l'affaire.",
+        "Si le conseil d'administration de Nvidia envisage une succession intérimaire."
       ],
       "sources": [
         {
-          "nom": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html",
+          "nom": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
           "type": "institutionnel",
           "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
+            "nom": "BBC",
+            "proprietaire": "État britannique",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
           }
         },
         {
-          "nom": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/quel-a-ete-le-premier-indice-sherlock-jensen-huang-auditionne-sans-menagement-au-senat-20261204",
+          "nom": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Yahoo (AOL / Oath)",
+            "proprietaire": "Apollo Global Management",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Al Jazeera Media Network",
+            "proprietaire": "État du Qatar",
+            "type_proprietaire": "etat",
+            "orientation": "variable"
+          }
+        },
+        {
+          "nom": "20 Minutes",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4268018-20261205-guerre-iran-trump-affirme-pilote-f-16-secouru-detroit-ormuz?at_medium=display&at_campaign=149",
           "type": "mainstream",
           "groupe_media": null
         },
         {
-          "nom": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/economie-le-patron-de-nvidia-passe-un-sale-quart-d-heure-devant-les-senateurs-americains_292515",
-          "type": "etranger",
+          "nom": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html",
+          "type": "mainstream",
           "groupe_media": {
             "nom": "Groupe Le Monde",
             "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
@@ -111,74 +142,59 @@
       "premiere_apparition": "2026-12-01"
     },
     {
-      "titre": "Retour triomphal d'Edmundo González au Venezuela après deux ans d'exil",
-      "slug": "venezuela-retour-exil-edmundo-gonzalez",
+      "titre": "Tensions militaires majeures dans le détroit d'Ormuz après le crash d'un F-16 US",
+      "slug": "crash-f16-detroit-ormuz-tensions-iran",
       "rubrique": "international",
       "tldr": [
-        "L'opposant Edmundo González est rentré à Caracas après deux ans en Espagne.",
-        "Il a été accueilli par María Corina Machado et une foule de partisans.",
-        "Ce retour défie directement le pouvoir de Nicolás Maduro dans un climat de crise."
+        "Un avion de combat américain s'est écrasé près des côtes iraniennes ; le pilote est sain et sauf.",
+        "Donald Trump évoque la possibilité que l'avion ait été abattu par l'ennemi.",
+        "Les rebelles Houthistes multiplient les tirs de missiles vers Riyad."
       ],
-      "resume": "L'ancien candidat de l'opposition à la présidentielle de 2024, Edmundo González Urrutia, a mis fin à son exil en Espagne en atterrissant à Caracas jeudi soir. Accueilli comme un héros par la cheffe de l'opposition María Corina Machado et des milliers de sympathisants, ce retour intervient alors que l'opposition continue de revendiquer sa victoire au scrutin de 2024 (France 24, BBC News). Le régime de Nicolás Maduro, bien que l'ayant laissé entrer, maintient une pression judiciaire forte sur les cadres de l'opposition. Ce mouvement est perçu comme une tentative de remobilisation massive de la rue vénézuélienne.",
-      "contexte_historique": "Après l'élection contestée de juillet 2024, González s'était réfugié en Espagne suite à un mandat d'arrêt pour 'usurpation de fonctions'. Le Venezuela traverse une crise politique majeure depuis 2018, marquée par des sanctions internationales et une reconnaissance contestée de la légitimité présidentielle par l'ONU et l'OEA.",
+      "resume": "La situation sécuritaire au Moyen-Orient atteint un nouveau pic d'incertitude après le crash d'un F-16 de l'US Air Force dans le détroit d'Ormuz (The Guardian, Al Jazeera). Le pilote a pu s'éjecter et a été secouru par un drone maritime américain au large d'Oman. Si les causes techniques ne sont pas exclues, Donald Trump a publiquement suggéré que l'appareil aurait pu être atteint par un tir iranien, tout en réaffirmant son soutien à une ligne dure contre Téhéran malgré les critiques post-midterms (The Guardian). En parallèle, les Houthistes ont intensifié leurs attaques, visant la capitale saoudienne Riyad pour la troisième nuit consécutive, tandis que l'armée américaine peine à sécuriser le trafic maritime face à des mines indétectables (Le Monde).",
+      "contexte_historique": "Le détroit d'Ormuz est le point de passage de 20% de la consommation mondiale de pétrole. Les tensions y sont récurrentes depuis la révolution iranienne de 1979, avec des pics lors de la 'guerre des pétroliers' (1980-1988). L'usage intensif de drones et de mines asymétriques par l'Iran et ses alliés défie la supériorité technologique conventionnelle des États-Unis (Le Monde).",
       "implications": [
-        "Risque accru d'arrestation de González par les services de renseignement vénézuéliens.",
-        "Relance des manifestations populaires contre le gouvernement Maduro.",
-        "Pression diplomatique renouvelée sur l'Espagne et les États-Unis pour soutenir l'opposition."
+        "Risque d'escalade directe entre les États-Unis et l'Iran si l'enquête confirme un tir de missile.",
+        "Hausse probable des prix du baril de pétrole et des primes d'assurance maritime dans la zone."
       ],
       "chronologie": [
         {
+          "date": "2026-12-05",
+          "texte": "Confirmation du sauvetage du pilote par Donald Trump.",
+          "source": "20 Minutes"
+        },
+        {
+          "date": "2026-12-05",
+          "texte": "Interception d'un missile houthiste au-dessus de Riyad.",
+          "source": "Ouest-France"
+        },
+        {
           "date": "2026-12-04",
-          "texte": "Arrivée d'Edmundo González à l'aéroport de Caracas.",
-          "source": "Le Monde"
-        },
-        {
-          "date": "2024-09-08",
-          "texte": "Départ de González pour l'exil en Espagne après des menaces d'emprisonnement.",
-          "source": "RFI"
-        },
-        {
-          "date": "2024-07-28",
-          "texte": "Élection présidentielle contestée au Venezuela.",
-          "source": "Al Jazeera"
+          "texte": "Crash du F-16 américain au large d'Oman.",
+          "source": "The Guardian"
         }
       ],
       "couvertures": [
         {
-          "source": "France 24 FR",
-          "type": "mainstream",
-          "angle": "Mise en avant du caractère symbolique et risqué de ce retour pour l'opposition.",
-          "ton": "factuel",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261204-venezuela-edmundo-gonzalez-urrutia-ex-candidat-opposition-de-retour-d-exil",
-          "citation_cle": "Accueilli par la cheffe de l'opposition María Corina Machado.",
-          "groupe_media": {
-            "nom": "France Médias Monde",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
-        },
-        {
-          "source": "Al Jazeera",
+          "source": "The Guardian",
           "type": "etranger",
-          "angle": "Analyse de la ferveur populaire et des scènes de liesse à Caracas.",
-          "ton": "engage",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss",
-          "citation_cle": "Rapturous scenes as Venezuela opposition leader returns from exile.",
+          "angle": "Analyse du discours belliqueux de Trump malgré le revers électoral des républicains.",
+          "ton": "critique",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war",
+          "citation_cle": "Trump défend vigoureusement la guerre avec l'Iran même après la défaite aux midterms.",
           "groupe_media": {
-            "nom": "Al Jazeera Media Network",
-            "proprietaire": "État du Qatar",
-            "type_proprietaire": "etat",
-            "orientation": "variable"
+            "nom": "Scott Trust",
+            "proprietaire": "Scott Trust Limited",
+            "type_proprietaire": "fondation",
+            "orientation": "centre-gauche"
           }
         },
         {
           "source": "Le Monde",
           "type": "mainstream",
-          "angle": "Venezuela : l’ex-candidat de l’opposition à la présidentielle Edmundo Gonzalez Urrutia de retour, après deux ans d’exil",
+          "angle": "Difficultés opérationnelles de l'US Navy face aux mines 'introuvables'.",
           "ton": "factuel",
-          "url": "https://www.lemonde.fr/international/article/2026/12/04/venezuela-l-ex-candidat-de-l-opposition-a-la-presidentielle-edmundo-gonzalez-urrutia-de-retour-apres-deux-ans-d-exil_6818176_3210.html",
-          "citation_cle": "L’ancien diplomate s’était réfugié en Espagne après le scrutin de 2024, lors duquel le président d’alors, Nicolas Maduro",
+          "url": "https://www.lemonde.fr/international/article/2026/12/05/dans-le-detroit-d-ormuz-de-plus-en-plus-de-navires-attaques-mais-des-mines-introuvables_6818500_3210.html",
+          "citation_cle": "L'armée américaine peine à sécuriser complètement le passage de navires commerciaux.",
           "groupe_media": {
             "nom": "Groupe Le Monde",
             "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
@@ -188,35 +204,24 @@
         }
       ],
       "ce_quon_ne_sait_pas": [
-        "L'existence d'un accord secret entre le régime de Maduro et l'Espagne pour autoriser ce retour.",
-        "La réaction immédiate de l'armée vénézuélienne face à cette provocation politique."
+        "La nature exacte de l'arme qui a provoqué le crash du F-16.",
+        "La position de la Chine, principal acheteur de pétrole iranien, face à cette escalade."
       ],
       "sources": [
         {
-          "nom": "France 24 FR",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261204-venezuela-edmundo-gonzalez-urrutia-ex-candidat-opposition-de-retour-d-exil",
-          "type": "mainstream",
+          "nom": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+          "type": "etranger",
           "groupe_media": {
-            "nom": "France Médias Monde",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/04/venezuela-l-ex-candidat-de-l-opposition-a-la-presidentielle-edmundo-gonzalez-urrutia-de-retour-apres-deux-ans-d-exil_6818176_3210.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
+            "nom": "Scott Trust",
+            "proprietaire": "Scott Trust Limited",
+            "type_proprietaire": "fondation",
+            "orientation": "centre-gauche"
           }
         },
         {
           "nom": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
           "type": "etranger",
           "groupe_media": {
             "nom": "Al Jazeera Media Network",
@@ -226,112 +231,122 @@
           }
         },
         {
-          "nom": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-          "type": "etranger",
+          "nom": "20 Minutes",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4268018-20261205-guerre-iran-trump-affirme-pilote-f-16-secouru-detroit-ormuz?at_medium=display&at_campaign=149",
+          "type": "mainstream",
+          "groupe_media": null
+        },
+        {
+          "nom": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/05/dans-le-detroit-d-ormuz-de-plus-en-plus-de-navires-attaques-mais-des-mines-introuvables_6818500_3210.html",
+          "type": "mainstream",
           "groupe_media": {
-            "nom": "BBC",
-            "proprietaire": "État britannique",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
           }
         },
         {
-          "nom": "France 24 FR",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261204-venezuela-edmundo-gonzalez-urrutia-ex-candidat-opposition-de-retour-d-exil",
-          "type": "mainstream"
+          "nom": "Ouest-France",
+          "url": "https://www.ouest-france.fr/sport/biathlon/biathlon-a-quelle-heure-et-sur-quelle-chaine-tv-suivre-les-francaises-lors-de-la-poursuite-de-la-coupe-du-monde-a-hochfilzen-e2dc5f54-efef-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "type": "mainstream",
+          "groupe_media": null
         }
       ],
       "premiere_apparition": "2026-12-04"
     },
     {
-      "titre": "Transition d'urgence vers la cryptographie post-quantique préconisée par la NSA",
-      "slug": "nsa-cryptographie-post-quantique-urgence",
-      "rubrique": "ia",
+      "titre": "Andreas Malm expulsé de France : une décision qui fracture la gauche",
+      "slug": "expulsion-andreas-malm-france-polemique",
+      "rubrique": "politique",
       "tldr": [
-        "La NSA conseille une transition immédiate vers les standards post-quantiques.",
-        "Menace des attaques 'Store Now, Decrypt Later' par des puissances étrangères.",
-        "Les protocoles actuels (RSA, Elliptic Curve) sont jugés vulnérables à court terme."
+        "L'intellectuel suédois, auteur de 'Comment saboter un pipeline', a été renvoyé vers Stockholm.",
+        "La justice administrative a validé l'expulsion pour menace à l'ordre public.",
+        "La gauche dénonce une dérive autoritaire et une complaisance envers l'extrême droite."
       ],
-      "resume": "L'agence de sécurité nationale américaine (NSA) a publié une directive pressante incitant les organisations gouvernementales et les infrastructures critiques à adopter sans délai la cryptographie post-quantique (PQC). Cette alerte est motivée par la crainte que des adversaires étatiques ne collectent actuellement des données chiffrées pour les décoder dès que des ordinateurs quantiques suffisamment puissants seront disponibles (Cloudflare. Les géants de la tech comme et Tailscale ont déjà annoncé des calendriers de déploiement accélérés (The Register. L'enjeu est la pérennité du secret des communications diplomatiques et financières.",
-      "contexte_historique": "L'algorithme de Shor, théorisé en 1994, démontre qu'un ordinateur quantique peut briser les systèmes de chiffrement asymétriques actuels. Le NIST (National Institute of Standards and Technology) a finalisé ses premiers standards de cryptographie résistante aux ordinateurs quantiques en 2024 après huit ans de compétition mondiale.",
+      "resume": "L'arrestation à Paris puis l'expulsion immédiate de l'universitaire et militant écologiste suédois Andreas Malm provoquent une vive polémique nationale (L'Obs, Courrier international). Malm, figure de proue de l'écologie radicale, était sous le coup d'une interdiction de territoire liée à ses appels au sabotage d'infrastructures fossiles. Alors que son éditeur et les partis de gauche y voient une manœuvre politique pour satisfaire les exigences du Rassemblement National, le ministère de l'Intérieur justifie cette mesure par la nécessité de prévenir des troubles à l'ordre public (L'Obs). Cette affaire intervient dans un climat de tension croissante autour des mouvements écologistes radicaux en Europe.",
+      "contexte_historique": "Andreas Malm est l'auteur de l'essai influent 'Comment saboter un pipeline' (2021). Son expulsion rappelle les débats sur la dissolution des 'Soulèvements de la Terre' en 2023. En droit français, l'expulsion d'un ressortissant de l'UE est strictement encadrée et nécessite la preuve d'une menace 'réelle, actuelle et suffisamment grave' (Code de l'entrée et du séjour des étrangers et du droit d'asile).",
       "implications": [
-        "Nécessité de mises à jour massives des infrastructures logicielles mondiales.",
-        "Obsolescence programmée des certificats de sécurité actuels.",
-        "Course aux armements technologiques entre les États-Unis et la Chine sur le calcul quantique."
+        "Durcissement prévisible de la répression contre les militants écologistes internationaux présents sur le sol français.",
+        "Utilisation de ce précédent par le gouvernement pour démontrer sa fermeté face à l'aile radicale de la gauche."
       ],
       "chronologie": [
         {
+          "date": "2026-12-05",
+          "texte": "Confirmation de l'arrivée d'Andreas Malm à Stockholm après son expulsion.",
+          "source": "L'Obs"
+        },
+        {
           "date": "2026-12-04",
-          "texte": "Avis de la NSA sur la transition immédiate vers la PQC.",
-          "source": "HackerNews"
+          "texte": "Arrestation de Malm à Paris par les forces de l'ordre.",
+          "source": "Courrier international"
         },
         {
           "date": "2026-12-01",
-          "texte": "Cloudflare annonce un passage total au post-quantique pour 2027.",
-          "source": "Cloudflare"
-        },
-        {
-          "date": "2024-08-13",
-          "texte": "Publication des premiers standards PQC officiels par le NIST.",
-          "source": "NIST"
+          "texte": "Signalements de sa présence prévue à Paris pour une conférence.",
+          "source": "L'Obs"
         }
       ],
       "couvertures": [
         {
-          "source": "The Register",
+          "source": "L'Obs",
+          "type": "mainstream",
+          "angle": "Portrait du militant et analyse de la décision judiciaire comme un acte politique.",
+          "ton": "engagé",
+          "url": "https://www.nouvelobs.com/idees/20261204.OBS137386/sabotage-et-engagement-pour-la-palestine-qui-est-andreas-malm-le-militant-ecologiste-suedois-arrete-a-paris.html",
+          "citation_cle": "La justice administrative a 'choisi de complaire à l’extrême droite'.",
+          "groupe_media": null
+        },
+        {
+          "source": "Courrier international",
           "type": "etranger",
-          "angle": "Analyse technique des nouveaux protocoles et de la réduction de l'écart avec les modèles chinois.",
-          "ton": "factuel",
-          "url": "https://www.theregister.com/ai-and-ml/2026/12/04/chinese-open-weight-models-now-about-six-months-behind-the-leaders/5314471",
-          "citation_cle": "Frontier labs' lead over open alternatives is shrinking.",
+          "angle": "Synthèse des réactions internationales et de l'impact sur le mouvement écologiste global.",
+          "ton": "neutre",
+          "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-andreas-malm-john-bolton-peloton-d-execution-tracts-a-cuba-les-informations-de-la-nuit_292845",
+          "citation_cle": "Andreas Malm arrêté à Paris et expulsé : les informations de la nuit.",
           "groupe_media": {
-            "nom": "The Register",
-            "proprietaire": "Situation Publishing",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
           }
         },
         {
-          "source": "Al Jazeera",
-          "type": "etranger",
-          "angle": "Alerte sur l'utilisation de l'IA et du quantique pour la surveillance de masse.",
-          "ton": "alarmiste",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss",
-          "citation_cle": "AI agents are eroding practical obscurity.",
+          "source": "Reporterre",
+          "type": "investigation",
+          "angle": "Écologie radicale, Palestine : qui est Andreas Malm, l'intellectuel suédois expulsé de France ?",
+          "ton": "factuel",
+          "url": "https://reporterre.net/Ecologie-radicale-Palestine-qui-est-Andreas-Malm-l-intellectuel-suedois-expulse-de-France",
+          "citation_cle": "Le chercheur, écologiste et militant Andreas Malm a été arrêté et expulsé de France le 4 décembre. Pour ses soutiens, l'",
           "groupe_media": {
-            "nom": "Al Jazeera Media Network",
-            "proprietaire": "État du Qatar",
-            "type_proprietaire": "etat",
-            "orientation": "variable"
+            "nom": "Reporterre",
+            "proprietaire": "Association La Pile",
+            "type_proprietaire": "independant",
+            "orientation": "gauche"
           }
         }
       ],
       "ce_quon_ne_sait_pas": [
-        "La date réelle à laquelle un ordinateur quantique capable de casser le RSA sera opérationnel.",
-        "Le coût global de la mise à jour des infrastructures pour les entreprises privées."
+        "Si Malm compte contester cette décision devant la Cour européenne des droits de l'homme.",
+        "L'impact de cette expulsion sur la programmation des futurs événements écologistes radicaux en France."
       ],
       "sources": [
         {
-          "nom": "The Register",
-          "url": "https://www.theregister.com/ai-and-ml/2026/12/04/chinese-open-weight-models-now-about-six-months-behind-the-leaders/5314471",
-          "type": "independant",
-          "groupe_media": {
-            "nom": "The Register",
-            "proprietaire": "Situation Publishing",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
+          "nom": "L'Obs",
+          "url": "https://www.nouvelobs.com/idees/20261204.OBS137386/sabotage-et-engagement-pour-la-palestine-qui-est-andreas-malm-le-militant-ecologiste-suedois-arrete-a-paris.html",
+          "type": "mainstream",
+          "groupe_media": null
         },
         {
-          "nom": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss",
+          "nom": "Courrier international",
+          "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-andreas-malm-john-bolton-peloton-d-execution-tracts-a-cuba-les-informations-de-la-nuit_292845",
           "type": "etranger",
           "groupe_media": {
-            "nom": "Al Jazeera Media Network",
-            "proprietaire": "État du Qatar",
-            "type_proprietaire": "etat",
-            "orientation": "variable"
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
           }
         }
       ],
@@ -340,43 +355,43 @@
   ],
   "sujets_refroidis": [
     {
-      "titre": "Macron 2032 : le débat sur un troisième mandat",
-      "slug": "macron-2032-debat-interview-time",
-      "rubrique": "politique",
-      "resume": "Le débat s'essouffle après les clarifications de l'Élysée, bien que l'opposition continue d'utiliser l'argument pour dénoncer une dérive monarchique.",
+      "titre": "Condamnation de John Bolton",
+      "slug": "condamnation-john-bolton-prison",
+      "rubrique": "international",
+      "resume": "L'ancien conseiller à la sécurité nationale de Trump a été condamné à six mois de prison pour gestion illégale de documents classifiés, notamment des journaux intimes de briefings de haut niveau.",
       "chronologie": [
         {
-          "date": "2026-12-02",
-          "texte": "Emmanuel Macron évoque un retour possible en 2032 dans le magazine Time.",
-          "source": "Le Monde"
+          "date": "2026-12-05",
+          "texte": "Détails de la sentence de six mois de prison publiés.",
+          "source": "BBC News"
         }
       ],
       "couvertures": [
         {
-          "source": "Le Monde",
+          "source": "BBC News",
           "type": "mainstream",
-          "angle": "Analyse des réactions politiques à l'interview du Time.",
-          "ton": "neutre",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/02/emmanuel-macron-n-exclut-pas-un-retour-en-2032_6818177_3232.html",
-          "citation_cle": "Rien n'est impossible en politique."
+          "angle": "Focus sur la divulgation d'informations confidentielles à sa famille.",
+          "ton": "factuel",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o",
+          "citation_cle": "John Bolton emprisonné pour avoir mal géré des documents classifiés."
         }
       ],
       "ce_quon_ne_sait_pas": [
-        "La stratégie réelle de Macron pour sa succession en 2027."
+        "Si Bolton bénéficiera d'un aménagement de peine pour raison d'âge ou de santé."
       ],
       "sources": [
         {
-          "nom": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/02/emmanuel-macron-n-exclut-pas-un-retour-en-2032_6818177_3232.html",
-          "type": "mainstream"
+          "nom": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o",
+          "type": "institutionnel"
         }
       ],
-      "derniere_mise_a_jour": "2026-12-04",
-      "statut": "Le sujet bascule dans l'analyse de long terme des ambitions électorales."
+      "derniere_mise_a_jour": "2026-12-05",
+      "statut": "Sujet stabilisé après le prononcé de la peine."
     }
   ],
   "meta": {
-    "nb_articles_analyses": 758,
+    "nb_articles_analyses": 692,
     "modele": "gemini/gemini-3-flash-preview",
     "version_pipeline": "3.0.0"
   }
