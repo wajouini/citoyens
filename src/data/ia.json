@@ -1,39 +1,48 @@
 {
-  "date": "2026-12-05",
-  "genere_a": "2026-12-05T05:34:52.739Z",
+  "date": "2026-12-06",
+  "genere_a": "2026-12-06T05:34:24.209Z",
   "faits_ia": [
     {
-      "titre": "Nvidia : Jensen Huang auditionné à Washington sur fond de failles internes",
-      "sous_section": "regulation",
-      "resume": "Le PDG de Nvidia, Jensen Huang, a subi des auditions marathon devant le Congrès américain, tant en public qu'en privé. Parallèlement, l'entreprise a admis dans un document à la SEC des « faiblesses importantes » dans ses procédures de contrôle financier et son « ton au sommet », expliquant le retard de son rapport trimestriel.",
-      "pourquoi_ca_compte": "Nvidia étant le pilier de l'infrastructure IA mondiale, ses failles de gouvernance et la pression législative peuvent impacter la stabilité du marché technologique et la transparence des géants de l'IA.",
+      "titre": "Alerte du MI6 sur les risques catastrophiques et la guerre cognitive",
+      "sous_section": "societe",
+      "resume": "Blaise Metreweli, cheffe du renseignement britannique (MI6), a lancé un avertissement majeur concernant l'usage de l'IA par des puissances hostiles, notamment la Russie, pour mener une 'guerre cognitive'. Elle souligne que l'IA rapproche le front de guerre du domicile des citoyens et appelle à maintenir une agence humaine stricte face aux systèmes autonomes.",
+      "pourquoi_ca_compte": "Cela marque une prise de conscience des services de renseignement sur la vulnérabilité des démocraties face aux manipulations psychologiques de masse automatisées par l'IA.",
       "sources": [
         {
-          "nom": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+          "nom": "BFM TV",
+          "url": "https://www.bfmtv.com/international/video-une-periode-de-perturbations-de-grande-ampleur-la-patronne-du-renseignement-britannique-alerte-sur-l-intelligence-artificielle_VN-202612060069.html",
           "type": "mainstream",
           "groupe_media": {
-            "nom": "BBC",
-            "proprietaire": "État britannique",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
           }
         },
         {
-          "nom": "The Verge",
-          "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
-          "type": "mainstream",
+          "nom": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+          "type": "etranger",
           "groupe_media": {
-            "nom": "Vox Media",
-            "proprietaire": "Vox Media Inc.",
-            "type_proprietaire": "independant",
+            "nom": "Scott Trust",
+            "proprietaire": "Scott Trust Limited",
+            "type_proprietaire": "fondation",
             "orientation": "centre-gauche"
           }
-        },
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "OpenAI et Anthropic identifient des failles dans la cryptographie actuelle",
+      "sous_section": "recherche",
+      "resume": "Les deux leaders de l'IA générative ont publié un communiqué conjoint signalant la découverte de vulnérabilités théoriques dans les fondements mathématiques de la cryptographie internet. Bien qu'ils affirment que ces failles ne constituent pas une menace immédiate, l'alerte a été transmise aux agences de sécurité fédérales.",
+      "pourquoi_ca_compte": "Si l'IA permet de casser les protocoles de sécurité actuels plus vite que prévu, l'intégralité du commerce en ligne et de la confidentialité des données est menacée.",
+      "sources": [
         {
           "nom": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-          "type": "mainstream",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+          "type": "etranger",
           "groupe_media": {
             "nom": "Yahoo (AOL / Oath)",
             "proprietaire": "Apollo Global Management",
@@ -42,8 +51,39 @@
           }
         },
         {
+          "nom": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Vox Media",
+            "proprietaire": "Vox Media Inc.",
+            "type_proprietaire": "independant",
+            "orientation": "centre-gauche"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "La NSA et l'Anssi pressent le passage à la cryptographie post-quantique",
+      "sous_section": "regulation",
+      "resume": "Face aux capacités de calcul décuplées par l'IA et les futurs ordinateurs quantiques, les agences de sécurité nationale (NSA aux USA, Anssi en France) appellent les entreprises à sécuriser leurs données sensibles 'sans tarder'. L'objectif est de résister aux futures capacités de déchiffrement automatisé.",
+      "pourquoi_ca_compte": "C'est un enjeu de souveraineté numérique : éviter que les données stockées aujourd'hui ne soient déchiffrées par des IA surpuissantes dans un futur proche.",
+      "sources": [
+        {
+          "nom": "Libération",
+          "url": "https://www.liberation.fr/checknews/securite-numerique-et-ia-que-faut-il-retenir-des-alertes-de-la-nsa-20261205_Q3DFCIOLS5DPDJYZWGRBY76HVM/",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "Libération",
+            "proprietaire": "Fonds de dotation",
+            "type_proprietaire": "fondation",
+            "orientation": "centre-gauche"
+          }
+        },
+        {
           "nom": "20 Minutes",
-          "url": "https://www.20minutes.fr/high-tech/4267998-20261205-nvidia-faiblesses-importantes-procedures-controle-huang-nouveau-entendu?at_medium=display&at_campaign=149",
+          "url": "https://www.20minutes.fr/high-tech/4267625-20261205-internet-peut-effondrer-cause-ia-vraiment-alerte-prise-serieux?at_medium=display&at_campaign=149",
           "type": "mainstream",
           "groupe_media": null
         }
@@ -51,25 +91,93 @@
       "lien": null
     },
     {
-      "titre": "La France soutient officiellement la conduite assistée (FSD) de Tesla",
-      "sous_section": "regulation",
-      "resume": "Après des essais routiers, le ministre des Transports Philippe Tabarot a annoncé que la France voterait en faveur du déploiement du système Full Self-Driving (FSD) de Tesla dans l'UE le 15 décembre. Ce revirement français est crucial pour atteindre la majorité nécessaire à l'autorisation européenne.",
-      "pourquoi_ca_compte": "Cette décision marque une étape vers l'automatisation des transports en Europe, soulevant des enjeux majeurs de sécurité routière et de responsabilité juridique en cas d'accident.",
+      "titre": "Enquête sur l'empreinte écologique massive des data centers en Europe",
+      "sous_section": "societe",
+      "resume": "Une enquête d'envergure révèle que l'Europe compte près de 2 900 centres de données, avec une projection de 82 nouveaux sites en France. Ces infrastructures pèsent lourdement sur les ressources locales en eau et en électricité, provoquant des tensions avec les populations civiles.",
+      "pourquoi_ca_compte": "Le développement de l'IA nécessite une infrastructure physique gourmande qui entre en conflit direct avec les objectifs de sobriété énergétique et de préservation de l'eau.",
       "sources": [
         {
-          "nom": "Next",
-          "url": "https://next.ink/272345/la-france-votera-en-faveur-de-la-conduite-assistee-de-tesla/",
-          "type": "investigation",
+          "nom": "Les Décodeurs",
+          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/comment-les-futurs-data-centers-en-france-risquent-d-accaparer-l-eau-et-l-electricite_6817826_4355771.html",
+          "type": "fact-check",
           "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        },
+        {
+          "nom": "Les Décodeurs",
+          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/explorez-l-impact-en-eau-electricite-et-c0-des-2-900-data-centers-actuels-ou-futurs-en-europe_6817818_4355771.html",
+          "type": "fact-check",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        },
+        {
+          "nom": "Les Décodeurs",
+          "url": "https://www.lemonde.fr/podcasts/article/2026/12/04/centres-de-donnees-enquete-sur-ces-bombes-a-retardement-ecologiques_6818168_5463015.html",
+          "type": "fact-check",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Meta supprime 1,8 million de comptes de 'sextorsion' en Afrique",
+      "sous_section": "regulation",
+      "resume": "Le groupe Meta a annoncé la suppression massive de comptes au Nigeria et en Côte d'Ivoire liés à des réseaux de chantage sexuel. Ces réseaux utilisaient des scripts et potentiellement des outils d'automatisation pour cibler des milliers de victimes en Europe et en Amérique du Nord.",
+      "pourquoi_ca_compte": "Illustre la lutte contre la cybercriminalité organisée qui utilise les réseaux sociaux comme terrain de chasse transfrontalier.",
+      "sources": [
+        {
+          "nom": "RFI",
+          "url": "https://www.rfi.fr/fr/afrique/20261205-sextorsion-en-ligne-meta-supprime-pr%C3%A8s-de-deux-millions-de-comptes-au-nigeria-et-en-c%C3%B4te-d-ivoire",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "France Médias Monde",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "20 Minutes",
+          "url": "https://www.20minutes.fr/high-tech/by-the-web/4268026-20261205-meta-supprime-1-8-million-comptes-sextorsion-nigeria-cote-ivoire?at_medium=display&at_campaign=149",
+          "type": "mainstream",
+          "groupe_media": null
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "L'écosystème iPhone Duo atteint 400 000 applications optimisées",
+      "sous_section": "annonces",
+      "resume": "Apple revendique une adoption rapide de son format pliable avec 400 000 applications désormais adaptées à l'iPhone Duo. Toutefois, des lacunes subsistent pour les jeux et les applications les plus populaires qui peinent à exploiter pleinement le double écran.",
+      "pourquoi_ca_compte": "Le succès des nouveaux formats matériels dépend de la capacité des développeurs à réinventer les usages logiciels au-delà du simple gadget.",
+      "sources": [
+        {
+          "nom": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Yahoo (AOL / Oath)",
+            "proprietaire": "Apollo Global Management",
+            "type_proprietaire": "milliardaire",
             "orientation": "centre"
           }
         },
         {
           "nom": "Numerama",
-          "url": "https://www.numerama.com/vroom/2392281-tesla-fsd-la-france-change-davis-et-soutiendra-son-deploiement-au-vote-europeen.html",
+          "url": "https://www.numerama.com/tech/2392819-iphone-duo-apple-revendique-400-000-applications-optimisees-mais-il-reste-du-travail.html",
           "type": "mainstream",
           "groupe_media": {
             "nom": "Humanoid",
@@ -82,54 +190,14 @@
       "lien": null
     },
     {
-      "titre": "Free utilise l'intérêt légitime pour entraîner ses IA avec les données clients",
-      "sous_section": "societe",
-      "resume": "L'opérateur Free a mis à jour sa politique de confidentialité, informant ses abonnés que leurs données personnelles seront utilisées pour l'entraînement de ses modèles d'intelligence artificielle. L'entreprise invoque la notion juridique d'« intérêt légitime » pour contourner le consentement explicite.",
-      "pourquoi_ca_compte": "L'usage de l'intérêt légitime pour l'entraînement d'IA est un sujet de tension croissant entre les droits des utilisateurs à la vie privée et les besoins de développement des entreprises tech.",
+      "titre": "Jaguar lance la Type 01, symbole de son virage 100% électrique",
+      "sous_section": "business",
+      "resume": "Jaguar a dévoilé son premier modèle de série 'tout électrique', la Type 01, vendue plus de 160 000 euros. Ce lancement marque la fin définitive des moteurs thermiques pour la marque de luxe, deux ans après une campagne de communication controversée.",
+      "pourquoi_ca_compte": "Témoigne de la mutation radicale de l'industrie automobile de luxe vers le logiciel et l'électrique, malgré les risques commerciaux.",
       "sources": [
         {
-          "nom": "Next",
-          "url": "https://next.ink/272314/donnees-personnelles-free-met-a-jour-ses-conditions-relatives-a-lentrainement-dia/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Wikipédia lance l'opération « Noël sans IA » pour nettoyer l'encyclopédie",
-      "sous_section": "societe",
-      "resume": "Suite à la détection de plus de 30 000 références provenant de sites générés par IA, Wikimédia lance une campagne de nettoyage massive. L'objectif est de corriger ou remplacer les notes de bas de page émanant de plus de 2 000 sources jugées non fiables car automatisées.",
-      "pourquoi_ca_compte": "La prolifération de contenus générés par IA menace l'intégrité de l'information citoyenne et la fiabilité des connaissances partagées à l'échelle mondiale.",
-      "sources": [
-        {
-          "nom": "Next",
-          "url": "https://next.ink/271989/wikipedia-lance-son-operation-noel-sans-ia/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "La Chine dévoile un robot militaire humanoïde et des « loups » mécaniques",
-      "sous_section": "annonces",
-      "resume": "Le géant de l'armement chinois Norinco a présenté un prototype de robot humanoïde capable de ramper et de manipuler des charges explosives. Ce robot coordonne également une meute de robots quadrupèdes (chiens-robots) pour des missions de combat.",
-      "pourquoi_ca_compte": "L'intégration de l'IA et de la robotique humanoïde dans l'armement marque une escalade dans la course technologique militaire, posant des questions éthiques sur l'autonomie létale.",
-      "sources": [
-        {
-          "nom": "BFM TV",
-          "url": "https://www.bfmtv.com/international/asie/chine/video-la-chine-presente-son-premier-robot-militaire-humanoide_VN-202612040865.html",
+          "nom": "BFM Business",
+          "url": "https://www.bfmtv.com/economie/replay-emissions/en-route-pour-demain/video-jaguar-type-01-le-luxe-electrique-moderne-et-chic-a-plus-de-160-000-euros_VN-202612050243.html",
           "type": "mainstream",
           "groupe_media": {
             "nom": "CMA CGM",
@@ -139,163 +207,8 @@
           }
         },
         {
-          "nom": "Futura Sciences",
-          "url": "https://www.futura-sciences.com/tech/actualites/guerre-futur-geant-chinois-armement-devoile-robots-humanoides-combat-loups-mecaniques-demonstration-inquieter-139909/#xtor%3DRSS-8",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Futura",
-            "proprietaire": "Futura (indépendant)",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Fuites de données chez DoorDash et Kubii : l'IA utilisée par les cybercriminels",
-      "sous_section": "societe",
-      "resume": "DoorDash et Kubii ont subi des violations de données majeures. Des pirates utilisent désormais des outils d'IA pour exploiter ces fuites et lancer des campagnes de hameçonnage ultra-ciblées. DoorDash affirme utiliser également l'IA pour contrer ces intrusions.",
-      "pourquoi_ca_compte": "L'usage de l'IA par les cybercriminels augmente l'efficacité des attaques contre les citoyens, rendant la détection des fraudes de plus en plus difficile.",
-      "sources": [
-        {
-          "nom": "Next",
-          "url": "https://next.ink/272319/kubii-et-doordash-victimes-de-fuites-de-donnees/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "The Register",
-          "url": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "The Register",
-            "proprietaire": "Situation Publishing",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Navigateurs : Google et Mozilla accélèrent la transition post-quantique",
-      "sous_section": "recherche",
-      "resume": "Chrome et Firefox vont cesser de faire confiance à certains certificats HTTPS populaires (notamment P-256) dès mars prochain. Cette décision brutale fait suite à la découverte de faiblesses potentielles face aux futurs algorithmes de calcul quantique.",
-      "pourquoi_ca_compte": "Cette transition forcée vise à sécuriser les communications des citoyens contre les futures capacités de déchiffrement des ordinateurs quantiques.",
-      "sources": [
-        {
-          "nom": "Ars Technica",
-          "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Condé Nast",
-            "proprietaire": "Famille Newhouse (Advance Publications)",
-            "type_proprietaire": "famille",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "The Register",
-          "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "The Register",
-            "proprietaire": "Situation Publishing",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Le CNRS impose une réorganisation malgré l'opposition des scientifiques",
-      "sous_section": "recherche",
-      "resume": "Thierry Dauxois, nouveau PDG du CNRS, maintient son projet de fusion des instituts de mathématiques et d'informatique. Cette décision est contestée par le conseil scientifique qui s'inquiète du calendrier et de la dilution des expertises spécifiques.",
-      "pourquoi_ca_compte": "La structure de la recherche publique française en informatique conditionne les futures avancées souveraines en IA et en calcul haute performance.",
-      "sources": [
-        {
-          "nom": "Next",
-          "url": "https://next.ink/271511/le-pdg-du-cnrs-impose-sa-reorganisation-malgre-les-reticences-de-certaines-communautes/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Un ex-contractuel de la NASA condamné pour avoir vendu une roue de rover sur FB",
-      "sous_section": "societe",
-      "resume": "Christopher Garcia a plaidé coupable pour le vol d'une roue du rover lunaire VIPER, d'une valeur de 40 000 dollars, qu'il a tenté de revendre pour 2 000 dollars sur Facebook Marketplace. Il risque jusqu'à dix ans de prison.",
-      "pourquoi_ca_compte": "Ce fait illustre les failles de sécurité dans la chaîne de sous-traitance spatiale et le détournement de technologies de pointe financées par l'argent public.",
-      "sources": [
-        {
-          "nom": "The Verge",
-          "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Vox Media",
-            "proprietaire": "Vox Media Inc.",
-            "type_proprietaire": "independant",
-            "orientation": "centre-gauche"
-          }
-        },
-        {
-          "nom": "The Register",
-          "url": "https://www.theregister.com/offbeat/2026/12/04/nasa-contractors-2000-lunar-rover-wheel-deal-could-buy-him-ten-years/5314576",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "The Register",
-            "proprietaire": "Situation Publishing",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Le crash d'un F-16 près d'Ormuz : un drone autonome sauve le pilote",
-      "sous_section": "annonces",
-      "resume": "Un chasseur F-16 américain s'est écrasé près du détroit d'Ormuz. Le pilote a pu être secouru par un bateau-drone autonome américain. Donald Trump a affirmé que le pilote était en sécurité, mais les causes du crash (tir ennemi ou faille technique) restent inconnues.",
-      "pourquoi_ca_compte": "L'utilisation réussie d'un drone de sauvetage autonome dans une zone de conflit montre l'importance croissante des systèmes sans pilote pour la protection des vies humaines.",
-      "sources": [
-        {
-          "nom": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Scott Trust",
-            "proprietaire": "Scott Trust Limited",
-            "type_proprietaire": "fondation",
-            "orientation": "centre-gauche"
-          }
-        },
-        {
-          "nom": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Al Jazeera Media Network",
-            "proprietaire": "État du Qatar",
-            "type_proprietaire": "etat",
-            "orientation": "variable"
-          }
-        },
-        {
-          "nom": "BFM TV",
-          "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/il-est-possible-qu-il-ait-ete-atteint-le-pilote-americain-d-un-f-16-secouru-after-un-crash-pres-de-l-iran_AD-202612050106.html",
+          "nom": "BFM Business",
+          "url": "https://www.bfmtv.com/economie/replay-emissions/en-route-pour-demain/jaguar-type-01-le-luxe-electrique-moderne-et-chic-a-plus-de-160-000-euros_EN-202612050237.html",
           "type": "mainstream",
           "groupe_media": {
             "nom": "CMA CGM",
@@ -303,68 +216,124 @@
             "type_proprietaire": "milliardaire",
             "orientation": "centre-droit"
           }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Acceptabilité sociale des data centers : le cas de l'Essonne",
+      "sous_section": "societe",
+      "resume": "À Marcoussis, l'opérateur Data4 a investi plus de 2 millions d'euros dans des projets municipaux pour faciliter l'implantation de ses infrastructures. Cette stratégie de 'mécénat' pose la question du consentement des collectivités face aux géants du numérique.",
+      "pourquoi_ca_compte": "Souligne le risque d'un déséquilibre démocratique où les infrastructures technologiques s'imposent par le financement d'équipements publics.",
+      "sources": [
+        {
+          "nom": "Les Décodeurs",
+          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/dans-l-essonne-les-millions-d-euros-de-l-operateur-data4-pour-faire-accepter-ses-data-centers_6818553_4355770.html",
+          "type": "fact-check",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Nvidia et Jensen Huang : un moment critique pour le géant des puces",
+      "sous_section": "business",
+      "resume": "L'actualité souligne une période de tension pour Nvidia et son PDG Jensen Huang, malgré la domination du marché des GPU. Les investisseurs sont invités à surveiller de près la volatilité du secteur de l'IA.",
+      "pourquoi_ca_compte": "La concentration de la puissance de calcul IA entre les mains d'un seul acteur rend l'économie tech mondiale vulnérable aux moindres fluctuations de Nvidia.",
+      "sources": [
+        {
+          "nom": "Next",
+          "url": "https://next.ink/272422/flock-buzz-cut/",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "L'IA peut-elle provoquer un 'effondrement' d'Internet ?",
+      "sous_section": "recherche",
+      "resume": "Des rumeurs de coupures massives liées à l'IA circulent, mais les experts tempèrent : si l'IA fragilise la sécurité, elle n'est pas en mesure de provoquer un effondrement structurel immédiat du réseau mondial.",
+      "pourquoi_ca_compte": "Il est crucial de distinguer les risques réels de cybersécurité des fantasmes eschatologiques pour une régulation efficace.",
+      "sources": [
+        {
+          "nom": "20 Minutes",
+          "url": "https://www.20minutes.fr/high-tech/4267625-20261205-internet-peut-effondrer-cause-ia-vraiment-alerte-prise-serieux?at_medium=display&at_campaign=149",
+          "type": "mainstream",
+          "groupe_media": null
         }
       ],
       "lien": null
     }
   ],
   "regard_croise_ia": {
-    "sujet": "L'audition de Jensen Huang et la crise de gouvernance chez Nvidia",
-    "contexte": "Nvidia, leader mondial des puces IA, traverse une zone de turbulences marquée par des retards financiers et une pression politique intense à Washington.",
+    "sujet": "La vulnérabilité des protocoles de cryptographie face à l'IA",
+    "contexte": "OpenAI et Anthropic ont identifié des faiblesses dans les mathématiques de la sécurité internet, tandis que la NSA et l'Anssi recommandent une transition urgente vers des standards post-quantiques.",
     "couvertures": [
       {
-        "source": "TechCrunch",
-        "type": "milliardaire",
-        "angle": "Focus sur les documents financiers et les failles de management interne.",
-        "ton": "critique",
-        "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-        "citation_cle": "La société a pointé un problème avec le 'ton au sommet'.",
-        "groupe_media": {
-          "nom": "Yahoo (AOL / Oath)",
-          "proprietaire": "Apollo Global Management",
-          "type_proprietaire": "milliardaire",
-          "orientation": "centre"
-        }
-      },
-      {
-        "source": "BBC News",
-        "type": "etat",
-        "angle": "Analyse de la portée politique des auditions au Congrès.",
-        "ton": "factuel",
-        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-        "citation_cle": "Le patron de Nvidia a été interrogé pendant de nombreuses heures par les législateurs.",
-        "groupe_media": {
-          "nom": "BBC",
-          "proprietaire": "État britannique",
-          "type_proprietaire": "etat",
-          "orientation": "centre"
-        }
-      },
-      {
         "source": "The Verge",
-        "type": "independant",
-        "angle": "Remise en question de l'efficacité de la communication de Huang face aux élus.",
+        "type": "etranger",
+        "angle": "Technique et prospectif sur les failles mathématiques.",
         "ton": "neutre",
-        "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
-        "citation_cle": "Le témoignage de Jensen Huang ne semble pas avoir apaisé les législateurs.",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "citation_cle": "Ces failles sont ancrées dans les mathématiques de nos systèmes cryptographiques actuels.",
         "groupe_media": {
           "nom": "Vox Media",
           "proprietaire": "Vox Media Inc.",
           "type_proprietaire": "independant",
           "orientation": "centre-gauche"
         }
+      },
+      {
+        "source": "Libération",
+        "type": "mainstream",
+        "angle": "Souveraineté et sécurité nationale des données sensibles.",
+        "ton": "critique",
+        "url": "https://www.liberation.fr/checknews/securite-numerique-et-ia-que-faut-il-retenir-des-alertes-de-la-nsa-20261205_Q3DFCIOLS5DPDJYZWGRBY76HVM/",
+        "citation_cle": "La NSA appelle désormais à les sécuriser sans tarder afin de résister aux assauts des futurs ordinateurs.",
+        "groupe_media": {
+          "nom": "Libération",
+          "proprietaire": "Fonds de dotation",
+          "type_proprietaire": "fondation",
+          "orientation": "centre-gauche"
+        }
+      },
+      {
+        "source": "TechCrunch",
+        "type": "etranger",
+        "angle": "Communication de crise des entreprises d'IA.",
+        "ton": "factuel",
+        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "citation_cle": "OpenAI et Anthropic affirment que ces vulnérabilités ne sont pas une menace immédiate.",
+        "groupe_media": {
+          "nom": "Yahoo (AOL / Oath)",
+          "proprietaire": "Apollo Global Management",
+          "type_proprietaire": "milliardaire",
+          "orientation": "centre"
+        }
       }
     ],
-    "analyse_coherence": "La presse spécialisée (TechCrunch) et la presse généraliste (BBC, The Verge) s'accordent sur le caractère exceptionnel de la pression subie par Nvidia. Alors que TechCrunch se concentre sur les aspects techniques et financiers (dépôts SEC), les médias généralistes soulignent l'incompréhension croissante entre le monde politique et le géant technologique. On observe une cohérence sur le fait que la stratégie de communication de Jensen Huang, habituellement très maîtrisée, semble s'essouffler face à des exigences de transparence accrues. Les médias soulignent tous le paradoxe d'une entreprise au sommet de sa valorisation boursière mais affaiblie par des doutes sur son contrôle interne.",
+    "analyse_coherence": "On observe une convergence d'intérêt inhabituelle entre les acteurs privés (OpenAI,  et les agences étatiques (. Tandis que les entreprises d'IA adoptent une posture de transparence responsable pour rassurer les marchés, les agences de sécurité utilisent ces découvertes pour accélérer la mise en œuvre de nouvelles normes de sécurité. Le traitement médiatique varie : la presse tech (The Verge, TechCrunch se focalise sur la nature de la découverte, tandis que la presse généraliste (Libération, 20 Minutes) met l'accent sur le risque d'effondrement ou de cyber-guerre. Un léger double standard est détectable : les entreprises d'IA sont présentées comme des 'lanceurs d'alerte' alors qu'elles sont elles-mêmes les créatrices des outils rendant ces attaques possibles.",
     "biais_detectes": [
-      "Focalisation sur la personnalité de Jensen Huang plutôt que sur les implications structurelles pour l'industrie de l'IA."
+      "Optimisme technologique (les entreprises d'IA se posent en solution)",
+      "Alarmisme sécuritaire (focus sur le risque de black-out)"
     ],
-    "ce_quil_faut_retenir": "Nvidia n'est plus seulement une entreprise technologique intouchable ; elle est désormais sous surveillance étroite pour ses pratiques financières et son influence politique."
+    "ce_quil_faut_retenir": "L'IA a officiellement rendu obsolètes les méthodes classiques de chiffrement ; la transition vers la cryptographie post-quantique n'est plus une option mais une urgence vitale pour la citoyenneté numérique."
   },
   "dernier_decryptage_slug": null,
   "meta": {
-    "nb_articles_ia": 199,
-    "nb_topics_ia": 63,
+    "nb_articles_ia": 134,
+    "nb_topics_ia": 52,
     "modele": "gemini/gemini-3-flash-preview",
     "version_pipeline": "5.0.0"
   }
