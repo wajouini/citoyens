@@ -1,59 +1,17 @@
 {
-  "date": "2026-12-06",
-  "genere_a": "2026-12-06T05:34:24.209Z",
+  "date": "2026-12-07",
+  "genere_a": "2026-12-07T05:34:46.750Z",
   "faits_ia": [
     {
-      "titre": "Alerte du MI6 sur les risques catastrophiques et la guerre cognitive",
-      "sous_section": "societe",
-      "resume": "Blaise Metreweli, cheffe du renseignement britannique (MI6), a lancé un avertissement majeur concernant l'usage de l'IA par des puissances hostiles, notamment la Russie, pour mener une 'guerre cognitive'. Elle souligne que l'IA rapproche le front de guerre du domicile des citoyens et appelle à maintenir une agence humaine stricte face aux systèmes autonomes.",
-      "pourquoi_ca_compte": "Cela marque une prise de conscience des services de renseignement sur la vulnérabilité des démocraties face aux manipulations psychologiques de masse automatisées par l'IA.",
+      "titre": "Apple envisagerait un App Store dédié aux agents d'IA",
+      "sous_section": "annonces",
+      "resume": "Apple accélère la transformation de Siri en un chatbot capable d'agir de manière autonome (agentique) en s'intégrant à des services tiers. Des rapports indiquent que ces extensions pourraient être regroupées dans une section spécifique ou une boutique dédiée au sein de l'App Store (The Verge).",
+      "pourquoi_ca_compte": "Cela marquerait le passage d'une IA qui répond à des questions à une IA qui exécute des tâches complexes, centralisant encore plus le pouvoir d'intermédiation d'Apple sur l'économie numérique.",
       "sources": [
-        {
-          "nom": "BFM TV",
-          "url": "https://www.bfmtv.com/international/video-une-periode-de-perturbations-de-grande-ampleur-la-patronne-du-renseignement-britannique-alerte-sur-l-intelligence-artificielle_VN-202612060069.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "CMA CGM",
-            "proprietaire": "Rodolphe Saadé",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        },
-        {
-          "nom": "The Guardian",
-          "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Scott Trust",
-            "proprietaire": "Scott Trust Limited",
-            "type_proprietaire": "fondation",
-            "orientation": "centre-gauche"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "OpenAI et Anthropic identifient des failles dans la cryptographie actuelle",
-      "sous_section": "recherche",
-      "resume": "Les deux leaders de l'IA générative ont publié un communiqué conjoint signalant la découverte de vulnérabilités théoriques dans les fondements mathématiques de la cryptographie internet. Bien qu'ils affirment que ces failles ne constituent pas une menace immédiate, l'alerte a été transmise aux agences de sécurité fédérales.",
-      "pourquoi_ca_compte": "Si l'IA permet de casser les protocoles de sécurité actuels plus vite que prévu, l'intégralité du commerce en ligne et de la confidentialité des données est menacée.",
-      "sources": [
-        {
-          "nom": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Yahoo (AOL / Oath)",
-            "proprietaire": "Apollo Global Management",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre"
-          }
-        },
         {
           "nom": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-          "type": "etranger",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+          "type": "mainstream",
           "groupe_media": {
             "nom": "Vox Media",
             "proprietaire": "Vox Media Inc.",
@@ -62,169 +20,146 @@
           }
         }
       ],
-      "lien": null
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
     },
     {
-      "titre": "La NSA et l'Anssi pressent le passage à la cryptographie post-quantique",
+      "titre": "YouTube et Tidal partent en guerre contre la 'pollution' musicale par l'IA",
       "sous_section": "regulation",
-      "resume": "Face aux capacités de calcul décuplées par l'IA et les futurs ordinateurs quantiques, les agences de sécurité nationale (NSA aux USA, Anssi en France) appellent les entreprises à sécuriser leurs données sensibles 'sans tarder'. L'objectif est de résister aux futures capacités de déchiffrement automatisé.",
-      "pourquoi_ca_compte": "C'est un enjeu de souveraineté numérique : éviter que les données stockées aujourd'hui ne soient déchiffrées par des IA surpuissantes dans un futur proche.",
+      "resume": "YouTube commence à démonétiser les contenus musicaux générés par IA (The Verge). De son côté, Tidal prévoit de supprimer 29 millions de morceaux générés artificiellement pour protéger les revenus des artistes humains et assainir sa bibliothèque (Wired).",
+      "pourquoi_ca_compte": "C'est un tournant majeur pour le droit d'auteur et la rémunération de la création : les plateformes reconnaissent que le déluge de contenus IA menace la viabilité économique des créateurs.",
       "sources": [
         {
-          "nom": "Libération",
-          "url": "https://www.liberation.fr/checknews/securite-numerique-et-ia-que-faut-il-retenir-des-alertes-de-la-nsa-20261205_Q3DFCIOLS5DPDJYZWGRBY76HVM/",
+          "nom": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
           "type": "mainstream",
+          "groupe_media": {
+            "nom": "Vox Media",
+            "proprietaire": "Vox Media Inc.",
+            "type_proprietaire": "independant",
+            "orientation": "centre-gauche"
+          }
+        },
+        {
+          "nom": "Wired",
+          "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "Condé Nast",
+            "proprietaire": "Famille Newhouse (Advance Publications)",
+            "type_proprietaire": "famille",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+    },
+    {
+      "titre": "La NSA alerte sur l'urgence de sécuriser les données face à l'IA et au quantique",
+      "sous_section": "regulation",
+      "resume": "L'agence de sécurité américaine (NSA) exhorte les organisations à renforcer la protection de leurs données sensibles pour résister aux futures capacités de calcul des ordinateurs quantiques et aux attaques automatisées par IA (CheckNews). L'Anssi en France porte des recommandations similaires.",
+      "pourquoi_ca_compte": "La souveraineté numérique et la confidentialité des citoyens sont en jeu : les méthodes de chiffrement actuelles pourraient devenir obsolètes plus vite que prévu.",
+      "sources": [
+        {
+          "nom": "CheckNews",
+          "url": "https://www.liberation.fr/checknews/securite-numerique-et-ia-que-faut-il-retenir-des-alertes-de-la-nsa-20261205_Q3DFCIOLS5DPDJYZWGRBY76HVM/",
+          "type": "fact-check",
           "groupe_media": {
             "nom": "Libération",
             "proprietaire": "Fonds de dotation",
             "type_proprietaire": "fondation",
             "orientation": "centre-gauche"
           }
-        },
-        {
-          "nom": "20 Minutes",
-          "url": "https://www.20minutes.fr/high-tech/4267625-20261205-internet-peut-effondrer-cause-ia-vraiment-alerte-prise-serieux?at_medium=display&at_campaign=149",
-          "type": "mainstream",
-          "groupe_media": null
         }
       ],
-      "lien": null
+      "lien": "https://www.liberation.fr/checknews/securite-numerique-et-ia-que-faut-il-retenir-des-alertes-de-la-nsa-20261205_Q3DFCIOLS5DPDJYZWGRBY76HVM/"
     },
     {
-      "titre": "Enquête sur l'empreinte écologique massive des data centers en Europe",
-      "sous_section": "societe",
-      "resume": "Une enquête d'envergure révèle que l'Europe compte près de 2 900 centres de données, avec une projection de 82 nouveaux sites en France. Ces infrastructures pèsent lourdement sur les ressources locales en eau et en électricité, provoquant des tensions avec les populations civiles.",
-      "pourquoi_ca_compte": "Le développement de l'IA nécessite une infrastructure physique gourmande qui entre en conflit direct avec les objectifs de sobriété énergétique et de préservation de l'eau.",
-      "sources": [
-        {
-          "nom": "Les Décodeurs",
-          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/comment-les-futurs-data-centers-en-france-risquent-d-accaparer-l-eau-et-l-electricite_6817826_4355771.html",
-          "type": "fact-check",
-          "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        },
-        {
-          "nom": "Les Décodeurs",
-          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/explorez-l-impact-en-eau-electricite-et-c0-des-2-900-data-centers-actuels-ou-futurs-en-europe_6817818_4355771.html",
-          "type": "fact-check",
-          "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        },
-        {
-          "nom": "Les Décodeurs",
-          "url": "https://www.lemonde.fr/podcasts/article/2026/12/04/centres-de-donnees-enquete-sur-ces-bombes-a-retardement-ecologiques_6818168_5463015.html",
-          "type": "fact-check",
-          "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Meta supprime 1,8 million de comptes de 'sextorsion' en Afrique",
+      "titre": "L'opacité des besoins en ressources des data centers critiquée",
       "sous_section": "regulation",
-      "resume": "Le groupe Meta a annoncé la suppression massive de comptes au Nigeria et en Côte d'Ivoire liés à des réseaux de chantage sexuel. Ces réseaux utilisaient des scripts et potentiellement des outils d'automatisation pour cibler des milliers de victimes en Europe et en Amérique du Nord.",
-      "pourquoi_ca_compte": "Illustre la lutte contre la cybercriminalité organisée qui utilise les réseaux sociaux comme terrain de chasse transfrontalier.",
+      "resume": "Alors que la course à l'IA s'intensifie, les géants de la tech sont pointés du doigt pour leur manque de transparence concernant la consommation en eau et en électricité de leurs infrastructures (Les Décodeurs). Le débat sur l'implantation de ces centres devient un enjeu politique local majeur.",
+      "pourquoi_ca_compte": "Les citoyens et les élus sont souvent mis devant le fait accompli, alors que ces installations engagent les ressources énergétiques d'un territoire pour des décennies.",
       "sources": [
         {
-          "nom": "RFI",
-          "url": "https://www.rfi.fr/fr/afrique/20261205-sextorsion-en-ligne-meta-supprime-pr%C3%A8s-de-deux-millions-de-comptes-au-nigeria-et-en-c%C3%B4te-d-ivoire",
+          "nom": "Les Décodeurs",
+          "url": "https://www.lemonde.fr/idees/article/2026/12/04/ia-l-indispensable-debat-sur-l-implantation-des-data-centers_6818216_3232.html",
+          "type": "fact-check",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        }
+      ],
+      "lien": "https://www.lemonde.fr/idees/article/2026/12/04/ia-l-indispensable-debat-sur-l-implantation-des-data-centers_6818216_3232.html"
+    },
+    {
+      "titre": "Wall Street passe au trading 23h/24 sous la pression de l'IA et des cryptos",
+      "sous_section": "business",
+      "resume": "La Bourse de New York étend ses horaires de fonctionnement pour séduire les investisseurs étrangers (Le Monde, BBC News). Cette mutation est poussée par la concurrence des marchés asiatiques et la nécessité de répondre à la réactivité des algorithmes d'IA et des marchés crypto qui ne dorment jamais.",
+      "pourquoi_ca_compte": "Cette accélération permanente des marchés financiers augmente les risques de volatilité extrême et de 'flash crashes' pilotés par des machines.",
+      "sources": [
+        {
+          "nom": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/07/a-new-york-wall-street-va-fonctionner-23-heures-sur-24-pour-seduire-les-investisseurs-etrangers-et-concurrencer-les-bourses-asiatiques_6819063_3234.html",
           "type": "mainstream",
           "groupe_media": {
-            "nom": "France Médias Monde",
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        },
+        {
+          "nom": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "BBC",
+            "proprietaire": "État britannique",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/07/a-new-york-wall-street-va-fonctionner-23-heures-sur-24-pour-seduire-les-investisseurs-etrangers-et-concurrencer-les-bourses-asiatiques_6819063_3234.html"
+    },
+    {
+      "titre": "Scandale éditorial : un livre sur la Corée du Nord soupçonné d'être écrit par IA",
+      "sous_section": "societe",
+      "resume": "La journaliste Anne-Isabelle Tollet est accusée d'avoir bidonné son récit de voyage en Corée du Nord (franceinfo). Des analyses suggèrent que l'ouvrage aurait été rédigé en grande partie par intelligence artificielle, sans vérification des faits (CheckNews).",
+      "pourquoi_ca_compte": "C'est une alerte sur l'érosion de la vérité dans le journalisme et l'édition : l'IA peut faciliter la production de récits fictifs présentés comme des reportages réels.",
+      "sources": [
+        {
+          "nom": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/coree-du-nord/ce-que-l-on-sait-des-accusations-contre-la-journaliste-anne-isabelle-tollet-soupconnee-d-avoir-invente-sa-participation-a-un-marathon-en-coree-du-nord_8316963.html#xtor=RSS-3-[lestitres]",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "France Télévisions",
             "proprietaire": "État français",
             "type_proprietaire": "etat",
             "orientation": "centre"
           }
         },
         {
-          "nom": "20 Minutes",
-          "url": "https://www.20minutes.fr/high-tech/by-the-web/4268026-20261205-meta-supprime-1-8-million-comptes-sextorsion-nigeria-cote-ivoire?at_medium=display&at_campaign=149",
-          "type": "mainstream",
-          "groupe_media": null
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "L'écosystème iPhone Duo atteint 400 000 applications optimisées",
-      "sous_section": "annonces",
-      "resume": "Apple revendique une adoption rapide de son format pliable avec 400 000 applications désormais adaptées à l'iPhone Duo. Toutefois, des lacunes subsistent pour les jeux et les applications les plus populaires qui peinent à exploiter pleinement le double écran.",
-      "pourquoi_ca_compte": "Le succès des nouveaux formats matériels dépend de la capacité des développeurs à réinventer les usages logiciels au-delà du simple gadget.",
-      "sources": [
-        {
-          "nom": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
-          "type": "etranger",
+          "nom": "CheckNews",
+          "url": "https://www.liberation.fr/checknews/absences-de-preuves-utilisation-de-lia-anne-isabelle-tollet-a-t-elle-bidonne-son-livre-sur-son-marathon-en-coree-du-nord-20261205_ESX2BG7NFZFMNF3AJQXFOB4EK4/",
+          "type": "fact-check",
           "groupe_media": {
-            "nom": "Yahoo (AOL / Oath)",
-            "proprietaire": "Apollo Global Management",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "Numerama",
-          "url": "https://www.numerama.com/tech/2392819-iphone-duo-apple-revendique-400-000-applications-optimisees-mais-il-reste-du-travail.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Humanoid",
-            "proprietaire": "Humanoid (indépendant)",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
+            "nom": "Libération",
+            "proprietaire": "Fonds de dotation",
+            "type_proprietaire": "fondation",
+            "orientation": "centre-gauche"
           }
         }
       ],
-      "lien": null
+      "lien": "https://www.liberation.fr/checknews/absences-de-preuves-utilisation-de-lia-anne-isabelle-tollet-a-t-elle-bidonne-son-livre-sur-son-marathon-en-coree-du-nord-20261205_ESX2BG7NFZFMNF3AJQXFOB4EK4/"
     },
     {
-      "titre": "Jaguar lance la Type 01, symbole de son virage 100% électrique",
-      "sous_section": "business",
-      "resume": "Jaguar a dévoilé son premier modèle de série 'tout électrique', la Type 01, vendue plus de 160 000 euros. Ce lancement marque la fin définitive des moteurs thermiques pour la marque de luxe, deux ans après une campagne de communication controversée.",
-      "pourquoi_ca_compte": "Témoigne de la mutation radicale de l'industrie automobile de luxe vers le logiciel et l'électrique, malgré les risques commerciaux.",
-      "sources": [
-        {
-          "nom": "BFM Business",
-          "url": "https://www.bfmtv.com/economie/replay-emissions/en-route-pour-demain/video-jaguar-type-01-le-luxe-electrique-moderne-et-chic-a-plus-de-160-000-euros_VN-202612050243.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "CMA CGM",
-            "proprietaire": "Rodolphe Saadé",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        },
-        {
-          "nom": "BFM Business",
-          "url": "https://www.bfmtv.com/economie/replay-emissions/en-route-pour-demain/jaguar-type-01-le-luxe-electrique-moderne-et-chic-a-plus-de-160-000-euros_EN-202612050237.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "CMA CGM",
-            "proprietaire": "Rodolphe Saadé",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Acceptabilité sociale des data centers : le cas de l'Essonne",
+      "titre": "Data centers : le coût de l'acceptabilité sociale dans l'Essonne",
       "sous_section": "societe",
-      "resume": "À Marcoussis, l'opérateur Data4 a investi plus de 2 millions d'euros dans des projets municipaux pour faciliter l'implantation de ses infrastructures. Cette stratégie de 'mécénat' pose la question du consentement des collectivités face aux géants du numérique.",
-      "pourquoi_ca_compte": "Souligne le risque d'un déséquilibre démocratique où les infrastructures technologiques s'imposent par le financement d'équipements publics.",
+      "resume": "À Marcoussis, l'opérateur Data4 a versé plus de 2 millions d'euros pour financer des projets municipaux afin de faciliter l'implantation de ses serveurs (Les Décodeurs). Ces investissements interrogent sur le pouvoir d'influence des géants de la tech sur les politiques locales.",
+      "pourquoi_ca_compte": "L'IA transforme les communes en territoires dépendants de la manne financière de la tech, parfois au détriment d'un débat démocratique sur l'usage des terres.",
       "sources": [
         {
           "nom": "Les Décodeurs",
@@ -238,102 +173,74 @@
           }
         }
       ],
-      "lien": null
+      "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/dans-l-essonne-les-millions-d-euros-de-l-operateur-data4-pour-faire-accepter-ses-data-centers_6818553_4355770.html"
     },
     {
-      "titre": "Nvidia et Jensen Huang : un moment critique pour le géant des puces",
-      "sous_section": "business",
-      "resume": "L'actualité souligne une période de tension pour Nvidia et son PDG Jensen Huang, malgré la domination du marché des GPU. Les investisseurs sont invités à surveiller de près la volatilité du secteur de l'IA.",
-      "pourquoi_ca_compte": "La concentration de la puissance de calcul IA entre les mains d'un seul acteur rend l'économie tech mondiale vulnérable aux moindres fluctuations de Nvidia.",
+      "titre": "La fin de vie des serveurs IA : un défi écologique croissant",
+      "sous_section": "societe",
+      "resume": "Les serveurs dédiés à l'IA ont une durée de vie plus courte que la moyenne (moins de 5 ans). Une enquête retrace leur parcours, du recyclage complexe à l'incinération, soulignant l'accumulation de déchets électroniques (Les Décodeurs).",
+      "pourquoi_ca_compte": "L'IA n'est pas immatérielle ; son accélération technologique génère une obsolescence matérielle massive et une pression sur les filières de recyclage.",
       "sources": [
         {
-          "nom": "Next",
-          "url": "https://next.ink/272422/flock-buzz-cut/",
-          "type": "investigation",
+          "nom": "Les Décodeurs",
+          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/04/ou-se-cachent-les-vieux-serveurs-des-datas-centers-pour-mourir-plongee-dans-leur-fin-de-vie-du-recyclage-a-l-incinerateur_6818193_4355770.html",
+          "type": "fact-check",
           "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
           }
         }
       ],
-      "lien": null
+      "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/04/ou-se-cachent-les-vieux-serveurs-des-datas-centers-pour-mourir-plongee-dans-leur-fin-de-vie-du-recyclage-a-l-incinerateur_6818193_4355770.html"
     },
     {
-      "titre": "L'IA peut-elle provoquer un 'effondrement' d'Internet ?",
-      "sous_section": "recherche",
-      "resume": "Des rumeurs de coupures massives liées à l'IA circulent, mais les experts tempèrent : si l'IA fragilise la sécurité, elle n'est pas en mesure de provoquer un effondrement structurel immédiat du réseau mondial.",
-      "pourquoi_ca_compte": "Il est crucial de distinguer les risques réels de cybersécurité des fantasmes eschatologiques pour une régulation efficace.",
+      "titre": "L'administration Trump aurait utilisé les fonds de TikTok pour des projets à DC",
+      "sous_section": "business",
+      "resume": "Selon le New York Times, 300 millions de dollars issus de l'accord de règlement avec TikTok auraient été détournés pour financer des projets architecturaux à Washington, dont la rénovation de la salle de bal de la Maison Blanche (The Verge).",
+      "pourquoi_ca_compte": "Cela pose la question de la transparence et de l'usage discrétionnaire des amendes ou règlements financiers imposés aux géants de la tech par le pouvoir politique.",
       "sources": [
         {
-          "nom": "20 Minutes",
-          "url": "https://www.20minutes.fr/high-tech/4267625-20261205-internet-peut-effondrer-cause-ia-vraiment-alerte-prise-serieux?at_medium=display&at_campaign=149",
+          "nom": "The Verge",
+          "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
           "type": "mainstream",
-          "groupe_media": null
+          "groupe_media": {
+            "nom": "Vox Media",
+            "proprietaire": "Vox Media Inc.",
+            "type_proprietaire": "independant",
+            "orientation": "centre-gauche"
+          }
         }
       ],
-      "lien": null
+      "lien": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover"
+    },
+    {
+      "titre": "Décès de James T. Russell, pionnier méconnu du stockage numérique",
+      "sous_section": "societe",
+      "resume": "James T. Russell, l'inventeur qui a conçu dès 1964 l'idée de remplacer l'aiguille du phonographe par un faisceau lumineux pour lire des données numériques (précurseur du CD), est décédé (The Verge).",
+      "pourquoi_ca_compte": "C'est un rappel que les technologies actuelles, y compris l'IA, reposent sur des décennies d'innovations fondamentales souvent restées dans l'ombre des grands groupes commerciaux.",
+      "sources": [
+        {
+          "nom": "The Verge",
+          "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "Vox Media",
+            "proprietaire": "Vox Media Inc.",
+            "type_proprietaire": "independant",
+            "orientation": "centre-gauche"
+          }
+        }
+      ],
+      "lien": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died"
     }
   ],
-  "regard_croise_ia": {
-    "sujet": "La vulnérabilité des protocoles de cryptographie face à l'IA",
-    "contexte": "OpenAI et Anthropic ont identifié des faiblesses dans les mathématiques de la sécurité internet, tandis que la NSA et l'Anssi recommandent une transition urgente vers des standards post-quantiques.",
-    "couvertures": [
-      {
-        "source": "The Verge",
-        "type": "etranger",
-        "angle": "Technique et prospectif sur les failles mathématiques.",
-        "ton": "neutre",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-        "citation_cle": "Ces failles sont ancrées dans les mathématiques de nos systèmes cryptographiques actuels.",
-        "groupe_media": {
-          "nom": "Vox Media",
-          "proprietaire": "Vox Media Inc.",
-          "type_proprietaire": "independant",
-          "orientation": "centre-gauche"
-        }
-      },
-      {
-        "source": "Libération",
-        "type": "mainstream",
-        "angle": "Souveraineté et sécurité nationale des données sensibles.",
-        "ton": "critique",
-        "url": "https://www.liberation.fr/checknews/securite-numerique-et-ia-que-faut-il-retenir-des-alertes-de-la-nsa-20261205_Q3DFCIOLS5DPDJYZWGRBY76HVM/",
-        "citation_cle": "La NSA appelle désormais à les sécuriser sans tarder afin de résister aux assauts des futurs ordinateurs.",
-        "groupe_media": {
-          "nom": "Libération",
-          "proprietaire": "Fonds de dotation",
-          "type_proprietaire": "fondation",
-          "orientation": "centre-gauche"
-        }
-      },
-      {
-        "source": "TechCrunch",
-        "type": "etranger",
-        "angle": "Communication de crise des entreprises d'IA.",
-        "ton": "factuel",
-        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-        "citation_cle": "OpenAI et Anthropic affirment que ces vulnérabilités ne sont pas une menace immédiate.",
-        "groupe_media": {
-          "nom": "Yahoo (AOL / Oath)",
-          "proprietaire": "Apollo Global Management",
-          "type_proprietaire": "milliardaire",
-          "orientation": "centre"
-        }
-      }
-    ],
-    "analyse_coherence": "On observe une convergence d'intérêt inhabituelle entre les acteurs privés (OpenAI,  et les agences étatiques (. Tandis que les entreprises d'IA adoptent une posture de transparence responsable pour rassurer les marchés, les agences de sécurité utilisent ces découvertes pour accélérer la mise en œuvre de nouvelles normes de sécurité. Le traitement médiatique varie : la presse tech (The Verge, TechCrunch se focalise sur la nature de la découverte, tandis que la presse généraliste (Libération, 20 Minutes) met l'accent sur le risque d'effondrement ou de cyber-guerre. Un léger double standard est détectable : les entreprises d'IA sont présentées comme des 'lanceurs d'alerte' alors qu'elles sont elles-mêmes les créatrices des outils rendant ces attaques possibles.",
-    "biais_detectes": [
-      "Optimisme technologique (les entreprises d'IA se posent en solution)",
-      "Alarmisme sécuritaire (focus sur le risque de black-out)"
-    ],
-    "ce_quil_faut_retenir": "L'IA a officiellement rendu obsolètes les méthodes classiques de chiffrement ; la transition vers la cryptographie post-quantique n'est plus une option mais une urgence vitale pour la citoyenneté numérique."
-  },
+  "regard_croise_ia": null,
   "dernier_decryptage_slug": null,
   "meta": {
-    "nb_articles_ia": 134,
-    "nb_topics_ia": 52,
+    "nb_articles_ia": 148,
+    "nb_topics_ia": 42,
     "modele": "gemini/gemini-3-flash-preview",
     "version_pipeline": "5.0.0"
   }

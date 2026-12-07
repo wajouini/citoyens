@@ -1,25 +1,19 @@
 {
   "sujet_du_jour": {
-    "titre": "Exécution de Nidal Hasan : le retour du peloton d'exécution aux États-Unis",
-    "rubrique": "international",
-    "pourquoi_important": "C'est la première exécution réalisée par l'armée américaine depuis 1961, marquant un tournant radical dans la justice militaire sous l'administration Trump.",
+    "titre": "Procès Bolloré : l'empire face à ses méthodes africaines",
+    "rubrique": "societe",
+    "pourquoi_important": "C'est l'ouverture d'un procès historique sur les soupçons de corruption systémique d'un grand groupe français pour obtenir des infrastructures stratégiques en Afrique.",
     "faits": [
-      "Nidal Malik Hasan, 56 ans, auteur de la tuerie de Fort Hood en 2009 (13 morts), a été fusillé le 5 décembre 2026 au Texas.",
-      "La mise à mort a été effectuée par un peloton d'exécution, une méthode inédite pour l'armée depuis la fin de la Seconde Guerre mondiale.",
-      "Les ultimes recours ont été rejetés par la Cour suprême le jour même, autorisant l'application du Code uniforme de justice militaire.",
-      "Le projet initial de retransmission en direct de l'exécution, soutenu par la Maison-Blanche, a finalement été abandonné face aux critiques."
+      "Vincent Bolloré et deux cadres de son groupe sont jugés du 7 au 17 décembre devant la 32e chambre du tribunal correctionnel de Paris pour 'corruption d'agent public étranger' au Togo et 'complicité d'abus de confiance' en Guinée.",
+      "La justice soupçonne le groupe d'avoir financé les campagnes présidentielles de 2010 de Faure Gnassingbé (Togo) et Alpha Condé via des prestations de conseil sous-facturées de l'agence Havas.",
+      "En échange de ce soutien politique, le groupe Bolloré aurait obtenu ou maintenu des concessions portuaires majeures, notamment à Lomé et Conakry (Le Monde, RFI).",
+      "L'homme d'affaires encourt jusqu'à dix ans d'emprisonnement et un million d'euros d'amende ."
     ],
-    "contexte": "Condamné en 2013, le major Hasan n'avait jamais nié les faits, invoquant une idéologie djihadiste. Son exécution intervient dans un climat de durcissement sécuritaire aux États-Unis, alors que le soutien public à la peine de mort est historiquement bas. Le choix du peloton d'exécution, plutôt que l'injection létale, souligne une volonté de mise en scène de la force souveraine de l'État militaire.",
+    "contexte": "Ce procès intervient après l'échec d'une procédure de 'plaider-coupable' (CJIP) en 2021, refusée par une juge qui estimait les peines inadaptées à la gravité des faits. Entre-temps, Vincent Bolloré a cédé ses activités logistiques en Afrique pour se concentrer sur son empire médiatique en France (La Croix, L'Obs). Le dossier illustre la persistance de pratiques post-coloniales dans les relations économiques entre la France et ses anciennes colonies.",
     "sources": [
       {
-        "nom": "U.S. Army",
-        "url": "https://www.army.mil/article/297291/army_carries_out_lawful_sentence_of_condemned_prisoner_nidal_hasan",
-        "type": "institutionnel",
-        "groupe_media": null
-      },
-      {
         "nom": "Le Monde",
-        "url": "https://www.lemonde.fr/international/article/2026/12/05/le-soldat-nidal-hasan-a-ete-fusille-par-un-peloton-militaire-au-texas-une-premiere-pour-l-armee-americaine-depuis-le-precedent-desastreux-de-1945_6818516_3211.html",
+        "url": "https://www.lemonde.fr/societe/article/2026/12/06/pourquoi-vincent-bollore-est-renvoye-devant-le-tribunal-pour-corruption-d-agent-public-etranger-au-togo_6818834_3224.html",
         "type": "mainstream",
         "groupe_media": {
           "nom": "Groupe Le Monde",
@@ -29,103 +23,61 @@
         }
       },
       {
-        "nom": "franceinfo",
-        "url": "https://www.franceinfo.fr/monde/usa/auteur-d-un-attentat-mortel-contre-des-soldats-americains-en-2009-nidal-hasan-a-ete-fusille-au-texas-par-l-armee-americaine_8316528.html",
+        "nom": "RFI",
+        "url": "https://www.rfi.fr/fr/france/20261207-vincent-bollor%C3%A9-comparait-devant-la-justice-fran%C3%A7aise-pour-des-soup%C3%A7ons-de-corruption-au-togo",
         "type": "mainstream",
         "groupe_media": {
-          "nom": "France Télévisions",
+          "nom": "France Médias Monde",
           "proprietaire": "État français",
           "type_proprietaire": "etat",
           "orientation": "centre"
         }
+      },
+      {
+        "nom": "Tribunal de Paris",
+        "url": "https://www.tribunal-de-paris.justice.fr/sites/default/files/2026-11/261118_CP%20ACCREDITATION%20PROCES%20PNF%207-17%20d%C3%A9cembre%202026.pdf",
+        "type": "institutionnel",
+        "groupe_media": null
+      },
+      {
+        "nom": "Blast",
+        "url": "https://www.blast-info.fr/articles/2026/proces-pour-corruption-de-bollore-un-colon-au-tribunal-_kke6pOZT8mulRna4EbTjw",
+        "type": "investigation",
+        "groupe_media": {
+          "nom": "Blast",
+          "proprietaire": "Blast",
+          "type_proprietaire": "independant",
+          "orientation": "gauche"
+        }
+      },
+      {
+        "nom": "La Croix",
+        "url": "https://www.la-croix.com/societe/proces-de-vincent-bollore-l-homme-daffaires-devant-la-justice-a-paris-pour-corruption-en-afrique-20261206",
+        "type": "mainstream"
+      },
+      {
+        "nom": "L'Obs",
+        "url": "https://www.nouvelobs.com/politique/20261206.OBS159087/pour-son-premier-grand-meeting-raphael-glucksmann-se-pose-en-defenseur-de-la-france-libre.html",
+        "type": "mainstream"
       }
     ],
-    "lien": "https://www.army.mil/article/297291/army_carries_out_lawful_sentence_of_condemned_prisoner_nidal_hasan"
+    "lien": "https://www.tribunal-de-paris.justice.fr/75/actualites-mensuelles-parquet-national-financier"
   },
   "france": [
     {
-      "titre": "Mélenchon au Havre : cap sur 2027 contre l'ultralibéralisme",
+      "titre": "Glucksmann lance sa course pour 2027",
       "rubrique": "politique",
-      "resume": "En meeting au Havre, Jean-Luc Mélenchon a ciblé le duo David Lisnard-Marine Le Pen, les qualifiant de 'fanatiques du marché'. Il appelle à élargir la base électorale de LFI pour sécuriser un accès au second tour de la présidentielle 2027.",
+      "resume": "Raphaël Glucksmann a réuni environ 12 000 personnes à Paris-La Villette pour son premier grand meeting de campagne présidentielle. Il y défend une ligne de gauche 'social-démocrate' et 'fraternelle', tentant de s'imposer face aux courants plus radicaux (La Croix, France 24).",
       "sources": [
-        {
-          "nom": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/politique/051226/au-havre-jean-luc-melenchon-veut-installer-le-match-avec-l-ultraliberalisme-de-lisnard-et-le-pen",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Mediapart",
-            "proprietaire": "Fonds pour une presse libre",
-            "type_proprietaire": "fondation",
-            "orientation": "gauche"
-          }
-        },
-        {
-          "nom": "Libération",
-          "url": "https://www.liberation.fr/politique/elections/presidentielle-au-havre-jean-luc-melenchon-denonce-un-alignement-entre-marine-le-pen-et-david-lisnard-20261205_XAT7BNYGFZBQ3K5JJOEW5AMCC4/",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Libération",
-            "proprietaire": "Fonds de dotation",
-            "type_proprietaire": "fondation",
-            "orientation": "centre-gauche"
-          }
-        }
-      ],
-      "lien": "https://lafranceinsoumise.fr/2026/11/23/le-havre-melenchon-5-decembre/"
-    },
-    {
-      "titre": "Agression de Julie Martinez : l'hypothèse politique privilégiée",
-      "rubrique": "societe",
-      "resume": "L'élue socialiste de Clichy-la-Garenne, enceinte de six mois, a été violemment agressée devant son domicile. Son entourage dénonce un acte à motivation politique lié à ses actions contre des fraudes électorales présumées.",
-      "sources": [],
-      "lien": null
-    },
-    {
-      "titre": "Léon Marchand pulvérise le record du monde du 400m 4 nages",
-      "rubrique": "sport",
-      "resume": "À Pékin, le nageur français a remporté son troisième titre mondial en petit bassin avec un chrono de 3’52’’23. Il efface de plus de deux secondes la précédente marque mondiale détenue par le Japonais Matsushita.",
-      "sources": [
-        {
-          "nom": "RFI",
-          "url": "https://www.rfi.fr/fr/sports/20261205-mondiaux-petit-bassin-l%C3%A9on-marchand-rafle-l-or-sur-le-400m-4-nages-avec-un-nouveau-record-du-monde",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "France Médias Monde",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
-        },
         {
           "nom": "La Croix",
-          "url": "https://www.la-croix.com/mondiaux-petit-bassin-marchand-en-or-sur-400-m-quatre-nages-avec-un-nouveau-record-du-monde-pulverise-20261205",
+          "url": "https://www.la-croix.com/politique/presidentielle-2027-a-paris-raphael-glucksmann-impose-sa-gauche-20261206",
           "type": "mainstream",
           "groupe_media": null
-        }
-      ],
-      "lien": null
-    }
-  ],
-  "monde": [
-    {
-      "titre": "Ukraine : frappe de drone sur un sapin de Noël à Zaporijjia",
-      "pays": "Ukraine",
-      "resume": "Un drone russe a ciblé des civils rassemblés autour du sapin de Noël de la place principale de Zaporijjia. L'attaque a blessé cinq personnes, dont deux enfants qui posaient pour une photo.",
-      "sources": [
-        {
-          "nom": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Scott Trust",
-            "proprietaire": "Scott Trust Limited",
-            "type_proprietaire": "fondation",
-            "orientation": "centre-gauche"
-          }
         },
         {
           "nom": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-drone-russe-s-ecrase-au-pied-d-un-sapin-de-noel-a-zaporijjia-en-ukraine_8316450.html",
+          "url": "https://www.franceinfo.fr/elections/reportage-ca-donne-de-l-energie-raphael-glucksmann-pour-son-premier-grand-meeting-a-paris-remobilise-ses-soutiens-et-espere-lancer-sa-campagne_8317170.html",
           "type": "mainstream",
           "groupe_media": {
             "nom": "France Télévisions",
@@ -133,33 +85,134 @@
             "type_proprietaire": "etat",
             "orientation": "centre"
           }
+        },
+        {
+          "nom": "France 24 FR",
+          "url": "https://www.france24.com/fr/asie-pacifique/20261207-la-malaisie-d%C3%A9marre-une-nouvelle-vague-de-renvoi-de-migrants-vers-la-birmanie",
+          "type": "mainstream"
+        }
+      ],
+      "lien": "https://parti-socialiste.fr/a-la-une/le-grand-meeting-de-raphael-glucksmann-cest-le-6-decembre-%F0%9F%9A%80/"
+    },
+    {
+      "titre": "Budget 2027 : l'ombre du 49.3 plane",
+      "rubrique": "economie",
+      "resume": "L'examen du budget à l'Assemblée nationale s'enlise dans une impasse totale. Le gouvernement pourrait actionner l'article 49.3 dès ce mardi pour faire adopter le projet de loi de financement de la Sécurité sociale, au risque de déclencher une motion de censure (Le Figaro, Sud-Ouest).",
+      "sources": [
+        {
+          "nom": "Le Figaro",
+          "url": "https://www.lefigaro.fr/nice/reve-fou-ou-ambition-realiste-les-dessous-du-projet-pharaonique-de-metro-entre-nice-et-monaco-pour-desengorger-la-cote-d-azur-20261207",
+          "type": "mainstream"
+        },
+        {
+          "nom": "Sud-Ouest",
+          "url": "https://www.sudouest.fr/etudiant/lycee/parcoursup-classes-surchargees-le-gouvernement-devoile-ce-lundi-ces-mesures-pour-repondre-a-la-colere-des-lyceens-et-etudiants-31819101.php",
+          "type": "mainstream"
         }
       ],
       "lien": null
     },
     {
-      "titre": "Le Hezbollah lance une campagne pour sa survie politique",
-      "pays": "Liban",
-      "resume": "Face aux pressions du gouvernement libanais pour son désarmement, le Hezbollah durcit le ton et mobilise ses partisans. Le chef Naim Qassem présente cette crise comme un combat existentiel pour le mouvement pro-iranien.",
-      "sources": [],
+      "titre": "Lycéens : nouvelles annonces face à la grogne",
+      "rubrique": "societe",
+      "resume": "Le ministre Sébastien Lecornu doit dévoiler de nouvelles mesures pour calmer la mobilisation lycéenne. Après avoir promis 15 000 places dans le supérieur, le gouvernement pourrait porter cet engagement à 60 000 places d'ici 2029 (franceinfo, Sud-Ouest).",
+      "sources": [
+        {
+          "nom": "franceinfo",
+          "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/enquete-l-intelligence-artificielle-gere-desormais-les-cyberattaques-quasiment-en-autonomie-avec-un-pirate-qui-la-regarde-travailler_8313006.html#xtor=RSS-3-[lestitres]",
+          "type": "mainstream"
+        },
+        {
+          "nom": "Sud-Ouest",
+          "url": "https://www.sudouest.fr/etudiant/lycee/parcoursup-classes-surchargees-le-gouvernement-devoile-ce-lundi-ces-mesures-pour-repondre-a-la-colere-des-lyceens-et-etudiants-31819101.php",
+          "type": "mainstream"
+        }
+      ],
+      "lien": null
+    }
+  ],
+  "monde": [
+    {
+      "titre": "Israël : Gadi Eisenkot prêt à évincer Netanyahou",
+      "pays": "Israël",
+      "resume": "L'ancien général centriste a annoncé au président Herzog être en mesure de former un 'gouvernement d'urgence' minoritaire. Ce bloc anti-Netanyahou dispose de sept jours pour obtenir un vote de confiance à la Knesset (Libération, RFI).",
+      "sources": [
+        {
+          "nom": "Libération",
+          "url": "https://www.liberation.fr/international/moyen-orient/israel-gadi-eisenkot-a-annonce-etre-mesure-de-former-un-gouvernement-20261206_CGEMZLZUEBBQXKXOQCTB3G6S6Y/",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "Libération",
+            "proprietaire": "Fonds de dotation",
+            "type_proprietaire": "fondation",
+            "orientation": "centre-gauche"
+          }
+        },
+        {
+          "nom": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261206-isra%C3%ABl-le-centriste-gadi-eisenkot-annonce-%C3%AAtre-en-mesure-de-former-un-gouvernement",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "France Médias Monde",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Chypre du Nord : l'opposition en tête",
+      "pays": "Chypre du Nord",
+      "resume": "Le Parti républicain turc (favorable à la réunification de l'île, est arrivé en tête des législatives avec 40,3 % des voix. Ce résultat pourrait relancer les pourparlers diplomatiques sur la question chypriote (Le Figaro, France 24.",
+      "sources": [
+        {
+          "nom": "Le Figaro",
+          "url": "https://www.lefigaro.fr/nice/reve-fou-ou-ambition-realiste-les-dessous-du-projet-pharaonique-de-metro-entre-nice-et-monaco-pour-desengorger-la-cote-d-azur-20261207",
+          "type": "mainstream"
+        },
+        {
+          "nom": "France 24 FR",
+          "url": "https://www.france24.com/fr/asie-pacifique/20261207-la-malaisie-d%C3%A9marre-une-nouvelle-vague-de-renvoi-de-migrants-vers-la-birmanie",
+          "type": "mainstream"
+        }
+      ],
       "lien": null
     }
   ],
   "regard_croise": {
-    "sujet": "Festival Atreju : l'extrême droite européenne se réunit à Rome",
+    "sujet": "Rencontre Le Pen - Meloni : l'internationale nationaliste",
     "rubrique": "politique",
-    "contexte": "Le festival Atreju, fondé par Giorgia Meloni, accueille cette année Marine Le Pen pour sceller l'alliance des droites radicales européennes.",
+    "contexte": "Marine Le Pen s'est rendue à Rome le 6 décembre pour participer à la convention Atreju de Fratelli d’Italia, le parti de Giorgia Meloni. Cette rencontre marque un tournant après des années de rivalité pour le leadership de l'extrême droite européenne.",
     "couvertures": [
+      {
+        "source": "Libération",
+        "type": "mainstream",
+        "angle": "Dénonce une mise en scène aux références fascisantes visant à faire basculer l'Europe.",
+        "ton": "critique",
+        "url": "https://www.liberation.fr/politique/elections/entre-marine-le-pen-et-giorgia-meloni-je-textreme-moi-non-plus-20261206_LUWV4UEKOFDUZFLNMTWPRGS6FU/",
+        "citation_cle": "Une alliance des nationalistes pour faire basculer les équilibres politiques européens.",
+        "auteur": "Nicolas Massol",
+        "proprietaire_contexte": "Fonds de dotation (Indépendant)",
+        "orientation_source": "Centre-gauche",
+        "groupe_media": {
+          "nom": "Libération",
+          "proprietaire": "Fonds de dotation",
+          "type_proprietaire": "fondation",
+          "orientation": "centre-gauche"
+        }
+      },
       {
         "source": "Le Monde",
         "type": "mainstream",
-        "angle": "Le festival comme outil de normalisation internationale pour Giorgia Meloni.",
+        "angle": "Souligne une rencontre sobre, sans effusion publique, axée sur la stratégie institutionnelle.",
         "ton": "factuel",
-        "url": "https://www.lemonde.fr/international/article/2026/12/06/giorgia-meloni-de-retour-a-atreju-la-fete-de-son-parti-devenue-un-rendez-vous-de-l-internationale-reactionnaire_6818767_3210.html",
-        "citation_cle": "Une sorte de festival néofasciste bardé de références à la culture fantastique.",
-        "auteur": "Rédaction",
-        "proprietaire_contexte": "Groupe Le Monde (Niel/Kretinsky/Pigasse)",
-        "orientation_source": "centre-droit",
+        "url": "https://www.lemonde.fr/international/article/2026/12/06/entre-marine-le-pen-et-giorgia-meloni-un-rapprochement-sans-effusions_6818859_3210.html",
+        "citation_cle": "Les deux figures d’extrême droite n’ont pas mis en scène leur rencontre.",
+        "auteur": null,
+        "proprietaire_contexte": "Xavier Niel / Daniel Kretinsky",
+        "orientation_source": "Centre-droit",
         "groupe_media": {
           "nom": "Groupe Le Monde",
           "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
@@ -168,51 +221,47 @@
         }
       },
       {
-        "source": "L'Humanité",
+        "source": "L'Obs",
         "type": "mainstream",
-        "angle": "Dénonciation d'une 'internationale noire' aux racines xénophobes.",
-        "ton": "critique",
-        "url": "https://www.humanite.fr/monde/extreme-droite/cest-quoi-la-fete-datreju-de-giorgia-meloni-ou-se-rend-marine-le-pen-pour-rencontrer-linternationale-noire",
-        "citation_cle": "Un événement imprégné de la culture xénophobe et homophobe de l’extrême droite.",
-        "auteur": "Gaël De Santis",
-        "proprietaire_contexte": "Coopérative de lecteurs et salariés",
-        "orientation_source": "gauche",
-        "groupe_media": {
-          "nom": "L'Humanité",
-          "proprietaire": "Société des lecteurs et salariés",
-          "type_proprietaire": "cooperative",
-          "orientation": "gauche"
-        }
+        "angle": "Met l'accent sur la ferveur des militants italiens et la fin d'une période de défiance.",
+        "ton": "neutre",
+        "url": "https://www.nouvelobs.com/politique/20261206.OBS158794/marine-le-pen-et-giorgia-meloni-les-extremes-droites-europeennes-en-marche-depuis-rome.html",
+        "citation_cle": "Un premier rapprochement après des années de défiance.",
+        "auteur": "Camille Vigogne Le Coat",
+        "proprietaire_contexte": "Groupe L'Obs",
+        "orientation_source": "Centre-gauche",
+        "groupe_media": null
       }
     ],
-    "analyse_coherence": "Le traitement médiatique du festival Atreju révèle une divergence profonde sur la nature du pouvoir de Giorgia Meloni. Alors que Le Monde (propriété de milliardaires) adopte une approche descriptive, soulignant la transformation d'un événement néofasciste en rendez-vous diplomatique, L'Humanité maintient une grille de lecture centrée sur les racines idéologiques du mouvement. On observe un double standard dans la presse mainstream : l'esthétique 'pop' et fantastique du festival (références au Seigneur des Anneaux) sert souvent d'écran de fumée pour minimiser le caractère radical des politiques migratoires et sociales discutées. Cette normalisation par le folklore occulte les enjeux de droits humains pourtant centraux dans les discours de l''internationale noire'. La présence de Marine Le Pen confirme la stratégie de convergence des droites européennes, une dynamique que la presse libérale peine à analyser au-delà de la simple stratégie électorale.",
+    "analyse_coherence": "L'analyse médiatique de cette rencontre révèle un clivage classique sur la qualification du danger politique. Tandis que Libération insiste sur l'esthétique et le fond idéologique 'fascisant' de l'événement Atreju, Le Monde adopte une lecture purement realpolitik, y voyant une alliance pragmatique de deux futures partenaires de pouvoir. On observe un double standard intéressant : Giorgia Meloni est désormais traitée par une partie de la presse mainstream (Le Monde, L'Obs) comme une interlocutrice institutionnelle 'normale' en raison de sa fonction de Première ministre, malgré un socle idéologique identique à celui de Marine Le Pen, qui reste davantage stigmatisée en France. Cette normalisation par la fonction permet de passer sous silence la radicalité des positions sur les droits sociaux ou l'immigration, au profit d'une analyse de 'crédibilité' européenne. La presse de gauche (Libération) est la seule à maintenir une grille de lecture antifasciste, rappelant que derrière le lissage diplomatique, l'objectif reste la déconstruction des principes de solidarité de l'Union européenne au profit d'une 'Europe des nations' souverainiste.",
     "biais_detectes": [
-      "Normalisation par l'esthétisation (mainstream)",
-      "Alarme sur le péril fasciste (gauche)"
+      "Normalisation institutionnelle de Giorgia Meloni",
+      "Focalisation sur la forme plutôt que sur le fond du programme commun"
     ],
-    "ce_quil_faut_retenir": "Atreju n'est plus un simple rassemblement partisan mais le laboratoire d'une nouvelle hégémonie culturelle de l'extrême droite européenne."
+    "ce_quil_faut_retenir": "Le rapprochement Le Pen-Meloni préfigure une recomposition du Parlement européen où les droites radicales pourraient devenir le pivot des décisions, sortant de leur isolement historique."
   },
   "regard_etranger": [
     {
-      "source": "The Guardian",
+      "source": "BBC News",
       "pays": "Royaume-Uni",
-      "titre": "Le chef du MI6 met en garde contre les risques catastrophiques de l'IA",
-      "titre_original": "MI6 chief warns of ‘catastrophic risks’ of AI",
-      "angle": "Inquiétude sur l'usage de l'IA par la Russie dans une guerre cognitive touchant les populations civiles.",
-      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+      "titre": "Wall Street passe au trading 23h/24",
+      "titre_original": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "angle": "Analyse comment New York cherche à capter les capitaux asiatiques en supprimant les barrières horaires.",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o",
       "groupe_media": {
-        "nom": "Scott Trust",
-        "proprietaire": "Scott Trust Limited",
-        "type_proprietaire": "fondation",
-        "orientation": "centre-gauche"
+        "nom": "BBC",
+        "proprietaire": "État britannique",
+        "type_proprietaire": "etat",
+        "orientation": "centre"
       }
     },
     {
       "source": "BBC News",
       "pays": "Royaume-Uni",
-      "titre": "La France réduit de moitié les visas pour les Russes",
-      "angle": "Analyse de la décision française comme un signal diplomatique fort envoyé depuis les pays baltes.",
-      "url": "https://www.france24.com/fr/europe/20261205-france-va-diviser-nombre-visas-touristiques-accord%C3%A9s-russes",
+      "titre": "L'Iran autorise le permis moto pour les femmes sous conditions",
+      "titre_original": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "angle": "Relève l'ambivalence du régime iranien qui accorde un nouveau droit tout en renforçant le contrôle vestimentaire.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo",
       "groupe_media": {
         "nom": "BBC",
         "proprietaire": "État britannique",
@@ -222,108 +271,113 @@
     }
   ],
   "chiffre_du_jour": {
-    "valeur": "83,8 millions €",
-    "contexte": "Montant des promesses de dons pour la 40e édition du Téléthon, en légère hausse malgré l'inflation.",
-    "source": "BFM TV / Ouest-France",
-    "source_url": "https://www.bfmtv.com/sante/telethon-2026-83-8-millions-d-euros-de-promesses-de-dons-pour-la-40e-edition-un-chiffre-en-legere-hausse-par-rapport-a-2025_AN-202612060062.html"
+    "valeur": "50 milliards d'euros",
+    "contexte": "Budget que le gouvernement souhaite mobiliser pour adapter les infrastructures françaises à un réchauffement climatique projeté de +4°C d'ici la fin du siècle.",
+    "source": "franceinfo / L'Humanité",
+    "source_url": null
   },
   "a_surveiller": [
     {
-      "date": "2026-12-06",
-      "evenement": "Hommage à Malik Oussekine, 40 ans après sa mort",
-      "type": "manifestation",
-      "lien": "https://cdn.paris.fr/presse/2023/12/01/3837e0d0012b624a0d76096c086cd19d.pdf"
+      "date": "2026-12-08",
+      "evenement": "Recours probable au 49.3 sur le budget de la Sécurité sociale",
+      "type": "vote",
+      "lien": null
     },
     {
-      "date": "2026-12-11",
-      "evenement": "Clôture de la collecte nationale du Téléthon 2026",
+      "date": "2026-12-17",
+      "evenement": "Fin du procès Bolloré au tribunal de Paris",
       "type": "echeance",
-      "lien": "https://www.telethon.fr"
+      "lien": null
     }
   ],
   "signal_faible": [
     {
-      "titre": "Porte-parole du RN au mariage de Frédéric Chatillon",
+      "titre": "Expulsions vers l'Afghanistan : la diplomatie de l'ombre",
       "rubrique": "politique",
-      "resume": "Des images prouvent la présence d'Andréa Kotarac au mariage de l'ex-leader du GUD en 2021. Ce dernier est qualifié par le renseignement de 'national-socialiste convaincu'.",
+      "resume": "Des documents révèlent que la France procède à des expulsions d'Afghans en coopérant 'techniquement' avec le régime taliban pour obtenir des laissez-passer consulaires, malgré l'absence de reconnaissance diplomatique officielle (Mediapart).",
       "sources": [
         {
           "nom": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/france/021226/le-porte-parole-de-marine-le-pen-au-mariage-du-nazi-convaincu-frederic-chatillon-la-preuve-en-video",
-          "type": "investigation"
-        },
-        {
-          "nom": "Arrêt sur images",
-          "url": "https://www.arretsurimages.net/chroniques/sur-le-gril/pas-vu-aux-jt-le-porte-parole-du-rn-au-mariage-dun-nazi-convaincu",
+          "url": "https://www.mediapart.fr/journal/france/061226/les-documents-qui-montrent-les-compromissions-de-la-france-avec-les-talibans-pour-expulser-des-afghans",
           "type": "investigation"
         }
       ],
-      "pourquoi_signal": "Ce sujet est quasi-absent des journaux télévisés malgré les preuves vidéos, illustrant une forme de normalisation médiatique de l'entourage radical du RN."
+      "pourquoi_signal": "Ce sujet révèle une zone grise du droit international où la sécurité intérieure prime sur les principes de non-reconnaissance d'un régime théocratique."
     },
     {
-      "titre": "L'échec de la loi 'Plein Emploi' trois ans après",
-      "rubrique": "economie",
-      "resume": "Associations et syndicats tirent un bilan alarmant de la réforme de 2023 : précarisation accrue des bénéficiaires du RSA et logique de contrôle punitive.",
+      "titre": "Lyon : 35 000 logements bientôt louables ?",
+      "rubrique": "societe",
+      "resume": "Une analyse municipale confidentielle indique qu'un logement sur dix à Lyon est une passoire thermique (classe F ou G). Un amendement parlementaire récent pourrait faciliter leur maintien sur le marché malgré les interdictions climatiques (Rue89 Lyon).",
       "sources": [
         {
-          "nom": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/france/051226/trois-ans-apres-la-loi-pour-le-plein-emploi-le-terrible-bilan-tire-par-les-associations-de-lutte-contre-la",
+          "nom": "Rue89 Lyon",
+          "url": "https://www.rue89lyon.fr/2026/12/07/a-lyon-un-logement-sur-dix-est-une-passoire-energetique/",
           "type": "investigation"
         }
       ],
-      "pourquoi_signal": "L'évaluation sociale de la loi est occultée par les chiffres officiels du chômage, ignorant la dégradation réelle des conditions de vie des plus précaires."
+      "pourquoi_signal": "Il pointe le conflit croissant entre les objectifs de transition écologique et la crise du logement, souvent ignoré dans sa dimension locale."
     }
   ],
   "alerte_editoriale": [
     {
-      "titre": "40 ans de la mort de Malik Oussekine : l'oubli des leçons",
-      "rubrique": "societe",
-      "resume": "Les commémorations de la mort de l'étudiant sous les coups des voltigeurs interviennent dans un contexte de durcissement des doctrines de maintien de l'ordre.",
+      "titre": "Ebola en RDC : l'insécurité tue la santé",
+      "rubrique": "international",
+      "resume": "L'intensification des combats dans l'est de la RDC empêche les équipes de l'OMS d'accéder aux zones de contamination. L'épidémie a déjà franchi le cap des 6 000 morts (OMS, L'Obs).",
       "axes_concernes": [
-        "justice_sociale",
-        "droits_humains"
+        "droit_international",
+        "justice_sociale"
       ],
-      "analyse": "Quarante ans après, le retour à des unités motorisées mobiles et l'usage massif de la force lors des manifestations interrogent sur la pérennité des leçons tirées de 1986. La justice sociale passe par un maintien de l'ordre qui protège au lieu de réprimer aveuglément.",
+      "analyse": "Cette crise illustre l'indivisibilité de la paix et de la santé. Sans respect du droit international humanitaire et arrêt des hostilités, le contrôle d'une épidémie majeure devient impossible, menaçant l'ensemble de la région dans l'indifférence relative de la communauté internationale.",
       "sources": [
         {
-          "nom": "L'Humanité",
-          "url": "https://www.humanite.fr/societe/malik-oussekine/40-ans-apres-malik-oussekine-le-grand-retour-en-arriere-de-la-doctrine-du-maintien-de-lordre",
+          "nom": "L'Obs",
+          "url": "https://www.nouvelobs.com/monde/20261206.OBS157826/inquietude-en-republique-democratique-du-congo-l-escalade-de-la-violence-rend-presque-impossible-de-contenir-le-virus-ebola.html",
           "type": "mainstream"
+        },
+        {
+          "nom": "OMS",
+          "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-member-state-briefing-on-ebola-outbreak-in-the-democratic-republic-of-the-congo---11-november-2026",
+          "type": "institutionnel"
         }
       ]
     },
     {
-      "titre": "Espagne : l'extrême droite aux portes du pouvoir",
-      "rubrique": "international",
-      "resume": "La victoire du Parti Populaire avec Vox menace les droits des travailleurs et des migrants en Espagne.",
+      "titre": "Malik Oussekine : 40 ans de mémoire vive",
+      "rubrique": "societe",
+      "resume": "Paris a commémoré les 40 ans de la mort de l'étudiant, lynché par des policiers en 1986. Une avenue portera son nom, rappelant la permanence des débats sur les violences policières (Libération, RFI).",
       "axes_concernes": [
-        "antifascisme",
-        "justice_sociale"
+        "justice_sociale",
+        "antifascisme"
       ],
-      "analyse": "L'entrée probable de Vox au gouvernement espagnol marque une rupture historique depuis la fin du franquisme. Les menaces sur les permis de travail des migrants et le droit au logement exigent une vigilance accrue sur le respect du droit international et des principes d'équité sociale.",
+      "analyse": "Ce mémorial n'est pas seulement historique ; il résonne avec les tensions actuelles sur le maintien de l'ordre. La reconnaissance institutionnelle par la ville de Paris est un acte fort contre l'impunité et pour la justice sociale.",
       "sources": [
         {
-          "nom": "Blast",
-          "url": "https://www.blast-info.fr/articles/2026/espagne-et-maintenant-apres-la-percee-de-vox-la-bataille-continue-FrcE7UT7Q1OWY0AsO1CkWQ",
-          "type": "investigation"
+          "nom": "Libération",
+          "url": "https://www.liberation.fr/societe/a-paris-quarante-ans-apres-la-mort-de-malik-oussekine-la-repression-aveugle-comme-aujourdhui-ca-peut-tuer-20261206_3GC6WGEAUNFOPDMHTQYCRJS74U/",
+          "type": "mainstream"
+        },
+        {
+          "nom": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261206-le-souvenir-de-son-lynchage-nous-hante-paris-rend-hommage-%C3%A0-malik-oussekine-victime-de-la-violence-polici%C3%A8re-il-y-a-40-ans",
+          "type": "mainstream"
         }
       ]
     }
   ],
-  "date": "2026-12-06",
-  "genere_a": "2026-12-06T05:34:07.010Z",
+  "date": "2026-12-07",
+  "genere_a": "2026-12-07T05:34:21.635Z",
   "meta": {
-    "nb_articles_analyses": 530,
-    "nb_topics": 163,
-    "nb_topics_selectionnes": 16,
-    "nb_articles_dans_selection": 45,
-    "sources_francaises": 392,
-    "sources_etrangeres": 138,
+    "nb_articles_analyses": 522,
+    "nb_topics": 141,
+    "nb_topics_selectionnes": 15,
+    "nb_articles_dans_selection": 48,
+    "sources_francaises": 369,
+    "sources_etrangeres": 153,
     "rubriques_couvertes": [
-      "international",
-      "politique",
       "societe",
-      "sport"
+      "politique",
+      "economie",
+      "international"
     ],
     "modele": "openai/gpt-5.2+web-search (rédaction: gemini/gemini-3-flash-preview)",
     "version_pipeline": "4.1.0-gpt-search"
