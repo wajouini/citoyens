@@ -1,166 +1,90 @@
 {
-  "date": "2026-12-07",
-  "genere_a": "2026-12-07T05:34:46.750Z",
+  "date": "2026-12-08",
+  "genere_a": "2026-12-08T05:35:48.918Z",
   "faits_ia": [
     {
-      "titre": "Apple envisagerait un App Store dédié aux agents d'IA",
+      "titre": "Meta déploie son agent intelligent Muse dans l'Union européenne",
       "sous_section": "annonces",
-      "resume": "Apple accélère la transformation de Siri en un chatbot capable d'agir de manière autonome (agentique) en s'intégrant à des services tiers. Des rapports indiquent que ces extensions pourraient être regroupées dans une section spécifique ou une boutique dédiée au sein de l'App Store (The Verge).",
-      "pourquoi_ca_compte": "Cela marquerait le passage d'une IA qui répond à des questions à une IA qui exécute des tâches complexes, centralisant encore plus le pouvoir d'intermédiation d'Apple sur l'économie numérique.",
+      "resume": "Meta lance Muse, son nouvel agent d'IA conversationnel, sur le marché européen et français. Conçu pour agir comme un assistant personnel, Muse peut comparer des prix, organiser des voyages ou gérer des agendas en accédant directement aux applications de l'utilisateur (Next, Numerama).",
+      "pourquoi_ca_compte": "C'est une étape majeure dans l'intégration de l'IA au quotidien des citoyens, mais cela pose des questions cruciales sur l'accès de Meta aux données personnelles contenues dans d'autres applications.",
       "sources": [
         {
-          "nom": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-          "type": "mainstream",
+          "nom": "Next",
+          "url": "https://next.ink/272591/meta-lance-son-agent-ia-muse-en-europe/",
+          "type": "investigation",
           "groupe_media": {
-            "nom": "Vox Media",
-            "proprietaire": "Vox Media Inc.",
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
             "type_proprietaire": "independant",
-            "orientation": "centre-gauche"
-          }
-        }
-      ],
-      "lien": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
-    },
-    {
-      "titre": "YouTube et Tidal partent en guerre contre la 'pollution' musicale par l'IA",
-      "sous_section": "regulation",
-      "resume": "YouTube commence à démonétiser les contenus musicaux générés par IA (The Verge). De son côté, Tidal prévoit de supprimer 29 millions de morceaux générés artificiellement pour protéger les revenus des artistes humains et assainir sa bibliothèque (Wired).",
-      "pourquoi_ca_compte": "C'est un tournant majeur pour le droit d'auteur et la rémunération de la création : les plateformes reconnaissent que le déluge de contenus IA menace la viabilité économique des créateurs.",
-      "sources": [
-        {
-          "nom": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Vox Media",
-            "proprietaire": "Vox Media Inc.",
-            "type_proprietaire": "independant",
-            "orientation": "centre-gauche"
+            "orientation": "centre"
           }
         },
         {
-          "nom": "Wired",
-          "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+          "nom": "Numerama",
+          "url": "https://www.numerama.com/tech/2394503-meta-lance-muse-en-france-on-a-teste-lagent-ia-qui-impressionne-les-etats-unis.html",
           "type": "mainstream",
           "groupe_media": {
-            "nom": "Condé Nast",
-            "proprietaire": "Famille Newhouse (Advance Publications)",
-            "type_proprietaire": "famille",
+            "nom": "Humanoid",
+            "proprietaire": "Humanoid (indépendant)",
+            "type_proprietaire": "independant",
             "orientation": "centre"
           }
         }
       ],
-      "lien": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+      "lien": "https://next.ink/272591/meta-lance-son-agent-ia-muse-en-europe/"
     },
     {
-      "titre": "La NSA alerte sur l'urgence de sécuriser les données face à l'IA et au quantique",
-      "sous_section": "regulation",
-      "resume": "L'agence de sécurité américaine (NSA) exhorte les organisations à renforcer la protection de leurs données sensibles pour résister aux futures capacités de calcul des ordinateurs quantiques et aux attaques automatisées par IA (CheckNews). L'Anssi en France porte des recommandations similaires.",
-      "pourquoi_ca_compte": "La souveraineté numérique et la confidentialité des citoyens sont en jeu : les méthodes de chiffrement actuelles pourraient devenir obsolètes plus vite que prévu.",
+      "titre": "Le scientifique en chef d'OpenAI appelle à un 'point d'arrêt' de l'IA",
+      "sous_section": "recherche",
+      "resume": "Jakub Pachocki, scientifique en chef d'OpenAI, exprime ses inquiétudes face à une course aux armements technologique incontrôlée. Il propose l'établissement d'un seuil de sécurité ou d'un 'point d'arrêt' pour éviter des risques existentiels liés au développement trop rapide de modèles surpuissants (MIT Technology Review).",
+      "pourquoi_ca_compte": "Quand le responsable technique du leader mondial de l'IA demande de ralentir, cela souligne l'urgence d'un débat démocratique sur les limites du progrès technique.",
       "sources": [
         {
-          "nom": "CheckNews",
-          "url": "https://www.liberation.fr/checknews/securite-numerique-et-ia-que-faut-il-retenir-des-alertes-de-la-nsa-20261205_Q3DFCIOLS5DPDJYZWGRBY76HVM/",
-          "type": "fact-check",
-          "groupe_media": {
-            "nom": "Libération",
-            "proprietaire": "Fonds de dotation",
-            "type_proprietaire": "fondation",
-            "orientation": "centre-gauche"
-          }
-        }
-      ],
-      "lien": "https://www.liberation.fr/checknews/securite-numerique-et-ia-que-faut-il-retenir-des-alertes-de-la-nsa-20261205_Q3DFCIOLS5DPDJYZWGRBY76HVM/"
-    },
-    {
-      "titre": "L'opacité des besoins en ressources des data centers critiquée",
-      "sous_section": "regulation",
-      "resume": "Alors que la course à l'IA s'intensifie, les géants de la tech sont pointés du doigt pour leur manque de transparence concernant la consommation en eau et en électricité de leurs infrastructures (Les Décodeurs). Le débat sur l'implantation de ces centres devient un enjeu politique local majeur.",
-      "pourquoi_ca_compte": "Les citoyens et les élus sont souvent mis devant le fait accompli, alors que ces installations engagent les ressources énergétiques d'un territoire pour des décennies.",
-      "sources": [
-        {
-          "nom": "Les Décodeurs",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/04/ia-l-indispensable-debat-sur-l-implantation-des-data-centers_6818216_3232.html",
-          "type": "fact-check",
-          "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        }
-      ],
-      "lien": "https://www.lemonde.fr/idees/article/2026/12/04/ia-l-indispensable-debat-sur-l-implantation-des-data-centers_6818216_3232.html"
-    },
-    {
-      "titre": "Wall Street passe au trading 23h/24 sous la pression de l'IA et des cryptos",
-      "sous_section": "business",
-      "resume": "La Bourse de New York étend ses horaires de fonctionnement pour séduire les investisseurs étrangers (Le Monde, BBC News). Cette mutation est poussée par la concurrence des marchés asiatiques et la nécessité de répondre à la réactivité des algorithmes d'IA et des marchés crypto qui ne dorment jamais.",
-      "pourquoi_ca_compte": "Cette accélération permanente des marchés financiers augmente les risques de volatilité extrême et de 'flash crashes' pilotés par des machines.",
-      "sources": [
-        {
-          "nom": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/07/a-new-york-wall-street-va-fonctionner-23-heures-sur-24-pour-seduire-les-investisseurs-etrangers-et-concurrencer-les-bourses-asiatiques_6819063_3234.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        },
-        {
-          "nom": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+          "nom": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
           "type": "etranger",
           "groupe_media": {
-            "nom": "BBC",
-            "proprietaire": "État britannique",
-            "type_proprietaire": "etat",
+            "nom": "MIT (Massachusetts Institute of Technology)",
+            "proprietaire": "MIT",
+            "type_proprietaire": "fondation",
             "orientation": "centre"
           }
         }
       ],
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/07/a-new-york-wall-street-va-fonctionner-23-heures-sur-24-pour-seduire-les-investisseurs-etrangers-et-concurrencer-les-bourses-asiatiques_6819063_3234.html"
+      "lien": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
     },
     {
-      "titre": "Scandale éditorial : un livre sur la Corée du Nord soupçonné d'être écrit par IA",
-      "sous_section": "societe",
-      "resume": "La journaliste Anne-Isabelle Tollet est accusée d'avoir bidonné son récit de voyage en Corée du Nord (franceinfo). Des analyses suggèrent que l'ouvrage aurait été rédigé en grande partie par intelligence artificielle, sans vérification des faits (CheckNews).",
-      "pourquoi_ca_compte": "C'est une alerte sur l'érosion de la vérité dans le journalisme et l'édition : l'IA peut faciliter la production de récits fictifs présentés comme des reportages réels.",
+      "titre": "Blue Origin lève 10 milliards de dollars avec le soutien de Nvidia et OpenAI",
+      "sous_section": "business",
+      "resume": "L'entreprise spatiale de Jeff Bezos, Blue Origin, a bouclé un tour de table massif de 10 milliards de dollars, portant sa valorisation à 140 milliards (La Croix). Pour la première fois, des acteurs majeurs de l'IA comme Nvidia et OpenAI participent au financement, marquant une convergence entre IA et conquête spatiale (TechCrunch).",
+      "pourquoi_ca_compte": "Cette alliance montre que l'IA devient le moteur financier et technologique des infrastructures lourdes de demain, de l'espace aux data centers.",
       "sources": [
         {
-          "nom": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/coree-du-nord/ce-que-l-on-sait-des-accusations-contre-la-journaliste-anne-isabelle-tollet-soupconnee-d-avoir-invente-sa-participation-a-un-marathon-en-coree-du-nord_8316963.html#xtor=RSS-3-[lestitres]",
+          "nom": "La Croix",
+          "url": "https://www.la-croix.com/economie/blue-origin-l-entreprise-spatiale-de-jeff-bezos-valorisee-a-140-milliards-de-dollars-20261207",
           "type": "mainstream",
-          "groupe_media": {
-            "nom": "France Télévisions",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
+          "groupe_media": null
         },
         {
-          "nom": "CheckNews",
-          "url": "https://www.liberation.fr/checknews/absences-de-preuves-utilisation-de-lia-anne-isabelle-tollet-a-t-elle-bidonne-son-livre-sur-son-marathon-en-coree-du-nord-20261205_ESX2BG7NFZFMNF3AJQXFOB4EK4/",
-          "type": "fact-check",
-          "groupe_media": {
-            "nom": "Libération",
-            "proprietaire": "Fonds de dotation",
-            "type_proprietaire": "fondation",
-            "orientation": "centre-gauche"
-          }
+          "nom": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+          "type": "etranger"
         }
       ],
-      "lien": "https://www.liberation.fr/checknews/absences-de-preuves-utilisation-de-lia-anne-isabelle-tollet-a-t-elle-bidonne-son-livre-sur-son-marathon-en-coree-du-nord-20261205_ESX2BG7NFZFMNF3AJQXFOB4EK4/"
+      "lien": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-who’s-who-of-silicon-valley-and-wall-street/"
     },
     {
-      "titre": "Data centers : le coût de l'acceptabilité sociale dans l'Essonne",
+      "titre": "L'expansion opaque des data centers et leur impact environnemental",
       "sous_section": "societe",
-      "resume": "À Marcoussis, l'opérateur Data4 a versé plus de 2 millions d'euros pour financer des projets municipaux afin de faciliter l'implantation de ses serveurs (Les Décodeurs). Ces investissements interrogent sur le pouvoir d'influence des géants de la tech sur les politiques locales.",
-      "pourquoi_ca_compte": "L'IA transforme les communes en territoires dépendants de la manne financière de la tech, parfois au détriment d'un débat démocratique sur l'usage des terres.",
+      "resume": "Une cartographie de l'association Data for Good met en lumière l'empreinte écologique croissante des centres de données en France (Sud-Ouest). Dans l'Essonne, l'opérateur Data4 est pointé du doigt pour l'utilisation de financements municipaux visant à faciliter l'acceptation sociale de ses infrastructures énergivores (Les Décodeurs).",
+      "pourquoi_ca_compte": "Le citoyen est pris entre le besoin de services numériques et la pression sur les ressources locales (eau, électricité) imposée par ces usines numériques.",
       "sources": [
+        {
+          "nom": "Sud-Ouest",
+          "url": "https://www.sudouest.fr/economie/economie-du-numerique/les-data-centers-sont-la-partie-emergee-du-monde-de-la-tech-entre-opacite-et-impact-environnemental-les-dessous-de-l-expansion-de-ces-infrastructures-31794011.php",
+          "type": "mainstream",
+          "groupe_media": null
+        },
         {
           "nom": "Les Décodeurs",
           "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/dans-l-essonne-les-millions-d-euros-de-l-operateur-data4-pour-faire-accepter-ses-data-centers_6818553_4355770.html",
@@ -176,71 +100,214 @@
       "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/dans-l-essonne-les-millions-d-euros-de-l-operateur-data4-pour-faire-accepter-ses-data-centers_6818553_4355770.html"
     },
     {
-      "titre": "La fin de vie des serveurs IA : un défi écologique croissant",
+      "titre": "Fuite massive de données chez DoorDash : 273 millions d'adresses compromises",
       "sous_section": "societe",
-      "resume": "Les serveurs dédiés à l'IA ont une durée de vie plus courte que la moyenne (moins de 5 ans). Une enquête retrace leur parcours, du recyclage complexe à l'incinération, soulignant l'accumulation de déchets électroniques (Les Décodeurs).",
-      "pourquoi_ca_compte": "L'IA n'est pas immatérielle ; son accélération technologique génère une obsolescence matérielle massive et une pression sur les filières de recyclage.",
+      "resume": "Un piratage d'envergure a exposé les noms, adresses e-mail et numéros de téléphone de plus de 273 millions d'utilisateurs de DoorDash (The Register). La plateforme 'Have I Been Pwned' a alerté de nombreux clients avant même la communication officielle de l'entreprise (TechCrunch).",
+      "pourquoi_ca_compte": "Cette fuite illustre la vulnérabilité persistante des grandes plateformes de services et les risques de phishing accrus pour des centaines de millions de citoyens.",
       "sources": [
         {
-          "nom": "Les Décodeurs",
-          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/04/ou-se-cachent-les-vieux-serveurs-des-datas-centers-pour-mourir-plongee-dans-leur-fin-de-vie-du-recyclage-a-l-incinerateur_6818193_4355770.html",
-          "type": "fact-check",
+          "nom": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
+          "type": "etranger",
           "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "nom": "The Register",
+            "proprietaire": "Situation Publishing",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Yahoo (AOL / Oath)",
+            "proprietaire": "Apollo Global Management",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+    },
+    {
+      "titre": "Cyberattaque mondiale contre les usines de batteries LG Energy Solution",
+      "sous_section": "business",
+      "resume": "Une intrusion informatique majeure a forcé l'arrêt mondial de la production dans les usines LG, fournisseur clé de Tesla et GM (The Register). L'entreprise a réussi à redémarrer partiellement 7 de ses 15 sites de fabrication après plusieurs jours de paralysie (TechCrunch).",
+      "pourquoi_ca_compte": "La paralysie de la chaîne d'approvisionnement des véhicules électriques par des cyberattaques démontre la fragilité de la transition énergétique face aux risques numériques.",
+      "sources": [
+        {
+          "nom": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Yahoo (AOL / Oath)",
+            "proprietaire": "Apollo Global Management",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "The Register",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "The Register",
+            "proprietaire": "Situation Publishing",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/"
+    },
+    {
+      "titre": "AWS renforce son offensive sur l'IA lors de son sommet annuel",
+      "sous_section": "annonces",
+      "resume": "À Las Vegas, Amazon Web Services (AWS) a présenté de nouvelles solutions d'IA générative destinées à consolider sa position de leader du cloud (BFM Business). L'accent est mis sur l'intégration de modèles tiers et le développement d'outils pour les entreprises.",
+      "pourquoi_ca_compte": "La domination d'AWS dans l'IA pour entreprises conditionne la manière dont les services professionnels (banque, santé) traiteront les données des citoyens demain.",
+      "sources": [
+        {
+          "nom": "BFM Business",
+          "url": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/aws-le-geant-cloud-mise-sur-l-ia-a-las-vegas-07-12_EN-202612070797.html",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
             "type_proprietaire": "milliardaire",
             "orientation": "centre-droit"
           }
         }
       ],
-      "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/04/ou-se-cachent-les-vieux-serveurs-des-datas-centers-pour-mourir-plongee-dans-leur-fin-de-vie-du-recyclage-a-l-incinerateur_6818193_4355770.html"
+      "lien": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/aws-le-geant-cloud-mise-sur-l-ia-a-las-vegas-07-12_EN-202612070797.html"
     },
     {
-      "titre": "L'administration Trump aurait utilisé les fonds de TikTok pour des projets à DC",
-      "sous_section": "business",
-      "resume": "Selon le New York Times, 300 millions de dollars issus de l'accord de règlement avec TikTok auraient été détournés pour financer des projets architecturaux à Washington, dont la rénovation de la salle de bal de la Maison Blanche (The Verge).",
-      "pourquoi_ca_compte": "Cela pose la question de la transparence et de l'usage discrétionnaire des amendes ou règlements financiers imposés aux géants de la tech par le pouvoir politique.",
+      "titre": "Kindle introduit les 'Author Notes' pour enrichir la lecture numérique",
+      "sous_section": "annonces",
+      "resume": "Amazon lance une fonctionnalité permettant aux auteurs d'insérer des commentaires, inspirations et notes personnelles directement au sein de leurs livres numériques sur Kindle (The Verge). Des auteurs à succès comme Colleen Hoover utilisent déjà cet outil pour créer un lien direct avec les lecteurs (TechCrunch).",
+      "pourquoi_ca_compte": "Cette innovation modifie le rapport à l'œuvre littéraire, transformant le livre statique en une expérience interactive et dynamique.",
       "sources": [
         {
           "nom": "The Verge",
-          "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
-          "type": "mainstream",
+          "url": "https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries",
+          "type": "etranger",
           "groupe_media": {
             "nom": "Vox Media",
             "proprietaire": "Vox Media Inc.",
             "type_proprietaire": "independant",
             "orientation": "centre-gauche"
           }
+        },
+        {
+          "nom": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Yahoo (AOL / Oath)",
+            "proprietaire": "Apollo Global Management",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre"
+          }
         }
       ],
-      "lien": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover"
+      "lien": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/"
     },
     {
-      "titre": "Décès de James T. Russell, pionnier méconnu du stockage numérique",
-      "sous_section": "societe",
-      "resume": "James T. Russell, l'inventeur qui a conçu dès 1964 l'idée de remplacer l'aiguille du phonographe par un faisceau lumineux pour lire des données numériques (précurseur du CD), est décédé (The Verge).",
-      "pourquoi_ca_compte": "C'est un rappel que les technologies actuelles, y compris l'IA, reposent sur des décennies d'innovations fondamentales souvent restées dans l'ombre des grands groupes commerciaux.",
+      "titre": "La Corée du Nord lance une application de crowdfunding pour ses navires de guerre",
+      "sous_section": "regulation",
+      "resume": "Le régime de Pyongyang a déployé une application mobile incitant ses citoyens à contribuer financièrement à la construction de navires de guerre (RFI). Cette initiative vise à contourner les sanctions internationales tout en impliquant numériquement la population dans l'effort militaire (The Guardian).",
+      "pourquoi_ca_compte": "C'est une utilisation inédite des technologies mobiles pour le financement de l'armement, illustrant une forme de 'crowdfunding d'État' coercitif.",
       "sources": [
         {
-          "nom": "The Verge",
-          "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+          "nom": "RFI",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261207-la-cor%C3%A9e-du-nord-lance-une-application-pour-le-financement-participatif-des-navires-de-guerre",
           "type": "mainstream",
           "groupe_media": {
-            "nom": "Vox Media",
-            "proprietaire": "Vox Media Inc.",
-            "type_proprietaire": "independant",
+            "nom": "France Médias Monde",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Scott Trust",
+            "proprietaire": "Scott Trust Limited",
+            "type_proprietaire": "fondation",
             "orientation": "centre-gauche"
           }
         }
       ],
-      "lien": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died"
+      "lien": "https://www.rfi.fr/fr/asie-pacifique/20261207-la-cor%C3%A9e-du-nord-lance-une-application-pour-le-financement-participatif-des-navires-de-guerre"
+    },
+    {
+      "titre": "Remanence : vers une IA qui entraîne ses propres modèles via des agents",
+      "sous_section": "recherche",
+      "resume": "La startup Remanence travaille sur des agents d'IA capables d'automatiser l'entraînement de nouveaux modèles (BFM Business). Cette approche vise à optimiser les performances de l'IA en utilisant l'IA elle-même pour affiner les processus d'apprentissage.",
+      "pourquoi_ca_compte": "L'automatisation de la création d'IA pourrait accélérer de manière exponentielle les capacités technologiques, mais réduit encore davantage le contrôle humain sur le processus de conception.",
+      "sources": [
+        {
+          "nom": "BFM Business",
+          "url": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-axel-moyal-remanence-remanence-les-agents-ia-entrainent-leurs-modeles-07-12_VN-202612070867.html",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        }
+      ],
+      "lien": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-axel-moyal-remanence-remanence-les-agents-ia-entrainent-leurs-modeles-07-12_VN-202612070867.html"
     }
   ],
-  "regard_croise_ia": null,
+  "regard_croise_ia": {
+    "sujet": "Lancement de l'agent IA Muse par Meta en Europe",
+    "contexte": "Meta introduit Muse dans l'Union européenne, un agent capable d'interagir avec d'autres applications pour exécuter des tâches complexes pour l'utilisateur.",
+    "couvertures": [
+      {
+        "source": "Next",
+        "type": "Indépendant",
+        "angle": "Accessibilité et vie privée",
+        "ton": "critique",
+        "url": "https://next.ink/272591/meta-lance-son-agent-ia-muse-en-europe/",
+        "citation_cle": "Encore faut-il avoir envie de lui confier ses accès les plus personnels.",
+        "groupe_media": {
+          "nom": "Next (ex-Next INpact)",
+          "proprietaire": "Équipe fondatrice",
+          "type_proprietaire": "independant",
+          "orientation": "centre"
+        }
+      },
+      {
+        "source": "Numerama",
+        "type": "Indépendant",
+        "angle": "Test produit et performance",
+        "ton": "factuel",
+        "url": "https://www.numerama.com/tech/2394503-meta-lance-muse-en-france-on-a-teste-lagent-ia-qui-impressionne-les-etats-unis.html",
+        "citation_cle": "Le service prend la forme d'un assistant qui vous envoie des messages et utilise vos applications à votre place.",
+        "groupe_media": {
+          "nom": "Humanoid",
+          "proprietaire": "Humanoid (indépendant)",
+          "type_proprietaire": "independant",
+          "orientation": "centre"
+        }
+      }
+    ],
+    "analyse_coherence": "La couverture médiatique du lancement de Muse montre une dichotomie claire. D'un côté, les médias technologiques grand public comme Numerama se concentrent sur les capacités impressionnantes de l'outil, soulignant son avantage compétitif grâce à l'intégration profonde dans l'écosystème Meta (. De l'autre, des médias plus spécialisés dans l'investigation numérique comme Next mettent immédiatement le doigt sur le coût en matière de vie privée. La cohérence factuelle est respectée sur les fonctionnalités (gestion de rendez-vous, planification, mais l'interprétation citoyenne diffère : progrès ergonomique pour les uns, risque de surveillance accrue pour les autres. On note que Meta a dû adapter son discours pour le marché européen, insistant sur la gratuité tout en restant flou sur l'exploitation des données croisées entre applications tierces.",
+    "biais_detectes": [
+      "Biais de nouveauté (fascination pour la performance technique chez Numerama)",
+      "Biais de méfiance systémique (focalisation sur la vie privée chez Next)"
+    ],
+    "ce_quil_faut_retenir": "Muse marque l'arrivée des agents IA 'actionnables' en Europe. Si le confort d'utilisation est réel, il nécessite d'accorder à Meta un niveau d'accès inédit à nos vies numériques privées."
+  },
   "dernier_decryptage_slug": null,
   "meta": {
-    "nb_articles_ia": 148,
-    "nb_topics_ia": 42,
+    "nb_articles_ia": 203,
+    "nb_topics_ia": 74,
     "modele": "gemini/gemini-3-flash-preview",
     "version_pipeline": "5.0.0"
   }
