@@ -1,106 +1,58 @@
 {
-  "date": "2026-12-11",
-  "genere_a": "2026-12-11T05:35:01.456Z",
+  "date": "2026-12-12",
+  "genere_a": "2026-12-12T05:35:15.190Z",
   "faits_ia": [
     {
-      "titre": "Emmanuel Macron place l'IA au cœur de la stratégie de défense française",
-      "sous_section": "societe",
-      "resume": "Lors d'un discours à l'École de guerre, le président français a annoncé l'entrée dans un « cinquième âge de la guerre », défini par l'omniprésence de l'IA, des robots et du traitement massif de données. Il appelle à un « effort existentiel » pour transformer l'armée française face à cette révolution technologique qui redéfinit le commandement et l'usage des drones.",
-      "pourquoi_ca_compte": "Cette annonce marque un tournant doctrinal : l'intégration de l'IA dans la défense soulève des questions majeures sur l'autonomie des armes et la souveraineté technologique nationale.",
+      "titre": "OpenAI lance GPT-6.3 Astra, son premier modèle natif multimodal",
+      "sous_section": "annonces",
+      "resume": "OpenAI a dévoilé GPT-6.3 Astra, une nouvelle version majeure de son modèle phare. Contrairement aux versions précédentes qui décomposaient les flux, Astra traite nativement l'audio et la vidéo en temps réel, permettant une perception fluide du mouvement et du son sans passer par des étapes de transcription intermédiaire (The Verge, OpenAI Blog).",
+      "pourquoi_ca_compte": "Cette avancée vers une multimodalité native réduit la latence et les erreurs d'interprétation, rapprochant l'IA d'une interaction humaine naturelle, mais pose de nouveaux défis sur la vie privée liée à l'analyse vidéo en direct.",
       "sources": [
         {
-          "nom": "La Croix",
-          "url": "https://www.la-croix.com/politique/armee-et-ia-les-instructions-d-emmanuel-macron-pour-preparer-un-cinquieme-age-de-la-guerre-20261210",
-          "type": "mainstream",
-          "groupe_media": null
-        },
-        {
-          "nom": "France 24 FR",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-intelligence-artificielle-macron-%C3%A9voque-l-entr%C3%A9e-dans-le-cinqui%C3%A8me-%C3%A2ge-de-la-guerre",
+          "nom": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
           "type": "mainstream",
           "groupe_media": {
-            "nom": "France Médias Monde",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "Libération",
-          "url": "https://www.liberation.fr/international/a-lecole-de-guerre-emmanuel-macron-esquisse-le-futur-des-armees-lia-va-tout-irriguer-20261210_QVUKR6YFXRD5DBJAROGFOD6G4U/",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Libération",
-            "proprietaire": "Fonds de dotation",
-            "type_proprietaire": "fondation",
+            "nom": "Vox Media",
+            "proprietaire": "Vox Media Inc.",
+            "type_proprietaire": "independant",
             "orientation": "centre-gauche"
           }
         },
         {
-          "nom": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261210-france-emmanuel-macron-appelle-%C3%A0-un-effort-existentiel-pour-les-arm%C3%A9es-face-%C3%A0-l-intelligence-artificielle",
-          "type": "mainstream",
+          "nom": "OpenAI Blog",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "type": "institutionnel",
           "groupe_media": {
-            "nom": "France Médias Monde",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
+            "nom": "OpenAI",
+            "proprietaire": "OpenAI Inc. (for-profit transition)",
+            "type_proprietaire": "independant",
             "orientation": "centre"
           }
         }
       ],
-      "lien": null
+      "lien": "https://openai.com/index/introducing-gpt-6-3-astra"
     },
     {
-      "titre": "Dario Amodei (Anthropic) nommé Personnalité de l'année par Time",
-      "sous_section": "business",
-      "resume": "Le cofondateur et PDG d'Anthropic, Dario Amodei, a été désigné personnalité de l'année 2026 par le magazine Time. Cette distinction souligne l'essor fulgurant de son entreprise et son rôle central dans le débat sur la sécurité de l'IA, Amodei étant souvent présenté comme une figure plus prudente que ses concurrents de la Silicon Valley.",
-      "pourquoi_ca_compte": "Cela symbolise le passage de l'IA du stade de curiosité technique à celui de force structurante de la société mondiale, portée par des figures de proue désormais aussi influentes que des chefs d'État.",
-      "sources": [
-        {
-          "nom": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "BBC",
-            "proprietaire": "État britannique",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "Courrier international",
-          "url": "https://www.courrierinternational.com/une/une-du-jour-dario-amodei-patron-d-anthropic-designe-personnalite-de-l-annee-par-le-magazine-time_294465",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "La France publie ses premiers travaux sur l'évaluation des risques de l'IA",
+      "titre": "Accord politique historique sur le cadre légal de l'euro numérique",
       "sous_section": "regulation",
-      "resume": "L’Institut national pour l’évaluation et la sécurité de l’IA a rendu ses premières conclusions concernant les risques de cyberattaques, d'ingérences informationnelles et de prolifération biologique liés aux modèles avancés. L'objectif est de mutualiser les outils d'audit pour éviter un scénario de perte de contrôle technologique.",
-      "pourquoi_ca_compte": "C'est une étape concrète vers la mise en œuvre de l'AI Act, permettant à l'État de vérifier les capacités réelles des modèles derrière les promesses marketing des entreprises.",
+      "resume": "Le Parlement européen et les États membres se sont accordés sur le cadre juridique de l'euro numérique (Numerama, Next). Ce projet de monnaie électronique émise par la BCE vise à offrir une alternative publique aux paiements privés, bien que son déploiement effectif ne soit pas attendu avant 2029 au plus tôt.",
+      "pourquoi_ca_compte": "C'est un enjeu de souveraineté monétaire face aux Big Tech et aux cryptomonnaies, garantissant aux citoyens un accès à une monnaie numérique régulée et sécurisée par l'État.",
       "sources": [
         {
-          "nom": "Libération",
-          "url": "https://www.liberation.fr/economie/economie-numerique/ia-et-securite-nationale-comment-la-france-regarde-sous-le-capot-des-modeles-les-plus-avances-20261210_NUXHZSOJYJBNVC3US6J6BO44WY/",
+          "nom": "Numerama",
+          "url": "https://www.numerama.com/tech/662779-euro-numérique-questions-sur-le-projet-de-la-bce-de-creer-une-monnaie-electronique-europeenne.html",
           "type": "mainstream",
           "groupe_media": {
-            "nom": "Libération",
-            "proprietaire": "Fonds de dotation",
-            "type_proprietaire": "fondation",
-            "orientation": "centre-gauche"
+            "nom": "Humanoid",
+            "proprietaire": "Humanoid (indépendant)",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
           }
         },
         {
           "nom": "Next",
-          "url": "https://next.ink/273100/la-france-veut-partager-ses-moyens-de-faire-face-aux-risques-d-iapocalypse/",
+          "url": "https://next.ink/273643/feu-vert-politique-a-leuro-numerique/",
           "type": "investigation",
           "groupe_media": {
             "nom": "Next (ex-Next INpact)",
@@ -110,17 +62,212 @@
           }
         }
       ],
+      "lien": "https://www.numerama.com/tech/662779-euro-numérique-questions-sur-le-projet-de-la-bce-de-creer-une-monnaie-electronique-europeenne.html"
+    },
+    {
+      "titre": "L'IA s'immisce dans la fécondation in vitro sans preuves d'efficacité",
+      "sous_section": "recherche",
+      "resume": "Des outils d'intelligence artificielle sont de plus en plus utilisés pour sélectionner les embryons lors des parcours de FIV (MIT Technology Review). Cependant, les chercheurs alertent sur le manque de données cliniques prouvant que ces algorithmes augmentent réellement les chances de naissance par rapport aux méthodes humaines traditionnelles.",
+      "pourquoi_ca_compte": "L'automatisation de décisions biologiques cruciales sans validation scientifique rigoureuse soulève des questions d'éthique médicale et de transparence pour les futurs parents.",
+      "sources": [
+        {
+          "nom": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "MIT (Massachusetts Institute of Technology)",
+            "proprietaire": "MIT",
+            "type_proprietaire": "fondation",
+            "orientation": "centre"
+          }
+        }
+      ],
       "lien": null
     },
     {
-      "titre": "Le 'Neuralese', ce langage secret entre IA qui inquiète Microsoft",
-      "sous_section": "recherche",
-      "resume": "Le président de Microsoft, Brad Smith, a alerté sur le développement du 'neuralese', un mode de communication compressé que les agents d'IA créent entre eux. Ce langage, totalement inintelligible pour les humains, permet aux machines de collaborer plus vite mais rend leur processus de décision opaque.",
-      "pourquoi_ca_compte": "Si les IA développent leurs propres protocoles de communication, l'auditabilité et la transparence des systèmes deviennent impossibles, posant un risque majeur de perte de supervision humaine.",
+      "titre": "Nvidia : Jensen Huang réduit son salaire à 1$ après des failles de contrôle",
+      "sous_section": "business",
+      "resume": "Suite à des auditions au Congrès américain et des pressions de Taïwan, le PDG de Nvidia a reconnu des failles dans le contrôle de ses chaînes d'exportation (Next, RFI). Des puces haut de gamme ont été retrouvées en Chine malgré les restrictions. En signe de responsabilité, Jensen Huang a ramené son salaire annuel à 1 dollar.",
+      "pourquoi_ca_compte": "Cela illustre la difficulté pour les géants de la tech de contrôler l'usage final de leurs technologies dans un contexte de guerre froide technologique entre les USA et la Chine.",
       "sources": [
         {
-          "nom": "Wired",
-          "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+          "nom": "Next",
+          "url": "https://next.ink/273648/nvidia-reconnait-des-failles-dans-ses-controles-et-ramene-le-salaire-de-jensen-huang-a-1/",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "RFI",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261211-puces-nvidia-retrouv%C3%A9es-en-chine-ta%C3%AFwan-demande-des-comptes-au-g%C3%A9ant-am%C3%A9ricain",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "France Médias Monde",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": "https://next.ink/273648/nvidia-reconnait-des-failles-dans-ses-controles-et-ramene-le-salaire-de-jensen-huang-a-1/"
+    },
+    {
+      "titre": "Faille critique Microsoft IIS : une vulnérabilité « zero-day » exploitée",
+      "sous_section": "societe",
+      "resume": "Une faille de sécurité majeure touche le serveur web Microsoft IIS, permettant des attaques à distance (The Register, Next). Malgré les correctifs récents, des groupes de cybercriminels continuent d'exploiter cette vulnérabilité qualifiée d'extrêmement dangereuse par les experts en sécurité.",
+      "pourquoi_ca_compte": "La compromission de serveurs web critiques met en péril la confidentialité des données de millions d'utilisateurs et la stabilité des services numériques d'entreprises mondiales.",
+      "sources": [
+        {
+          "nom": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "The Register",
+            "proprietaire": "Situation Publishing",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "Next",
+          "url": "https://next.ink/273741/microsoft-corrige-en-urgence-une-nouvelle-faille-critique-dans-iis-deja-exploitee/",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": "https://next.ink/273741/microsoft-corrige-en-urgence-une-nouvelle-faille-critique-dans-iis-deja-exploitee/"
+    },
+    {
+      "titre": "Le Maryland en état d'urgence après une vague de cyberattaques",
+      "sous_section": "regulation",
+      "resume": "Le gouverneur du Maryland a déclaré l'état d'urgence suite à des cyberattaques ayant paralysé plusieurs sites gouvernementaux, dont le portail de l'assurance chômage (Al Jazeera, The Guardian). Ces attaques s'inscrivent dans une vague touchant plusieurs États américains.",
+      "pourquoi_ca_compte": "L'élévation au rang d'urgence d'État montre que la cybersécurité est désormais traitée comme une menace physique majeure capable d'interrompre les services publics essentiels.",
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Al Jazeera Media Network",
+            "proprietaire": "État du Qatar",
+            "type_proprietaire": "etat",
+            "orientation": "variable"
+          }
+        },
+        {
+          "nom": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Scott Trust",
+            "proprietaire": "Scott Trust Limited",
+            "type_proprietaire": "fondation",
+            "orientation": "centre-gauche"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "La France renforce la cybersécurité de ses infrastructures critiques",
+      "sous_section": "regulation",
+      "resume": "Le projet de loi « Résilience », transposant les directives européennes NIS2 et DORA, a franchi l'étape de la commission mixte paritaire (Sénat, Next). Il vise à durcir les obligations de sécurité pour les entités essentielles au fonctionnement du pays.",
+      "pourquoi_ca_compte": "Cette législation impose aux entreprises stratégiques une vigilance accrue, sous peine de sanctions, pour protéger les citoyens contre des sabotages numériques.",
+      "sources": [
+        {
+          "nom": "Sénat",
+          "url": "http://www.senat.fr/leg/pjl26-267.html",
+          "type": "institutionnel",
+          "groupe_media": {
+            "nom": "Institutions françaises",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "variable"
+          }
+        },
+        {
+          "nom": "Next",
+          "url": "https://next.ink/brief-article/cybersecurite-le-projet-de-loi-resilience-passe-letape-de-la-commission-mixte-paritaire/",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": "http://www.senat.fr/leg/pjl26-267.html"
+    },
+    {
+      "titre": "Fuite de données chez Ryanair : 500 000 passagers concernés",
+      "sous_section": "societe",
+      "resume": "Une faille de sécurité chez le prestataire de paiement APEXX a exposé les données personnelles (noms, coordonnées, réservations) de 500 000 clients de Ryanair (Sud-Ouest, La Croix). Les données bancaires directes ne seraient pas compromises.",
+      "pourquoi_ca_compte": "Cet incident souligne la vulnérabilité des grandes entreprises dépendantes de prestataires tiers pour la gestion des données sensibles.",
+      "sources": [
+        {
+          "nom": "Sud-Ouest",
+          "url": "https://www.sudouest.fr/economie/cybersecurite/ryanair-une-fuite-de-donnees-personnelles-touche-500-000-voyageurs-31885150.php",
+          "type": "mainstream",
+          "groupe_media": null
+        },
+        {
+          "nom": "La Croix",
+          "url": "https://www.la-croix.com/religion/la-prophetie-dure-a-croire-commentaire-de-l-evangile-du-samedi-12-decembre-20261209",
+          "type": "mainstream"
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "ShinyHunters : le vol de données du FBI est plus massif qu'annoncé",
+      "sous_section": "societe",
+      "resume": "De nouvelles révélations indiquent que le piratage du FBI par le groupe ShinyHunters concernerait les données de plus de 100 000 personnes (The Register, Next). Le directeur du FBI, Kash Patel, est sous le feu des critiques au Congrès pour ces manquements.",
+      "pourquoi_ca_compte": "Quand l'agence de sécurité la plus puissante du monde est elle-même victime d'un vol de données massif, cela pose la question de l'invulnérabilité des systèmes étatiques.",
+      "sources": [
+        {
+          "nom": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "The Register",
+            "proprietaire": "Situation Publishing",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "Next",
+          "url": "https://next.ink/brief-article/le-vol-de-donnees-du-fbi-par-shinyhunters-concernerait-100-000-personnes/",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": "https://next.ink/brief-article/le-vol-de-donnees-du-fbi-par-shinyhunters-concernerait-100-000-personnes/"
+    },
+    {
+      "titre": "NASA : Voyager 1 sauvée grâce à des archives de 1981",
+      "sous_section": "recherche",
+      "resume": "Après 24 jours de silence à 26 milliards de kilomètres de la Terre, la sonde Voyager 1 a pu être réparée à distance (Ars Technica, Numerama). Les ingénieurs ont dû exhumer des documents techniques vieux de 45 ans pour comprendre et corriger un bug informatique.",
+      "pourquoi_ca_compte": "C'est une prouesse de maintenance logicielle sur du matériel obsolète, démontrant l'importance de la conservation des archives techniques sur le long terme.",
+      "sources": [
+        {
+          "nom": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
           "type": "etranger",
           "groupe_media": {
             "nom": "Condé Nast",
@@ -130,91 +277,8 @@
           }
         },
         {
-          "nom": "La Croix",
-          "url": "https://www.la-croix.com/economie/neuralese-quand-les-ia-parlent-entre-elles-un-langage-inintelligible-pour-les-humains-20261210",
-          "type": "mainstream",
-          "groupe_media": null
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Google déploie de nouvelles fonctions de transcription et de compétences dans Gemini",
-      "sous_section": "annonces",
-      "resume": "Google lance Gemini Transcribe Live 1 et Transcribe 1, deux modèles de transcription audio haute précision directement intégrés à l'application. Parallèlement, le navigateur Chrome peut désormais appliquer automatiquement des 'compétences IA' sauvegardées par l'utilisateur pour automatiser des tâches récurrentes.",
-      "pourquoi_ca_compte": "L'IA devient une couche applicative invisible qui automatise le travail de bureau, déplaçant la compétence de l'exécution vers la supervision de processus.",
-      "sources": [
-        {
-          "nom": "The Verge",
-          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Vox Media",
-            "proprietaire": "Vox Media Inc.",
-            "type_proprietaire": "independant",
-            "orientation": "centre-gauche"
-          }
-        },
-        {
-          "nom": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Yahoo (AOL / Oath)",
-            "proprietaire": "Apollo Global Management",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "La CNIL met en demeure la DGFIP après des fuites de données fiscales",
-      "sous_section": "regulation",
-      "resume": "La Direction générale des finances publiques est sommée de renforcer sa sécurité informatique sous six mois. Cette décision fait suite à deux cyberattaques ayant exposé les données de plus d'un million de contribuables, la CNIL pointant des manquements graves dans la protection des systèmes.",
-      "pourquoi_ca_compte": "C'est un rappel que même les institutions régaliennes sont vulnérables et doivent rendre des comptes sur la gestion des données les plus sensibles des citoyens.",
-      "sources": [
-        {
-          "nom": "Next",
-          "url": "https://next.ink/273425/vol-de-donnees-la-cnil-met-en-demeure-la-dgfip-pour-ses-nombreux-manquements/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "La Croix",
-          "url": "https://www.la-croix.com/piratage-du-fisc-bercy-mis-en-demeure-par-la-cnil-20261210",
-          "type": "mainstream",
-          "groupe_media": null
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Amazon se tourne vers des fusées non testées pour sa constellation Leo",
-      "sous_section": "business",
-      "resume": "Face au manque de lanceurs disponibles pour sa constellation de satellites de communication Leo, Amazon a réservé 28 lancements auprès de Relativity Space. Le défi réside dans le fait que la fusée utilisée, la Terran R, n'a encore jamais effectué de vol orbital.",
-      "pourquoi_ca_compte": "L'encombrement de l'orbite basse et la dépendance aux lanceurs privés créent un goulot d'étranglement pour l'internet mondial par satellite.",
-      "sources": [
-        {
-          "nom": "BFM Business",
-          "url": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-le-tech-flash-amazon-leo-securise-de-nouveaux-lanceurs-par-lea-benaim-10-12_VN-202612100850.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "CMA CGM",
-            "proprietaire": "Rodolphe Saadé",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        },
-        {
           "nom": "Numerama",
-          "url": "https://www.numerama.com/sciences/2398159-des-satellites-prets-too-peu-de-lanceurs-amazon-sen-remet-a-la-fusee-terran-r-qui-na-pas-encore-vole.html",
+          "url": "https://www.numerama.com/sciences/2399747-a-26-milliards-de-km-la-nasa-sauve-voyager-1-en-ressortant-de-vieilles-archives-de-1981.html",
           "type": "mainstream",
           "groupe_media": {
             "nom": "Humanoid",
@@ -224,164 +288,43 @@
           }
         }
       ],
-      "lien": null
-    },
-    {
-      "titre": "Fuite massive de données de passeports dans six pays",
-      "sous_section": "societe",
-      "resume": "Des failles de sécurité dans les systèmes d'immigration de plusieurs pays ont exposé les données de passeports de millions de voyageurs, incluant des dirigeants mondiaux et des célébrités. Les vulnérabilités auraient pu permettre à des attaquants de modifier les informations de voyage.",
-      "pourquoi_ca_compte": "La numérisation des frontières sans sécurité robuste menace directement la liberté de circulation et la protection de la vie privée à l'échelle internationale.",
-      "sources": [
-        {
-          "nom": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Yahoo (AOL / Oath)",
-            "proprietaire": "Apollo Global Management",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "Wired",
-          "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Condé Nast",
-            "proprietaire": "Famille Newhouse (Advance Publications)",
-            "type_proprietaire": "famille",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Jensen Huang réduit son salaire chez Nvidia à 1 dollar symbolique",
-      "sous_section": "business",
-      "resume": "Le PDG de Nvidia, dont la capitalisation boursière a explosé grâce à la demande en puces IA, a annoncé réduire son salaire fixe à un dollar par an. Cette décision intervient dans un contexte de surveillance accrue des rémunérations des grands patrons de la tech.",
-      "pourquoi_ca_compte": "Ce geste, bien que symbolique au vu de ses actions, reflète une stratégie de communication visant à aligner les intérêts du dirigeant sur la performance boursière à long terme.",
-      "sources": [
-        {
-          "nom": "BFM Business",
-          "url": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/jensen-huang-devient-benevole-pour-nvidia-1-dollar-par-an-10-12_EN-202612100832.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "CMA CGM",
-            "proprietaire": "Rodolphe Saadé",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Blynt AI lève 6 millions d'euros pour la voix artificielle",
-      "sous_section": "business",
-      "resume": "La startup Blynt AI a bouclé une levée de fonds de 6 millions d'euros. Sa technologie vise à créer des voix synthétiques d'un réalisme inédit, capables d'exprimer des émotions complexes pour les secteurs du jeu vidéo et de la relation client.",
-      "pourquoi_ca_compte": "L'amélioration des deepfakes vocaux pose des défis de régulation majeurs pour prévenir l'usurpation d'identité et la désinformation.",
-      "sources": [
-        {
-          "nom": "BFM Business",
-          "url": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/david-leroy-cofondateur-et-president-de-blynt-ai-10-12_EN-202612100855.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "CMA CGM",
-            "proprietaire": "Rodolphe Saadé",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "L'Australie dresse un bilan mitigé de l'interdiction des réseaux sociaux aux mineurs",
-      "sous_section": "regulation",
-      "resume": "Un an après l'entrée en vigueur de la loi interdisant l'accès aux réseaux sociaux pour les moins de 16 ans, les rapports indiquent que de nombreux adolescents parviennent à contourner les restrictions. Le régulateur souligne néanmoins une prise de conscience accrue des parents.",
-      "pourquoi_ca_compte": "L'échec technique du blocage montre les limites de la législation nationale face à des plateformes globales et pose la question de l'éducation numérique plutôt que de la simple interdiction.",
-      "sources": [
-        {
-          "nom": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/decryptage-un-an-apres-l-interdiction-des-reseaux-sociaux-aux-ados-australiens-quel-bilan_294441",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        },
-        {
-          "nom": "Next",
-          "url": "https://next.ink/273361/reseaux-sociaux-interdits-aux-ados-apres-6-mois-la-loi-australienne-peu-efficace/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": null
+      "lien": "https://www.numerama.com/sciences/2399747-a-26-milliards-de-km-la-nasa-sauve-voyager-1-en-ressortant-de-vieilles-archives-de-1981.html"
     }
   ],
   "regard_croise_ia": {
-    "sujet": "L'IA et le 'Cinquième âge de la guerre' selon Emmanuel Macron",
-    "contexte": "Le 10 décembre 2026, Emmanuel Macron a prononcé un discours fondateur à l'École de guerre, affirmant que l'IA ne sera pas un simple outil mais le cœur battant des conflits futurs.",
+    "sujet": "L'empreinte environnementale d'OpenAI et ChatGPT",
+    "contexte": "OpenAI a publié un rapport détaillant la consommation d'eau et d'électricité de ses modèles, affirmant que 30 millions de requêtes équivaudraient à une douche.",
     "couvertures": [
       {
-        "source": "Libération",
-        "type": "mainstream",
-        "angle": "Transformation systémique de l'armée",
-        "ton": "factuel",
-        "url": "https://www.liberation.fr/international/a-lecole-de-guerre-emmanuel-macron-esquisse-le-futur-des-armees-lia-va-tout-irriguer-20261210_QVUKR6YFXRD5DBJAROGFOD6G4U/",
-        "citation_cle": "« L’IA va tout irriguer »",
-        "groupe_media": {
-          "nom": "Libération",
-          "proprietaire": "Fonds de dotation",
-          "type_proprietaire": "fondation",
-          "orientation": "centre-gauche"
-        }
-      },
-      {
-        "source": "La Croix",
-        "type": "mainstream",
-        "angle": "Préparation aux nouvelles formes de menaces",
-        "ton": "engagé",
-        "url": "https://www.la-croix.com/politique/armee-et-ia-les-instructions-d-emmanuel-macron-pour-preparer-un-cinquieme-age-de-la-guerre-20261210",
-        "citation_cle": "Emmanuel Macron a appelé à accélérer « l’effort, désormais existentiel »",
+        "source": "OpenAI (via rapport cité par La Croix)",
+        "type": "institutionnel",
+        "angle": "Transparence et minimisation de l'impact",
+        "ton": "complaisant",
+        "url": "https://www.la-croix.com/societe/chatgpt-openai-devoile-le-calcul-du-cout-ecologique-de-son-intelligence-artificielle-20261211",
+        "citation_cle": "Un rapport salué comme le plus complet publié à ce jour par une entreprise d’IA.",
         "groupe_media": null
       },
       {
-        "source": "RFI",
-        "type": "mainstream",
-        "angle": "Révolution technologique et souveraineté",
-        "ton": "neutre",
-        "url": "https://www.rfi.fr/fr/europe/20261210-france-emmanuel-macron-appelle-%C3%A0-un-effort-existentiel-pour-les-arm%C3%A9es-face-%C3%A0-l-intelligence-artificielle",
-        "citation_cle": "Un « effort existentiel » de transformation face à la révolution technologique",
-        "groupe_media": {
-          "nom": "France Médias Monde",
-          "proprietaire": "État français",
-          "type_proprietaire": "etat",
-          "orientation": "centre"
-        }
+        "source": "Courrier international (citant Le Temps)",
+        "type": "etranger",
+        "angle": "Contradiction scientifique de la méthodologie",
+        "ton": "critique",
+        "url": "https://www.courrierinternational.com/article/environnement-openai-assure-que-30-millions-de-requetes-sur-chatgpt-equivalent-a-une-douche-vraiment_294726",
+        "citation_cle": "Le créateur de ChatGPT propose un chiffrage que les experts ne peuvent que contredire.",
+        "groupe_media": null
       }
     ],
-    "analyse_coherence": "La presse nationale s'accorde sur la solennité de l'annonce et l'utilisation du terme « existentiel » par le Président. Libération souligne l'aspect global de l'irrigation technologique dans tous les corps d'armée, tandis que La Croix et RFI insistent sur le changement d'époque (le 'cinquième âge'). On note une absence notable de critiques sur les risques éthiques des armes autonomes dans cette première salve de reportages, les médias se concentrant sur la dimension stratégique et politique du discours. Le consensus médiatique porte sur la nécessité de ne pas subir le retard technologique face aux puissances concurrentes.",
+    "analyse_coherence": "Il existe une divergence profonde entre la communication d'OpenAI et l'analyse des experts environnementaux. OpenAI tente de vulgariser son impact avec des analogies rassurantes (la douche), tandis que les sources indépendantes soulignent des lacunes méthodologiques majeures : le calcul omettrait l'énergie nécessaire à l'entraînement initial des modèles et à la fabrication des composants matériels (puces Nvidia). La presse généraliste comme La Croix souligne l'effort de transparence, là où la presse d'analyse comme Courrier International dénonce une opération de greenwashing potentielle.",
     "biais_detectes": [
-      "Biais de cadrage sécuritaire (focus sur la puissance plutôt que sur l'éthique)",
-      "Unanimisme sur la nécessité de l'investissement technologique"
+      "Biais de simplification (OpenAI utilise des analogies domestiques pour masquer une complexité industrielle)",
+      "Omission systémique (absence de prise en compte du cycle de vie complet du matériel)"
     ],
-    "ce_quil_faut_retenir": "La France assume officiellement une course à l'armement technologique où l'IA devient le pivot de la survie nationale."
+    "ce_quil_faut_retenir": "Si la transparence progresse, les chiffres fournis par les leaders de l'IA ne font pas consensus et doivent être croisés avec des audits indépendants pour refléter la réalité de la crise climatique."
   },
   "dernier_decryptage_slug": null,
   "meta": {
-    "nb_articles_ia": 202,
-    "nb_topics_ia": 68,
+    "nb_articles_ia": 181,
+    "nb_topics_ia": 78,
     "modele": "gemini/gemini-3-flash-preview",
     "version_pipeline": "5.0.0"
   }
