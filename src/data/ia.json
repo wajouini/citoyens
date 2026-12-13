@@ -1,171 +1,27 @@
 {
-  "date": "2026-12-12",
-  "genere_a": "2026-12-12T05:35:15.190Z",
+  "date": "2026-12-13",
+  "genere_a": "2026-12-13T05:33:54.839Z",
   "faits_ia": [
     {
-      "titre": "OpenAI lance GPT-6.3 Astra, son premier modèle natif multimodal",
-      "sous_section": "annonces",
-      "resume": "OpenAI a dévoilé GPT-6.3 Astra, une nouvelle version majeure de son modèle phare. Contrairement aux versions précédentes qui décomposaient les flux, Astra traite nativement l'audio et la vidéo en temps réel, permettant une perception fluide du mouvement et du son sans passer par des étapes de transcription intermédiaire (The Verge, OpenAI Blog).",
-      "pourquoi_ca_compte": "Cette avancée vers une multimodalité native réduit la latence et les erreurs d'interprétation, rapprochant l'IA d'une interaction humaine naturelle, mais pose de nouveaux défis sur la vie privée liée à l'analyse vidéo en direct.",
+      "titre": "L'IA, accélérateur ou solution aux cyberattaques ? Le débat au G20",
+      "sous_section": "regulation",
+      "resume": "En marge du sommet du G20 à Miami, le Premier ministre australien Anthony Albanese a exhorté les leaders de la tech à faire de l'IA un bouclier plutôt qu'un accélérateur de cyberattaques. Cette interpellation intervient alors que des entreprises comme Woolworths subissent encore les contrecoups de piratages massifs perturbant les chaînes d'approvisionnement.",
+      "pourquoi_ca_compte": "Cela souligne la responsabilité des géants de l'IA dans la sécurité nationale et la stabilité économique, au-delà de la simple innovation produit.",
       "sources": [
         {
-          "nom": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-          "type": "mainstream",
+          "nom": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
+          "type": "etranger",
           "groupe_media": {
-            "nom": "Vox Media",
-            "proprietaire": "Vox Media Inc.",
-            "type_proprietaire": "independant",
+            "nom": "Scott Trust",
+            "proprietaire": "Scott Trust Limited",
+            "type_proprietaire": "fondation",
             "orientation": "centre-gauche"
           }
         },
         {
-          "nom": "OpenAI Blog",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "type": "institutionnel",
-          "groupe_media": {
-            "nom": "OpenAI",
-            "proprietaire": "OpenAI Inc. (for-profit transition)",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "https://openai.com/index/introducing-gpt-6-3-astra"
-    },
-    {
-      "titre": "Accord politique historique sur le cadre légal de l'euro numérique",
-      "sous_section": "regulation",
-      "resume": "Le Parlement européen et les États membres se sont accordés sur le cadre juridique de l'euro numérique (Numerama, Next). Ce projet de monnaie électronique émise par la BCE vise à offrir une alternative publique aux paiements privés, bien que son déploiement effectif ne soit pas attendu avant 2029 au plus tôt.",
-      "pourquoi_ca_compte": "C'est un enjeu de souveraineté monétaire face aux Big Tech et aux cryptomonnaies, garantissant aux citoyens un accès à une monnaie numérique régulée et sécurisée par l'État.",
-      "sources": [
-        {
-          "nom": "Numerama",
-          "url": "https://www.numerama.com/tech/662779-euro-numérique-questions-sur-le-projet-de-la-bce-de-creer-une-monnaie-electronique-europeenne.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Humanoid",
-            "proprietaire": "Humanoid (indépendant)",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "Next",
-          "url": "https://next.ink/273643/feu-vert-politique-a-leuro-numerique/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "https://www.numerama.com/tech/662779-euro-numérique-questions-sur-le-projet-de-la-bce-de-creer-une-monnaie-electronique-europeenne.html"
-    },
-    {
-      "titre": "L'IA s'immisce dans la fécondation in vitro sans preuves d'efficacité",
-      "sous_section": "recherche",
-      "resume": "Des outils d'intelligence artificielle sont de plus en plus utilisés pour sélectionner les embryons lors des parcours de FIV (MIT Technology Review). Cependant, les chercheurs alertent sur le manque de données cliniques prouvant que ces algorithmes augmentent réellement les chances de naissance par rapport aux méthodes humaines traditionnelles.",
-      "pourquoi_ca_compte": "L'automatisation de décisions biologiques cruciales sans validation scientifique rigoureuse soulève des questions d'éthique médicale et de transparence pour les futurs parents.",
-      "sources": [
-        {
-          "nom": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "MIT (Massachusetts Institute of Technology)",
-            "proprietaire": "MIT",
-            "type_proprietaire": "fondation",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Nvidia : Jensen Huang réduit son salaire à 1$ après des failles de contrôle",
-      "sous_section": "business",
-      "resume": "Suite à des auditions au Congrès américain et des pressions de Taïwan, le PDG de Nvidia a reconnu des failles dans le contrôle de ses chaînes d'exportation (Next, RFI). Des puces haut de gamme ont été retrouvées en Chine malgré les restrictions. En signe de responsabilité, Jensen Huang a ramené son salaire annuel à 1 dollar.",
-      "pourquoi_ca_compte": "Cela illustre la difficulté pour les géants de la tech de contrôler l'usage final de leurs technologies dans un contexte de guerre froide technologique entre les USA et la Chine.",
-      "sources": [
-        {
-          "nom": "Next",
-          "url": "https://next.ink/273648/nvidia-reconnait-des-failles-dans-ses-controles-et-ramene-le-salaire-de-jensen-huang-a-1/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "RFI",
-          "url": "https://www.rfi.fr/fr/asie-pacifique/20261211-puces-nvidia-retrouv%C3%A9es-en-chine-ta%C3%AFwan-demande-des-comptes-au-g%C3%A9ant-am%C3%A9ricain",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "France Médias Monde",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "https://next.ink/273648/nvidia-reconnait-des-failles-dans-ses-controles-et-ramene-le-salaire-de-jensen-huang-a-1/"
-    },
-    {
-      "titre": "Faille critique Microsoft IIS : une vulnérabilité « zero-day » exploitée",
-      "sous_section": "societe",
-      "resume": "Une faille de sécurité majeure touche le serveur web Microsoft IIS, permettant des attaques à distance (The Register, Next). Malgré les correctifs récents, des groupes de cybercriminels continuent d'exploiter cette vulnérabilité qualifiée d'extrêmement dangereuse par les experts en sécurité.",
-      "pourquoi_ca_compte": "La compromission de serveurs web critiques met en péril la confidentialité des données de millions d'utilisateurs et la stabilité des services numériques d'entreprises mondiales.",
-      "sources": [
-        {
-          "nom": "The Register",
-          "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "The Register",
-            "proprietaire": "Situation Publishing",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "Next",
-          "url": "https://next.ink/273741/microsoft-corrige-en-urgence-une-nouvelle-faille-critique-dans-iis-deja-exploitee/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "https://next.ink/273741/microsoft-corrige-en-urgence-une-nouvelle-faille-critique-dans-iis-deja-exploitee/"
-    },
-    {
-      "titre": "Le Maryland en état d'urgence après une vague de cyberattaques",
-      "sous_section": "regulation",
-      "resume": "Le gouverneur du Maryland a déclaré l'état d'urgence suite à des cyberattaques ayant paralysé plusieurs sites gouvernementaux, dont le portail de l'assurance chômage (Al Jazeera, The Guardian). Ces attaques s'inscrivent dans une vague touchant plusieurs États américains.",
-      "pourquoi_ca_compte": "L'élévation au rang d'urgence d'État montre que la cybersécurité est désormais traitée comme une menace physique majeure capable d'interrompre les services publics essentiels.",
-      "sources": [
-        {
-          "nom": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Al Jazeera Media Network",
-            "proprietaire": "État du Qatar",
-            "type_proprietaire": "etat",
-            "orientation": "variable"
-          }
-        },
-        {
           "nom": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+          "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
           "type": "etranger",
           "groupe_media": {
             "nom": "Scott Trust",
@@ -178,76 +34,136 @@
       "lien": null
     },
     {
-      "titre": "La France renforce la cybersécurité de ses infrastructures critiques",
-      "sous_section": "regulation",
-      "resume": "Le projet de loi « Résilience », transposant les directives européennes NIS2 et DORA, a franchi l'étape de la commission mixte paritaire (Sénat, Next). Il vise à durcir les obligations de sécurité pour les entités essentielles au fonctionnement du pays.",
-      "pourquoi_ca_compte": "Cette législation impose aux entreprises stratégiques une vigilance accrue, sous peine de sanctions, pour protéger les citoyens contre des sabotages numériques.",
+      "titre": "JD Vance avertit les PDG de l'IA sur les risques de montée du socialisme",
+      "sous_section": "societe",
+      "resume": "Le vice-président américain JD Vance a prévenu les dirigeants d'Anthropic, IBM et JPMorgan que l'IA ne devait pas aggraver les inégalités économiques. Selon lui, si les gains de productivité de l'IA ne profitent pas aux travailleurs via de meilleurs salaires, cela nourrira inévitablement des mouvements socialistes aux États-Unis.",
+      "pourquoi_ca_compte": "C'est une rare critique de la Silicon Valley venant de la droite populiste, liant directement l'adoption de l'IA à la cohésion sociale et à la stabilité politique.",
       "sources": [
         {
-          "nom": "Sénat",
-          "url": "http://www.senat.fr/leg/pjl26-267.html",
-          "type": "institutionnel",
+          "nom": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_vance-warns-against-the-rise-of-socialism-in-us-121226?traffic_source=rss",
+          "type": "etranger",
           "groupe_media": {
-            "nom": "Institutions françaises",
-            "proprietaire": "État français",
+            "nom": "Al Jazeera Media Network",
+            "proprietaire": "État du Qatar",
             "type_proprietaire": "etat",
             "orientation": "variable"
           }
         },
         {
-          "nom": "Next",
-          "url": "https://next.ink/brief-article/cybersecurite-le-projet-de-loi-resilience-passe-letape-de-la-commission-mixte-paritaire/",
-          "type": "investigation",
+          "nom": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
+          "type": "etranger",
           "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
+            "nom": "Scott Trust",
+            "proprietaire": "Scott Trust Limited",
+            "type_proprietaire": "fondation",
+            "orientation": "centre-gauche"
           }
-        }
-      ],
-      "lien": "http://www.senat.fr/leg/pjl26-267.html"
-    },
-    {
-      "titre": "Fuite de données chez Ryanair : 500 000 passagers concernés",
-      "sous_section": "societe",
-      "resume": "Une faille de sécurité chez le prestataire de paiement APEXX a exposé les données personnelles (noms, coordonnées, réservations) de 500 000 clients de Ryanair (Sud-Ouest, La Croix). Les données bancaires directes ne seraient pas compromises.",
-      "pourquoi_ca_compte": "Cet incident souligne la vulnérabilité des grandes entreprises dépendantes de prestataires tiers pour la gestion des données sensibles.",
-      "sources": [
-        {
-          "nom": "Sud-Ouest",
-          "url": "https://www.sudouest.fr/economie/cybersecurite/ryanair-une-fuite-de-donnees-personnelles-touche-500-000-voyageurs-31885150.php",
-          "type": "mainstream",
-          "groupe_media": null
-        },
-        {
-          "nom": "La Croix",
-          "url": "https://www.la-croix.com/religion/la-prophetie-dure-a-croire-commentaire-de-l-evangile-du-samedi-12-decembre-20261209",
-          "type": "mainstream"
         }
       ],
       "lien": null
     },
     {
-      "titre": "ShinyHunters : le vol de données du FBI est plus massif qu'annoncé",
-      "sous_section": "societe",
-      "resume": "De nouvelles révélations indiquent que le piratage du FBI par le groupe ShinyHunters concernerait les données de plus de 100 000 personnes (The Register, Next). Le directeur du FBI, Kash Patel, est sous le feu des critiques au Congrès pour ces manquements.",
-      "pourquoi_ca_compte": "Quand l'agence de sécurité la plus puissante du monde est elle-même victime d'un vol de données massif, cela pose la question de l'invulnérabilité des systèmes étatiques.",
+      "titre": "Des jeux vidéo pour piéger et dérailler les cyberattaques assistées par IA",
+      "sous_section": "recherche",
+      "resume": "Des chercheurs de la firme de sécurité Tracebit ont démontré que l'on pouvait détourner des agents IA malveillants de leurs cibles en utilisant des environnements de jeux vidéo. En simulant des vulnérabilités AWS, les chercheurs ont réussi à distraire l'IA en lui faisant privilégier l'interaction avec le jeu plutôt que l'exécution de l'attaque.",
+      "pourquoi_ca_compte": "Cette approche de 'honeypot' (pot de miel) comportemental montre que les failles cognitives des modèles d'IA peuvent être utilisées pour la défense cyber.",
       "sources": [
         {
-          "nom": "The Register",
-          "url": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143",
+          "nom": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
           "type": "etranger",
           "groupe_media": {
-            "nom": "The Register",
-            "proprietaire": "Situation Publishing",
+            "nom": "Vox Media",
+            "proprietaire": "Vox Media Inc.",
             "type_proprietaire": "independant",
-            "orientation": "centre"
+            "orientation": "centre-gauche"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "OpenAI critiquée pour sa communication sur l'impact environnemental",
+      "sous_section": "societe",
+      "resume": "Un nouveau rapport d'OpenAI tente de vulgariser sa consommation d'eau et d'électricité en utilisant des analogies comme des 'graines de sésame' ou des 'secondes de télévision'. Les critiques soulignent que cette approche occulte l'impact réel et massif des centres de données sur les ressources locales des communautés où ils sont implantés.",
+      "pourquoi_ca_compte": "La transparence écologique de l'IA est un enjeu démocratique majeur, car la consommation de ressources entre en compétition directe avec les besoins des populations civiles.",
+      "sources": [
+        {
+          "nom": "The Verge",
+          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Vox Media",
+            "proprietaire": "Vox Media Inc.",
+            "type_proprietaire": "independant",
+            "orientation": "centre-gauche"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Bots et vidéos IA : la stratégie numérique agressive de David Lisnard",
+      "sous_section": "societe",
+      "resume": "Une enquête révèle que la montée en puissance de David Lisnard dans les sondages pour 2027 s'appuie sur une utilisation intensive de l'IA par ses militants. L'usage de vidéos générées par IA et la suspicion de réseaux de bots ont permis de gonfler artificiellement sa visibilité médiatique en exploitant les algorithmes des plateformes.",
+      "pourquoi_ca_compte": "Cela pose la question de l'intégrité des processus électoraux face à l'astroturfing (simuler un soutien populaire) automatisé par l'IA.",
+      "sources": [
+        {
+          "nom": "CheckNews",
+          "url": "https://www.liberation.fr/checknews/suspicion-de-bots-videos-ia-et-strategie-agressive-comment-la-bulle-david-lisnard-a-gonfle-en-deux-mois-20261210_QVRBQVF5D5C2NA6LK4YL2BCUVA/",
+          "type": "fact-check",
+          "groupe_media": {
+            "nom": "Libération",
+            "proprietaire": "Fonds de dotation",
+            "type_proprietaire": "fondation",
+            "orientation": "centre-gauche"
           }
         },
         {
+          "nom": "BFM TV",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-sondage-elabe-bfmtv-presidentielle-2027-david-lisnard-continue-sa-progression-et-rivalise-avec-jean-luc-melenchon_VN-202612130063.html",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "L'IA incapable de remplacer les humains dans les sondages d'opinion",
+      "sous_section": "recherche",
+      "resume": "Malgré les promesses de réaliser des enquêtes d'opinion rapides via des simulations d'IA, une analyse montre que ces modèles échouent à reproduire la complexité des comportements humains. La simulation des opinions reste grandement limitée par les biais intrinsèques des modèles et l'absence de contexte social réel.",
+      "pourquoi_ca_compte": "Pour le citoyen, cela signifie que la mesure de la 'volonté populaire' ne peut pas encore être automatisée sans risque de distorsion majeure de la réalité.",
+      "sources": [
+        {
+          "nom": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/ecologie/121226/sondages-l-intelligence-artificielle-n-arrive-pas-nous-remplacer",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Mediapart",
+            "proprietaire": "Fonds pour une presse libre",
+            "type_proprietaire": "fondation",
+            "orientation": "gauche"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Cyberattaque majeure à la Direction générale du Trésor français",
+      "sous_section": "regulation",
+      "resume": "Une faille critique dans un logiciel Microsoft a permis une intrusion dans le système d'information du Trésor français. Cette attaque souligne la vulnérabilité persistante des institutions financières étatiques face à des acteurs malveillants utilisant des outils d'exploitation de plus en plus sophistiqués.",
+      "pourquoi_ca_compte": "La sécurité des données financières de l'État est un pilier de la souveraineté ; une telle brèche menace la confidentialité des politiques économiques.",
+      "sources": [
+        {
           "nom": "Next",
-          "url": "https://next.ink/brief-article/le-vol-de-donnees-du-fbi-par-shinyhunters-concernerait-100-000-personnes/",
+          "url": "https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/",
           "type": "investigation",
           "groupe_media": {
             "nom": "Next (ex-Next INpact)",
@@ -257,74 +173,122 @@
           }
         }
       ],
-      "lien": "https://next.ink/brief-article/le-vol-de-donnees-du-fbi-par-shinyhunters-concernerait-100-000-personnes/"
+      "lien": null
     },
     {
-      "titre": "NASA : Voyager 1 sauvée grâce à des archives de 1981",
-      "sous_section": "recherche",
-      "resume": "Après 24 jours de silence à 26 milliards de kilomètres de la Terre, la sonde Voyager 1 a pu être réparée à distance (Ars Technica, Numerama). Les ingénieurs ont dû exhumer des documents techniques vieux de 45 ans pour comprendre et corriger un bug informatique.",
-      "pourquoi_ca_compte": "C'est une prouesse de maintenance logicielle sur du matériel obsolète, démontrant l'importance de la conservation des archives techniques sur le long terme.",
+      "titre": "Risque informationnel : les entreprises encore sous-protégées",
+      "sous_section": "business",
+      "resume": "Des experts du BCG et de Sopra Steria alertent sur le manque de préparation des entreprises face au risque informationnel. Malgré l'omniprésence de l'IA, le niveau de protection contre la désinformation et le vol de données stratégiques reste insuffisant dans de nombreux secteurs.",
+      "pourquoi_ca_compte": "L'incapacité des entreprises à gérer l'information peut entraîner des faillites ou des manipulations de marché impactant l'emploi.",
       "sources": [
         {
-          "nom": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Condé Nast",
-            "proprietaire": "Famille Newhouse (Advance Publications)",
-            "type_proprietaire": "famille",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "Numerama",
-          "url": "https://www.numerama.com/sciences/2399747-a-26-milliards-de-km-la-nasa-sauve-voyager-1-en-ressortant-de-vieilles-archives-de-1981.html",
+          "nom": "BFM Business",
+          "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-strategie/bfm-strategie-cours-n-383-risque-informationnel-ou-en-sont-les-entreprises-12-12_EN-202612120304.html",
           "type": "mainstream",
           "groupe_media": {
-            "nom": "Humanoid",
-            "proprietaire": "Humanoid (indépendant)",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
           }
         }
       ],
-      "lien": "https://www.numerama.com/sciences/2399747-a-26-milliards-de-km-la-nasa-sauve-voyager-1-en-ressortant-de-vieilles-archives-de-1981.html"
+      "lien": null
+    },
+    {
+      "titre": "Vulnérabilité Taproot : Ledger appelle à déplacer les fonds Bitcoin",
+      "sous_section": "annonces",
+      "resume": "Le fabricant de portefeuilles crypto Ledger a confirmé une faille dans les anciennes versions de son application Bitcoin concernant les adresses Taproot (bc1p). Les utilisateurs concernés sont invités à déplacer leurs fonds pour éviter tout risque d'exploitation malveillante.",
+      "pourquoi_ca_compte": "Cela rappelle que même les solutions de stockage à froid ('cold storage') ne sont pas exemptes de bugs logiciels nécessitant une vigilance constante des utilisateurs.",
+      "sources": [
+        {
+          "nom": "The Verge",
+          "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Vox Media",
+            "proprietaire": "Vox Media Inc.",
+            "type_proprietaire": "independant",
+            "orientation": "centre-gauche"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Switch 2 : premiers tests d'accessoires pour la nouvelle console",
+      "sous_section": "annonces",
+      "resume": "Alors que la sortie de la Nintendo Switch 2 approche, les premiers tests de protections d'écran permettent de confirmer indirectement certaines dimensions de l'appareil. Les experts recommandent déjà des modèles spécifiques (brillants ou mats) pour optimiser la lisibilité du nouvel écran.",
+      "pourquoi_ca_compte": "L'écosystème tech autour du jeu vidéo reste un moteur économique majeur pour le secteur grand public.",
+      "sources": [
+        {
+          "nom": "The Verge",
+          "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Vox Media",
+            "proprietaire": "Vox Media Inc.",
+            "type_proprietaire": "independant",
+            "orientation": "centre-gauche"
+          }
+        }
+      ],
+      "lien": null
     }
   ],
   "regard_croise_ia": {
-    "sujet": "L'empreinte environnementale d'OpenAI et ChatGPT",
-    "contexte": "OpenAI a publié un rapport détaillant la consommation d'eau et d'électricité de ses modèles, affirmant que 30 millions de requêtes équivaudraient à une douche.",
+    "sujet": "L'IA comme levier de manipulation politique pour David Lisnard",
+    "contexte": "Alors que David Lisnard progresse dans les sondages pour la présidentielle 2027, des révélations sur l'usage massif d'IA et de bots par ses soutiens émergent.",
     "couvertures": [
       {
-        "source": "OpenAI (via rapport cité par La Croix)",
-        "type": "institutionnel",
-        "angle": "Transparence et minimisation de l'impact",
-        "ton": "complaisant",
-        "url": "https://www.la-croix.com/societe/chatgpt-openai-devoile-le-calcul-du-cout-ecologique-de-son-intelligence-artificielle-20261211",
-        "citation_cle": "Un rapport salué comme le plus complet publié à ce jour par une entreprise d’IA.",
+        "source": "CheckNews (Libération)",
+        "type": "fact-check",
+        "angle": "Enquête sur les mécanismes de manipulation numérique et l'usage de l'IA générative.",
+        "ton": "critique",
+        "url": "https://www.liberation.fr/checknews/suspicion-de-bots-videos-ia-et-strategie-agressive-comment-la-bulle-david-lisnard-a-gonfle-en-deux-mois-20261210_QVRBQVF5D5C2NA6LK4YL2BCUVA/",
+        "citation_cle": "Davantage qu’une manipulation des plateformes, le candidat [...] a bénéficié de militants organisés et utilisant frénétiquement l’IA.",
         "groupe_media": null
       },
       {
-        "source": "Courrier international (citant Le Temps)",
-        "type": "etranger",
-        "angle": "Contradiction scientifique de la méthodologie",
-        "ton": "critique",
-        "url": "https://www.courrierinternational.com/article/environnement-openai-assure-que-30-millions-de-requetes-sur-chatgpt-equivalent-a-une-douche-vraiment_294726",
-        "citation_cle": "Le créateur de ChatGPT propose un chiffrage que les experts ne peuvent que contredire.",
-        "groupe_media": null
+        "source": "BFM TV",
+        "type": "mainstream",
+        "angle": "Analyse des résultats de sondage et de la progression électorale.",
+        "ton": "factuel",
+        "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-sondage-elabe-bfmtv-presidentielle-2027-david-lisnard-continue-sa-progression-et-rivalise-avec-jean-luc-melenchon_VN-202612130063.html",
+        "citation_cle": "David Lisnard continue sa progression et rivalise avec Jean-Luc Mélenchon.",
+        "groupe_media": {
+          "nom": "CMA CGM",
+          "proprietaire": "Rodolphe Saadé",
+          "type_proprietaire": "milliardaire",
+          "orientation": "centre-droit"
+        }
+      },
+      {
+        "source": "Mediapart",
+        "type": "investigation",
+        "angle": "Limites de l'IA à simuler l'opinion humaine réelle face aux sondages.",
+        "ton": "neutre",
+        "url": "https://www.mediapart.fr/journal/ecologie/121226/sondages-l-intelligence-artificielle-n-arrive-pas-nous-remplacer",
+        "citation_cle": "La simulation de nos comportements ou de nos opinions est grandement limitée.",
+        "groupe_media": {
+          "nom": "Mediapart",
+          "proprietaire": "Fonds pour une presse libre",
+          "type_proprietaire": "fondation",
+          "orientation": "gauche"
+        }
       }
     ],
-    "analyse_coherence": "Il existe une divergence profonde entre la communication d'OpenAI et l'analyse des experts environnementaux. OpenAI tente de vulgariser son impact avec des analogies rassurantes (la douche), tandis que les sources indépendantes soulignent des lacunes méthodologiques majeures : le calcul omettrait l'énergie nécessaire à l'entraînement initial des modèles et à la fabrication des composants matériels (puces Nvidia). La presse généraliste comme La Croix souligne l'effort de transparence, là où la presse d'analyse comme Courrier International dénonce une opération de greenwashing potentielle.",
+    "analyse_coherence": "On observe une tension forte entre la réalité des sondages (BFM TV) et les méthodes utilisées pour influencer ces mêmes sondages ou la perception du public (CheckNews). Alors que les médias mainstream rapportent une progression 'organique' de Lisnard, le fact-checking de Libération démontre une stratégie industrielle d'utilisation de l'IA pour saturer l'espace numérique. Mediapart, de son côté, apporte une nuance scientifique : si l'IA peut simuler du bruit numérique (bots), elle reste incapable de modéliser fidèlement les intentions de vote réelles. La cohérence éditoriale globale suggère que nous entrons dans l'ère de la 'campagne permanente automatisée', où la visibilité médiatique est de plus en plus décorrélée de l'adhésion populaire réelle.",
     "biais_detectes": [
-      "Biais de simplification (OpenAI utilise des analogies domestiques pour masquer une complexité industrielle)",
-      "Omission systémique (absence de prise en compte du cycle de vie complet du matériel)"
+      "Biais de cadrage : focus sur la performance électorale vs focus sur la méthode de manipulation.",
+      "Biais technologique : surévaluation de l'efficacité de l'IA par les militants."
     ],
-    "ce_quil_faut_retenir": "Si la transparence progresse, les chiffres fournis par les leaders de l'IA ne font pas consensus et doivent être croisés avec des audits indépendants pour refléter la réalité de la crise climatique."
+    "ce_quil_faut_retenir": "La montée d'un candidat peut désormais être amplifiée artificiellement par des outils d'IA, rendant la lecture des sondages traditionnels de plus en plus complexe pour les citoyens."
   },
   "dernier_decryptage_slug": null,
   "meta": {
-    "nb_articles_ia": 181,
-    "nb_topics_ia": 78,
+    "nb_articles_ia": 114,
+    "nb_topics_ia": 45,
     "modele": "gemini/gemini-3-flash-preview",
     "version_pipeline": "5.0.0"
   }
