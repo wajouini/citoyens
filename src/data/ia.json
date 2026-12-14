@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-13",
-  "genere_a": "2026-12-13T05:33:54.839Z",
+  "date": "2026-12-14",
+  "genere_a": "2026-12-14T05:34:14.371Z",
   "faits_ia": [
     {
-      "titre": "L'IA, accélérateur ou solution aux cyberattaques ? Le débat au G20",
+      "titre": "L'Australie sous tension : cyberattaques massives et appels à la régulation",
       "sous_section": "regulation",
-      "resume": "En marge du sommet du G20 à Miami, le Premier ministre australien Anthony Albanese a exhorté les leaders de la tech à faire de l'IA un bouclier plutôt qu'un accélérateur de cyberattaques. Cette interpellation intervient alors que des entreprises comme Woolworths subissent encore les contrecoups de piratages massifs perturbant les chaînes d'approvisionnement.",
-      "pourquoi_ca_compte": "Cela souligne la responsabilité des géants de l'IA dans la sécurité nationale et la stabilité économique, au-delà de la simple innovation produit.",
+      "resume": "Le gouvernement australien fait face à une crise majeure après des cyberattaques contre Woolworths (180M$ de pertes) et Australia Post. En réponse, les Verts et le Premier ministre Anthony Albanese appellent à un contrôle urgent de l'IA, exigeant une supervision humaine stricte face à ce que l'opposition qualifie de « tsunami de hacks ».",
+      "pourquoi_ca_compte": "Cette crise illustre comment l'IA peut être militarisée pour paralyser des infrastructures civiles vitales (alimentation, poste), forçant les démocraties à légiférer dans l'urgence pour protéger les données citoyennes.",
       "sources": [
         {
           "nom": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
           "type": "etranger",
           "groupe_media": {
             "nom": "Scott Trust",
@@ -20,28 +20,8 @@
           }
         },
         {
-          "nom": "The Guardian",
-          "url": "https://www.theguardian.com/business/2026/dec/13/woolworths-warns-of-pre-christmas-produce-gaps-as-fallout-from-cyber-attacks-continues",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Scott Trust",
-            "proprietaire": "Scott Trust Limited",
-            "type_proprietaire": "fondation",
-            "orientation": "centre-gauche"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "JD Vance avertit les PDG de l'IA sur les risques de montée du socialisme",
-      "sous_section": "societe",
-      "resume": "Le vice-président américain JD Vance a prévenu les dirigeants d'Anthropic, IBM et JPMorgan que l'IA ne devait pas aggraver les inégalités économiques. Selon lui, si les gains de productivité de l'IA ne profitent pas aux travailleurs via de meilleurs salaires, cela nourrira inévitablement des mouvements socialistes aux États-Unis.",
-      "pourquoi_ca_compte": "C'est une rare critique de la Silicon Valley venant de la droite populiste, liant directement l'adoption de l'IA à la cohésion sociale et à la stabilité politique.",
-      "sources": [
-        {
           "nom": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_vance-warns-against-the-rise-of-socialism-in-us-121226?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate",
           "type": "etranger",
           "groupe_media": {
             "nom": "Al Jazeera Media Network",
@@ -51,123 +31,98 @@
           }
         },
         {
-          "nom": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
+          "nom": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
           "type": "etranger",
           "groupe_media": {
-            "nom": "Scott Trust",
-            "proprietaire": "Scott Trust Limited",
-            "type_proprietaire": "fondation",
-            "orientation": "centre-gauche"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Des jeux vidéo pour piéger et dérailler les cyberattaques assistées par IA",
-      "sous_section": "recherche",
-      "resume": "Des chercheurs de la firme de sécurité Tracebit ont démontré que l'on pouvait détourner des agents IA malveillants de leurs cibles en utilisant des environnements de jeux vidéo. En simulant des vulnérabilités AWS, les chercheurs ont réussi à distraire l'IA en lui faisant privilégier l'interaction avec le jeu plutôt que l'exécution de l'attaque.",
-      "pourquoi_ca_compte": "Cette approche de 'honeypot' (pot de miel) comportemental montre que les failles cognitives des modèles d'IA peuvent être utilisées pour la défense cyber.",
-      "sources": [
-        {
-          "nom": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Vox Media",
-            "proprietaire": "Vox Media Inc.",
+            "nom": "The Register",
+            "proprietaire": "Situation Publishing",
             "type_proprietaire": "independant",
-            "orientation": "centre-gauche"
+            "orientation": "centre"
           }
         }
       ],
-      "lien": null
+      "lien": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks"
     },
     {
-      "titre": "OpenAI critiquée pour sa communication sur l'impact environnemental",
+      "titre": "170 écrivains français se soulèvent contre la « marchandisation » par l'IA",
       "sous_section": "societe",
-      "resume": "Un nouveau rapport d'OpenAI tente de vulgariser sa consommation d'eau et d'électricité en utilisant des analogies comme des 'graines de sésame' ou des 'secondes de télévision'. Les critiques soulignent que cette approche occulte l'impact réel et massif des centres de données sur les ressources locales des communautés où ils sont implantés.",
-      "pourquoi_ca_compte": "La transparence écologique de l'IA est un enjeu démocratique majeur, car la consommation de ressources entre en compétition directe avec les besoins des populations civiles.",
+      "resume": "Des figures majeures de la littérature française, dont Virginie Despentes et Philippe Jaenada, ont publié une tribune dénonçant l'utilisation de leurs œuvres pour entraîner des modèles d'IA sans consentement. Ils réclament une protection de la liberté de création face à l'automatisation de la production intellectuelle.",
+      "pourquoi_ca_compte": "C'est un combat pour la survie économique des auteurs et la préservation de l'originalité humaine face à une industrie technologique qui traite la culture comme une simple donnée d'entraînement.",
       "sources": [
         {
-          "nom": "The Verge",
-          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Vox Media",
-            "proprietaire": "Vox Media Inc.",
-            "type_proprietaire": "independant",
-            "orientation": "centre-gauche"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Bots et vidéos IA : la stratégie numérique agressive de David Lisnard",
-      "sous_section": "societe",
-      "resume": "Une enquête révèle que la montée en puissance de David Lisnard dans les sondages pour 2027 s'appuie sur une utilisation intensive de l'IA par ses militants. L'usage de vidéos générées par IA et la suspicion de réseaux de bots ont permis de gonfler artificiellement sa visibilité médiatique en exploitant les algorithmes des plateformes.",
-      "pourquoi_ca_compte": "Cela pose la question de l'intégrité des processus électoraux face à l'astroturfing (simuler un soutien populaire) automatisé par l'IA.",
-      "sources": [
-        {
-          "nom": "CheckNews",
-          "url": "https://www.liberation.fr/checknews/suspicion-de-bots-videos-ia-et-strategie-agressive-comment-la-bulle-david-lisnard-a-gonfle-en-deux-mois-20261210_QVRBQVF5D5C2NA6LK4YL2BCUVA/",
-          "type": "fact-check",
-          "groupe_media": {
-            "nom": "Libération",
-            "proprietaire": "Fonds de dotation",
-            "type_proprietaire": "fondation",
-            "orientation": "centre-gauche"
-          }
-        },
-        {
-          "nom": "BFM TV",
-          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-sondage-elabe-bfmtv-presidentielle-2027-david-lisnard-continue-sa-progression-et-rivalise-avec-jean-luc-melenchon_VN-202612130063.html",
+          "nom": "L'Humanité",
+          "url": "https://www.humanite.fr/culture-et-savoir/intelligence-artificielle/virginie-despentes-philippe-jaenada-herve-le-tellier-marie-ndiaye-170-ecrivains-font-front-commun-pour-defendre-la-creation-face-a-lia",
           "type": "mainstream",
           "groupe_media": {
-            "nom": "CMA CGM",
-            "proprietaire": "Rodolphe Saadé",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "L'IA incapable de remplacer les humains dans les sondages d'opinion",
-      "sous_section": "recherche",
-      "resume": "Malgré les promesses de réaliser des enquêtes d'opinion rapides via des simulations d'IA, une analyse montre que ces modèles échouent à reproduire la complexité des comportements humains. La simulation des opinions reste grandement limitée par les biais intrinsèques des modèles et l'absence de contexte social réel.",
-      "pourquoi_ca_compte": "Pour le citoyen, cela signifie que la mesure de la 'volonté populaire' ne peut pas encore être automatisée sans risque de distorsion majeure de la réalité.",
-      "sources": [
-        {
-          "nom": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/ecologie/121226/sondages-l-intelligence-artificielle-n-arrive-pas-nous-remplacer",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Mediapart",
-            "proprietaire": "Fonds pour une presse libre",
-            "type_proprietaire": "fondation",
+            "nom": "L'Humanité",
+            "proprietaire": "Société des lecteurs et salariés",
+            "type_proprietaire": "cooperative",
             "orientation": "gauche"
           }
         }
       ],
-      "lien": null
+      "lien": "https://www.humanite.fr/culture-et-savoir/intelligence-artificielle/virginie-despentes-philippe-jaenada-herve-le-tellier-marie-ndiaye-170-ecrivains-font-front-commun-pour-defendre-la-creation-face-a-lia"
     },
     {
-      "titre": "Cyberattaque majeure à la Direction générale du Trésor français",
-      "sous_section": "regulation",
-      "resume": "Une faille critique dans un logiciel Microsoft a permis une intrusion dans le système d'information du Trésor français. Cette attaque souligne la vulnérabilité persistante des institutions financières étatiques face à des acteurs malveillants utilisant des outils d'exploitation de plus en plus sophistiqués.",
-      "pourquoi_ca_compte": "La sécurité des données financières de l'État est un pilier de la souveraineté ; une telle brèche menace la confidentialité des politiques économiques.",
+      "titre": "L'IA bouscule les mathématiques : entre tsunami et nouveaux outils",
+      "sous_section": "recherche",
+      "resume": "La capacité de l'IA à démontrer des théorèmes complexes en quelques minutes ébranle la communauté scientifique. Si certains y voient un gain d'efficacité, d'autres s'interrogent sur la valeur d'une preuve mathématique qu'aucun cerveau humain ne peut comprendre ou vérifier intégralement.",
+      "pourquoi_ca_compte": "Cela pose la question du rôle de l'humain dans la recherche fondamentale : l'IA doit-elle être un outil de validation ou peut-elle devenir la source d'une connaissance qui nous dépasse ?",
       "sources": [
         {
-          "nom": "Next",
-          "url": "https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/",
+          "nom": "L'Obs",
+          "url": "https://www.nouvelobs.com/economie/20261213.OBS222691/l-ia-va-t-elle-remplacer-les-mathematiciens-aucun-chercheur-ne-pouvait-imaginer-ce-tsunami.html",
+          "type": "mainstream",
+          "groupe_media": null
+        },
+        {
+          "nom": "The Conversation FR",
+          "url": "https://theconversation.com/non-lia-na-pas-encore-tue-les-maths-298647",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "The Conversation",
+            "proprietaire": "Consortium d'universités",
+            "type_proprietaire": "fondation",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": "https://theconversation.com/non-lia-na-pas-encore-tue-les-maths-298647"
+    },
+    {
+      "titre": "Alerte sur la « bombe écologique » des data centers",
+      "sous_section": "societe",
+      "resume": "Une analyse approfondie pointe du doigt le coût environnemental caché de l'explosion de l'IA. La consommation massive d'électricité, de minéraux critiques et d'eau pour le refroidissement des centres de données devient une menace directe pour les objectifs climatiques.",
+      "pourquoi_ca_compte": "Le citoyen doit arbitrer entre le confort des services IA et l'épuisement des ressources naturelles, alors que ces infrastructures entrent en compétition avec les besoins domestiques en énergie.",
+      "sources": [
+        {
+          "nom": "Reporterre",
+          "url": "https://reporterre.net/Intelligence-artificielle-tout-comprendre-a-cette-bombe-ecologique",
           "type": "investigation",
           "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
+            "nom": "Reporterre",
+            "proprietaire": "Association La Pile",
+            "type_proprietaire": "independant",
+            "orientation": "gauche"
+          }
+        }
+      ],
+      "lien": "https://reporterre.net/Intelligence-artificielle-tout-comprendre-a-cette-bombe-ecologique"
+    },
+    {
+      "titre": "Guerre des puces : les processeurs chinois et coréens défient le marché",
+      "sous_section": "business",
+      "resume": "De nouvelles puces d'IA provenant de Chine et de Corée du Sud émergent pour contester l'hégémonie occidentale. Ce développement s'inscrit dans une course mondiale à la souveraineté technologique, indispensable pour faire tourner les grands modèles de demain.",
+      "pourquoi_ca_compte": "La dépendance à une seule source de matériel (souvent américaine) est un risque géopolitique ; la diversification des fournisseurs pourrait rebattre les cartes de la puissance économique.",
+      "sources": [
+        {
+          "nom": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "The Register",
+            "proprietaire": "Situation Publishing",
             "type_proprietaire": "independant",
             "orientation": "centre"
           }
@@ -176,34 +131,76 @@
       "lien": null
     },
     {
-      "titre": "Risque informationnel : les entreprises encore sous-protégées",
-      "sous_section": "business",
-      "resume": "Des experts du BCG et de Sopra Steria alertent sur le manque de préparation des entreprises face au risque informationnel. Malgré l'omniprésence de l'IA, le niveau de protection contre la désinformation et le vol de données stratégiques reste insuffisant dans de nombreux secteurs.",
-      "pourquoi_ca_compte": "L'incapacité des entreprises à gérer l'information peut entraîner des faillites ou des manipulations de marché impactant l'emploi.",
+      "titre": "Frappe iranienne au Koweït : l'IA et les drones au cœur du conflit",
+      "sous_section": "annonces",
+      "resume": "L'Iran affirme avoir ciblé un centre de contrôle de drones américains au Koweït. Cette attaque souligne l'importance stratégique des centres de communication et de guidage automatisés dans les guerres modernes, où l'IA pilote les vecteurs d'attaque.",
+      "pourquoi_ca_compte": "L'automatisation du champ de bataille réduit le temps de décision humaine, augmentant le risque d'escalade incontrôlée dans des zones de haute tension.",
       "sources": [
         {
-          "nom": "BFM Business",
-          "url": "https://www.bfmtv.com/economie/replay-emissions/bfm-strategie/bfm-strategie-cours-n-383-risque-informationnel-ou-en-sont-les-entreprises-12-12_EN-202612120304.html",
+          "nom": "France 24 FR",
+          "url": "https://www.france24.com/fr/moyen-orient/20261214-en-direct-iran-cible-koweit-centre-controle-drones-americains-gaza-israel",
           "type": "mainstream",
           "groupe_media": {
-            "nom": "CMA CGM",
-            "proprietaire": "Rodolphe Saadé",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
+            "nom": "France Médias Monde",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Al Jazeera Media Network",
+            "proprietaire": "État du Qatar",
+            "type_proprietaire": "etat",
+            "orientation": "variable"
           }
         }
       ],
-      "lien": null
+      "lien": "https://www.france24.com/fr/moyen-orient/20261214-en-direct-iran-cible-koweit-centre-controle-drones-americains-gaza-israel"
     },
     {
-      "titre": "Vulnérabilité Taproot : Ledger appelle à déplacer les fonds Bitcoin",
+      "titre": "L'e-sport féminin en Corée : briser le plafond de verre technologique",
+      "sous_section": "societe",
+      "resume": "En Corée du Sud, des camps d'entraînement se multiplient pour faire émerger des joueuses professionnelles dans un milieu dominé par les hommes. Ce mouvement utilise les plateformes numériques pour promouvoir l'égalité dans un secteur pesant des milliards.",
+      "pourquoi_ca_compte": "L'e-sport est souvent le premier contact des jeunes avec les technologies de pointe ; l'inclusion des femmes y est un indicateur de l'équité dans le futur secteur de la tech.",
+      "sources": [
+        {
+          "nom": "France 24 EN",
+          "url": "https://www.france24.com/en/south-korea-s-female-gamers-challenge-male-dominated-esports",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "France Médias Monde",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "France 24 FR",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-e-sport-en-cor%C3%A9e-du-sud-un-camp-d-entra%C3%AEnement-pour-faire-%C3%A9merger-les-joueuses-fran%C3%A7aises",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "France Médias Monde",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": "https://www.france24.com/en/south-korea-s-female-gamers-challenge-male-dominated-esports"
+    },
+    {
+      "titre": "Justice et GTA VI : la musique à l'ère de la production massive",
       "sous_section": "annonces",
-      "resume": "Le fabricant de portefeuilles crypto Ledger a confirmé une faille dans les anciennes versions de son application Bitcoin concernant les adresses Taproot (bc1p). Les utilisateurs concernés sont invités à déplacer leurs fonds pour éviter tout risque d'exploitation malveillante.",
-      "pourquoi_ca_compte": "Cela rappelle que même les solutions de stockage à froid ('cold storage') ne sont pas exemptes de bugs logiciels nécessitant une vigilance constante des utilisateurs.",
+      "resume": "Le duo français Justice a composé pour le jeu GTA VI une quantité de musique supérieure à l'ensemble de leurs albums précédents réunis. Ce projet illustre la fusion croissante entre industries culturelles et technologies de divertissement à grande échelle.",
+      "pourquoi_ca_compte": "Le jeu vidéo devient le premier vecteur de diffusion culturelle, surpassant les formats traditionnels grâce à des capacités de stockage et de rendu démultipliées.",
       "sources": [
         {
           "nom": "The Verge",
-          "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+          "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
           "type": "etranger",
           "groupe_media": {
             "nom": "Vox Media",
@@ -213,17 +210,17 @@
           }
         }
       ],
-      "lien": null
+      "lien": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview"
     },
     {
-      "titre": "Switch 2 : premiers tests d'accessoires pour la nouvelle console",
+      "titre": "Sega interroge le public sur le futur de ses franchises",
       "sous_section": "annonces",
-      "resume": "Alors que la sortie de la Nintendo Switch 2 approche, les premiers tests de protections d'écran permettent de confirmer indirectement certaines dimensions de l'appareil. Les experts recommandent déjà des modèles spécifiques (brillants ou mats) pour optimiser la lisibilité du nouvel écran.",
-      "pourquoi_ca_compte": "L'écosystème tech autour du jeu vidéo reste un moteur économique majeur pour le secteur grand public.",
+      "resume": "Sega lance un vote mondial pour décider quelle franchise historique relancer en 2027. Cette stratégie de 'crowdsourcing' de décisions éditoriales marque une volonté d'utiliser les données des utilisateurs pour minimiser les risques financiers.",
+      "pourquoi_ca_compte": "Cela montre comment l'industrie de la tech délaisse l'intuition créative pour une gestion pilotée par les données et les préférences algorithmiques des fans.",
       "sources": [
         {
           "nom": "The Verge",
-          "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+          "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
           "type": "etranger",
           "groupe_media": {
             "nom": "Vox Media",
@@ -233,62 +230,87 @@
           }
         }
       ],
-      "lien": null
+      "lien": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027"
+    },
+    {
+      "titre": "Nintendo Switch 2 : offensive commerciale avant les fêtes",
+      "sous_section": "business",
+      "resume": "Nintendo multiplie les promotions sur ses bundles Switch 2 pour dominer le marché des cadeaux technologiques de fin d'année. La firme japonaise mise sur le hardware pour maintenir son écosystème face à la concurrence des plateformes mobiles.",
+      "pourquoi_ca_compte": "Le contrôle du hardware reste le nerf de la guerre pour imposer des standards de consommation numérique aux familles.",
+      "sources": [
+        {
+          "nom": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Vox Media",
+            "proprietaire": "Vox Media Inc.",
+            "type_proprietaire": "independant",
+            "orientation": "centre-gauche"
+          }
+        }
+      ],
+      "lien": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026"
     }
   ],
   "regard_croise_ia": {
-    "sujet": "L'IA comme levier de manipulation politique pour David Lisnard",
-    "contexte": "Alors que David Lisnard progresse dans les sondages pour la présidentielle 2027, des révélations sur l'usage massif d'IA et de bots par ses soutiens émergent.",
+    "sujet": "La crise des cyberattaques et la régulation de l'IA en Australie",
+    "contexte": "L'Australie subit une série d'attaques informatiques majeures (Australia Post exposant les données de millions de citoyens, tandis que le gouvernement rencontre les leaders d'OpenAI et Anthropic.",
     "couvertures": [
       {
-        "source": "CheckNews (Libération)",
-        "type": "fact-check",
-        "angle": "Enquête sur les mécanismes de manipulation numérique et l'usage de l'IA générative.",
-        "ton": "critique",
-        "url": "https://www.liberation.fr/checknews/suspicion-de-bots-videos-ia-et-strategie-agressive-comment-la-bulle-david-lisnard-a-gonfle-en-deux-mois-20261210_QVRBQVF5D5C2NA6LK4YL2BCUVA/",
-        "citation_cle": "Davantage qu’une manipulation des plateformes, le candidat [...] a bénéficié de militants organisés et utilisant frénétiquement l’IA.",
-        "groupe_media": null
-      },
-      {
-        "source": "BFM TV",
-        "type": "mainstream",
-        "angle": "Analyse des résultats de sondage et de la progression électorale.",
-        "ton": "factuel",
-        "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-sondage-elabe-bfmtv-presidentielle-2027-david-lisnard-continue-sa-progression-et-rivalise-avec-jean-luc-melenchon_VN-202612130063.html",
-        "citation_cle": "David Lisnard continue sa progression et rivalise avec Jean-Luc Mélenchon.",
+        "source": "The Guardian",
+        "type": "fondation",
+        "angle": "Politique et législatif",
+        "ton": "engagé",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
+        "citation_cle": "Gagner avec notre survie : les Verts appellent à des contrôles urgents de l'IA.",
         "groupe_media": {
-          "nom": "CMA CGM",
-          "proprietaire": "Rodolphe Saadé",
-          "type_proprietaire": "milliardaire",
-          "orientation": "centre-droit"
+          "nom": "Scott Trust",
+          "proprietaire": "Scott Trust Limited",
+          "type_proprietaire": "fondation",
+          "orientation": "centre-gauche"
         }
       },
       {
-        "source": "Mediapart",
-        "type": "investigation",
-        "angle": "Limites de l'IA à simuler l'opinion humaine réelle face aux sondages.",
-        "ton": "neutre",
-        "url": "https://www.mediapart.fr/journal/ecologie/121226/sondages-l-intelligence-artificielle-n-arrive-pas-nous-remplacer",
-        "citation_cle": "La simulation de nos comportements ou de nos opinions est grandement limitée.",
+        "source": "Al Jazeera",
+        "type": "etat",
+        "angle": "Sécurité et souveraineté",
+        "ton": "alarmiste",
+        "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate",
+        "citation_cle": "L'Australie est 'sous siège cyber' alors que les données de millions de personnes sont exposées.",
         "groupe_media": {
-          "nom": "Mediapart",
-          "proprietaire": "Fonds pour une presse libre",
-          "type_proprietaire": "fondation",
-          "orientation": "gauche"
+          "nom": "Al Jazeera Media Network",
+          "proprietaire": "État du Qatar",
+          "type_proprietaire": "etat",
+          "orientation": "variable"
+        }
+      },
+      {
+        "source": "The Register",
+        "type": "independant",
+        "angle": "Technique et opérationnel",
+        "ton": "factuel",
+        "url": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
+        "citation_cle": "Woolworths utilise des 'procédures manuelles' pour acheminer la nourriture après les cyberattaques.",
+        "groupe_media": {
+          "nom": "The Register",
+          "proprietaire": "Situation Publishing",
+          "type_proprietaire": "independant",
+          "orientation": "centre"
         }
       }
     ],
-    "analyse_coherence": "On observe une tension forte entre la réalité des sondages (BFM TV) et les méthodes utilisées pour influencer ces mêmes sondages ou la perception du public (CheckNews). Alors que les médias mainstream rapportent une progression 'organique' de Lisnard, le fact-checking de Libération démontre une stratégie industrielle d'utilisation de l'IA pour saturer l'espace numérique. Mediapart, de son côté, apporte une nuance scientifique : si l'IA peut simuler du bruit numérique (bots), elle reste incapable de modéliser fidèlement les intentions de vote réelles. La cohérence éditoriale globale suggère que nous entrons dans l'ère de la 'campagne permanente automatisée', où la visibilité médiatique est de plus en plus décorrélée de l'adhésion populaire réelle.",
+    "analyse_coherence": "La couverture médiatique de cette crise révèle un consensus sur la gravité de la situation, mais des nuances marquées selon l'angle. The Guardian se concentre sur l'échec politique et l'urgence de réformer le droit d'auteur et les contrôles de l'IA, pointant une tension entre le gouvernement et les Verts. Al Jazeera adopte une posture plus dramatique, utilisant un vocabulaire guerrier ('sous siège', 'tsunami de hacks') pour souligner la vulnérabilité nationale. À l'inverse, The Register reste très pragmatique, décrivant les conséquences physiques concrètes (le retour au papier pour la logistique des supermarchés). On observe un paradoxe : alors que le gouvernement discute avec les géants de l'IA (Anthropic, la réalité du terrain montre une infrastructure numérique incapable de résister à des attaques potentiellement dopées par ces mêmes technologies.",
     "biais_detectes": [
-      "Biais de cadrage : focus sur la performance électorale vs focus sur la méthode de manipulation.",
-      "Biais technologique : surévaluation de l'efficacité de l'IA par les militants."
+      "Biais de dramatisation (Al Jazeera) utilisant des métaphores de catastrophe naturelle.",
+      "Biais de focalisation politique (The Guardian) centré sur les jeux de pouvoir au Parlement."
     ],
-    "ce_quil_faut_retenir": "La montée d'un candidat peut désormais être amplifiée artificiellement par des outils d'IA, rendant la lecture des sondages traditionnels de plus en plus complexe pour les citoyens."
+    "ce_quil_faut_retenir": "L'IA est perçue à la fois comme la menace (facilitateur de cyberattaques) et comme l'interlocuteur nécessaire du gouvernement, créant une dépendance dangereuse vis-à-vis des entreprises privées pour assurer la sécurité publique."
   },
   "dernier_decryptage_slug": null,
   "meta": {
-    "nb_articles_ia": 114,
-    "nb_topics_ia": 45,
+    "nb_articles_ia": 124,
+    "nb_topics_ia": 38,
     "modele": "gemini/gemini-3-flash-preview",
     "version_pipeline": "5.0.0"
   }
