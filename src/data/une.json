@@ -1,36 +1,41 @@
 {
   "sujet_du_jour": {
-    "titre": "Tesla : feu vert européen pour la conduite assistée malgré les alertes",
-    "rubrique": "tech",
-    "pourquoi_important": "C'est une étape cruciale pour l'autonomie automobile en Europe, marquant la victoire du lobbying de Tesla sur les régulations nationales.",
+    "titre": "Procès Bolloré : 4 ans de prison avec sursis requis pour corruption au Togo",
+    "rubrique": "economie",
+    "pourquoi_important": "Le Parquet national financier demande l'écartement immédiat de Vincent Bolloré de la direction de son empire, une décision sans précédent pour un capitaine d'industrie français.",
     "faits": [
-      "Le comité technique des véhicules à moteur (TCMV) de l'UE a validé le 15 décembre 2026 le système « Tesla Assisted Driving ».",
-      "La France, initialement réticente, a finalement voté en faveur de cette homologation début décembre (L'Humanité).",
-      "L'autorité néerlandaise RDW servira de porte d'entrée pour une réception UE par type, valable sur tout le continent (Agence Europe.",
-      "Le déploiement commercial est prévu après la publication formelle de la décision par la Commission en janvier 2027 (Next)."
+      "Le Parquet national financier (PNF) a requis 4 ans de prison avec sursis et l'amende maximale de 375 000 euros contre Vincent Bolloré.",
+      "Une interdiction de gérer des sociétés pendant 5 ans avec exécution provisoire a été demandée, ce qui l'obligerait à quitter ses fonctions même en cas d'appel.",
+      "L'homme d'affaires est jugé pour avoir financé la campagne présidentielle de Faure Gnassingbé au Togo en 2010 en échange de concessions portuaires.",
+      "La défense doit plaider ce jeudi 17 décembre avant la mise en délibéré de l'affaire."
     ],
-    "contexte": "Après des années de pressions, Tesla obtient une dérogation au titre du règlement (UE) 2018/858 pour ses nouvelles technologies. Jusqu'ici, le constructeur d'Elon Musk devait négocier des autorisations pays par pays. Ce vote unifie le marché européen pour Tesla, bien que des experts et médias (Libération, La Croix) soulignent que des questions de sécurité et de responsabilité juridique restent en suspens malgré les garde-fous techniques imposés.",
+    "contexte": "Après l'échec d'une procédure de plaider-coupable en 2021, Vincent Bolloré fait face à la 32e chambre correctionnelle de Paris. Le dossier porte sur des avantages en communication politique fournis via Euro RSCG au président togolais. Cette affaire illustre les dérives persistantes des relations entre grands groupes français et pouvoirs politiques sur le continent africain, souvent qualifiées de pratiques néocoloniales.",
     "sources": [
       {
-        "nom": "Commission européenne (CIRCABC)",
-        "url": "https://circabc.europa.eu/sd/a/cd7afd62-f795-4439-b14f-f7271f3fbd57/Draft%20Agenda%20TCMV%2015.12.2026.pdf",
-        "type": "institutionnel",
-        "groupe_media": null
-      },
-      {
-        "nom": "Next",
-        "url": "https://next.ink/274115/la-conduite-assistee-de-tesla-obtient-le-feu-vert-des-etats-membres-de-lue/",
+        "nom": "Mediapart",
+        "url": "https://www.mediapart.fr/journal/france/171226/corruption-au-togo-le-parquet-veut-ecarter-vincent-bollore-de-son-empire",
         "type": "investigation",
         "groupe_media": {
-          "nom": "Next (ex-Next INpact)",
-          "proprietaire": "Équipe fondatrice",
-          "type_proprietaire": "independant",
-          "orientation": "centre"
+          "nom": "Mediapart",
+          "proprietaire": "Fonds pour une presse libre",
+          "type_proprietaire": "fondation",
+          "orientation": "gauche"
+        }
+      },
+      {
+        "nom": "Le Monde",
+        "url": "https://www.lemonde.fr/societe/article/2026/12/17/la-lourde-charge-du-parquet-national-financier-contre-vincent-bollore-juge-pour-corruption-au-togo_6822358_3224.html",
+        "type": "mainstream",
+        "groupe_media": {
+          "nom": "Groupe Le Monde",
+          "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+          "type_proprietaire": "milliardaire",
+          "orientation": "centre-droit"
         }
       },
       {
         "nom": "Libération",
-        "url": "https://www.liberation.fr/economie/transports/conduite-assistee-les-vingt-sept-ouvrent-la-voie-a-tesla-pour-deployer-sa-technologie-en-france-et-dans-le-reste-de-leurope-20261215_SY4J5GJUP5HUZKZ6JXRU7AC2E4/",
+        "url": "https://www.liberation.fr/societe/police-justice/quatre-ans-de-prison-avec-sursis-requis-contre-vincent-bollore-lors-de-son-proces-pour-corruption-20261216_JJ5PN62JGFDFBN7A6JO364AUHQ/",
         "type": "mainstream",
         "groupe_media": {
           "nom": "Libération",
@@ -40,39 +45,23 @@
         }
       },
       {
-        "nom": "L'Humanité",
-        "url": "https://www.humanite.fr/social-et-economie/automobile/conduite-assistee-en-europe-a-bruxelles-la-france-change-davis-et-soutient-le-systeme-tesla",
-        "type": "mainstream",
-        "groupe_media": {
-          "nom": "L'Humanité",
-          "proprietaire": "Société des lecteurs et salariés",
-          "type_proprietaire": "cooperative",
-          "orientation": "gauche"
-        }
-      },
-      {
-        "nom": "La Croix",
-        "url": "https://www.la-croix.com/culture/serie-harry-potter-5-chiffres-abracadabrantesques-sur-le-succes-magique-de-la-franchise-20261215",
-        "type": "mainstream"
+        "nom": "Tribunal de Paris (PNF)",
+        "url": "https://www.tribunal-de-paris.justice.fr/sites/default/files/2026-11/261118_CP%20ACCREDITATION%20PROCES%20PNF%207-17%20d%C3%A9cembre%202026.pdf",
+        "type": "institutionnel",
+        "groupe_media": null
       }
     ],
-    "lien": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving"
+    "lien": null
   },
   "france": [
     {
-      "titre": "Sanction record contre CNews pour manquements répétés",
+      "titre": "Violences policières : la LDH publie un bilan alarmant",
       "rubrique": "societe",
-      "resume": "L'Arcom a infligé deux amendes totalisant 650 000 € à CNews pour incitation à la haine et défaut d'honnêteté de l'information. La chaîne devra également lire un communiqué judiciaire à l'antenne (Arcom, Mediapart). En 2026, CNews a accumulé 17 sanctions, un niveau inédit pour un média audiovisuel français (Les Décodeurs).",
+      "resume": "La Ligue des droits de l'homme (LDH) a recensé 431 témoignages de violences physiques, insultes et atteintes sexuelles imputées aux forces de l'ordre lors des récentes mobilisations sociales. Seules 6% des victimes ont porté plainte, illustrant une défiance profonde envers l'institution judiciaire.",
       "sources": [
         {
-          "nom": "Arcom",
-          "url": "https://www.arcom.fr/presse/larcom-impose-cnews-deux-amendes-dun-montant-total-de-650-000-euros-ainsi-que-la-lecture-dun-communique-lantenne",
-          "type": "institutionnel",
-          "groupe_media": null
-        },
-        {
           "nom": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/economie-et-social/151226/l-arcom-passe-timidement-un-cap-dans-les-sanctions-contre-cnews",
+          "url": "https://www.mediapart.fr/journal/france/171226/violences-policieres-contre-le-mouvement-social-la-ligue-des-droits-humains-tire-un-premier-bilan-inquieta",
           "type": "investigation",
           "groupe_media": {
             "nom": "Mediapart",
@@ -82,9 +71,9 @@
           }
         },
         {
-          "nom": "Les Décodeurs",
-          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/14/cnews-combien-de-sanctions-l-arcom-a-t-elle-prononcees-contre-la-chaine_6821606_4355770.html",
-          "type": "fact-check",
+          "nom": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/17/violences-policieres-la-ligue-des-droits-de-l-homme-tente-de-faire-le-difficile-recensement-des-blesses-des-mobilisations-sociales_6822507_3224.html",
+          "type": "mainstream",
           "groupe_media": {
             "nom": "Groupe Le Monde",
             "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
@@ -93,79 +82,16 @@
           }
         }
       ],
-      "lien": null
+      "lien": "https://www.ldh-france.org/stop-violences-policieres/"
     },
     {
-      "titre": "Airbags Takata : Stellantis accepte d'indemniser les victimes",
-      "rubrique": "economie",
-      "resume": "Un accord homologué par la justice entre Stellantis et l'association Que Choisir Ensemble prévoit des indemnités allant jusqu'à 580 euros par mois pour les conducteurs de Citroën, DS et Opel immobilisées (L'Humanité). Cette mesure vise à compenser les délais de remplacement des airbags défectueux qui ont paralysé des milliers d'automobilistes (La Croix).",
-      "sources": [
-        {
-          "nom": "L'Humanité",
-          "url": "https://www.humanite.fr/societe/libertes-publiques/a-paris-le-tribunal-annule-larrete-de-la-prefecture-qui-interdisait-les-rassemblements-lyceens",
-          "type": "mainstream"
-        },
-        {
-          "nom": "La Croix",
-          "url": "https://www.la-croix.com/culture/serie-harry-potter-5-chiffres-abracadabrantesques-sur-le-succes-magique-de-la-franchise-20261215",
-          "type": "mainstream"
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "LFI et Écologistes scellent leur alliance pour 2027",
+      "titre": "Affaire des assistants RN : Marine Le Pen fixée avant la présidentielle",
       "rubrique": "politique",
-      "resume": "Marine Tondelier et Clémence Guetté (LFI) ont tenu leur premier meeting commun à Lille pour afficher un front uni contre le Rassemblement National (Libération). Malgré des tensions internes, les deux formations affirment que l'union de la gauche radicale et de l'écologie peut remporter la présidentielle (Sud-Ouest).",
-      "sources": [
-        {
-          "nom": "Libération",
-          "url": "https://www.liberation.fr/politique/elections/a-bordeaux-les-insoumis-intimides-par-un-groupuscule-dextreme-droite-voila-a-quoi-ca-mene-de-mettre-un-signe-egal-entre-eux-et-nous-20261216_3LZBRZZHXJA6RKVVEKFWQUYUME/",
-          "type": "mainstream"
-        },
-        {
-          "nom": "Sud-Ouest",
-          "url": "https://www.sudouest.fr/international/cuba-grace-presidentielle-annoncee-pour-plus-de-700-prisonniers-a-l-occasion-des-fetes-de-noel-31936878.php",
-          "type": "mainstream"
-        }
-      ],
-      "lien": null
-    }
-  ],
-  "monde": [
-    {
-      "titre": "Les géants de l'IA s'unissent contre la désinformation russe",
-      "pays": "International",
-      "resume": "OpenAI, Anthropic et Meta ont démantelé une vaste campagne de recrutement de l'armée russe utilisant leurs services d'IA pour cibler des combattants étrangers (Sud-Ouest). Les firmes tech affirment avoir identifié des réseaux sophistiqués manipulant l'opinion pour soutenir l'effort de guerre en Ukraine (Al Jazeera).",
-      "sources": [
-        {
-          "nom": "Sud-Ouest",
-          "url": "https://www.sudouest.fr/international/desinformation-comment-openai-anthropic-et-meta-se-sont-allies-pour-contrer-une-campagne-de-recrutement-de-l-armee-russe-31933093.php",
-          "type": "mainstream",
-          "groupe_media": null
-        },
-        {
-          "nom": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Al Jazeera Media Network",
-            "proprietaire": "État du Qatar",
-            "type_proprietaire": "etat",
-            "orientation": "variable"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Corruption en Espagne : 12 ans de prison pour l'ex-ministre Díaz",
-      "pays": "Espagne",
-      "resume": "Jorge Fernández Díaz, ancien ministre de l'Intérieur de Mariano Rajoy, a été condamné pour détournement de fonds publics et usage de police clandestine (L'Humanité). Il est accusé d'avoir orchestré une opération illégale pour détruire des preuves compromettantes pour le Parti Populaire (Al Jazeera).",
+      "resume": "La Cour de cassation a rejeté la QPC de Marine Le Pen, ouvrant la voie à un examen de son pourvoi le 4 mars 2027. La décision définitive, attendue début avril, pourrait confirmer son inéligibilité à quelques jours du premier tour de l'élection présidentielle.",
       "sources": [
         {
           "nom": "L'Humanité",
-          "url": "https://www.humanite.fr/monde/espagne/espagne-un-ancien-ministre-de-linterieur-de-mariano-rajoy-condamne-a-12-ans-de-prison",
+          "url": "https://www.humanite.fr/politique/election-presidentielle/la-cour-de-cassation-rejette-les-qpc-du-rn-marine-le-pen-reste-candidate-en-sursis",
           "type": "mainstream",
           "groupe_media": {
             "nom": "L'Humanité",
@@ -173,10 +99,41 @@
             "type_proprietaire": "cooperative",
             "orientation": "gauche"
           }
-        },
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Économie : l'Insee prévoit une « morosité tenace »",
+      "rubrique": "economie",
+      "resume": "Malgré un léger rebond industriel porté par l'aéronautique et le naval, l'Insee alerte sur une consommation des ménages atone. La France devrait échapper à la récession fin 2026, mais les perspectives pour 2027 restent marquées par une croissance fragile.",
+      "sources": [],
+      "lien": null
+    }
+  ],
+  "monde": [
+    {
+      "titre": "Trump bloque la transparence sur l'affaire Epstein",
+      "pays": "États-Unis",
+      "resume": "In extremis, Donald Trump a opposé son veto à une loi adoptée à la quasi-unanimité par le Congrès. Le texte visait à contraindre le ministère de la Justice à publier les dossiers confidentiels liés au réseau pédocriminel de Jeffrey Epstein.",
+      "sources": [
+        {
+          "nom": "France 24",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261217-trump-met-son-veto-%C3%A0-une-loi-sur-la-transparence-de-documents-li%C3%A9s-%C3%A0-epstein",
+          "type": "mainstream",
+          "groupe_media": null
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Accord commercial historique entre l'UE et l'Inde",
+      "pays": "Inde / Union Européenne",
+      "resume": "Après 20 ans de négociations, un pacte de libre-échange couvrant un marché de 2 milliards d'habitants a été signé à Bruxelles. L'accord vise à doper les échanges technologiques et agricoles, malgré les craintes de certains secteurs européens.",
+      "sources": [
         {
           "nom": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people",
           "type": "etranger",
           "groupe_media": {
             "nom": "Al Jazeera Media Network",
@@ -184,175 +141,160 @@
             "type_proprietaire": "etat",
             "orientation": "variable"
           }
+        },
+        {
+          "nom": "La Croix",
+          "url": "https://www.la-croix.com/economie/l-accord-de-tous-les-accords-lue-et-linde-scellent-un-pacte-commercial-historique-20261216",
+          "type": "mainstream",
+          "groupe_media": null
         }
       ],
       "lien": null
     }
   ],
   "regard_croise": {
-    "sujet": "Jean-Luc Mélenchon et les accusations d'antisémitisme",
-    "rubrique": "politique",
-    "contexte": "Dans un climat de tension politique extrême, Jean-Luc Mélenchon est au centre de débats virulents sur l'antisémitisme, cristallisant les divisions au sein de la gauche et les attaques de la majorité présidentielle.",
+    "sujet": "Hommage à Ginette Kolinka et présence du Rassemblement National",
+    "rubrique": "societe",
+    "contexte": "Emmanuel Macron préside ce jeudi une cérémonie nationale pour Ginette Kolinka, rescapée d'Auschwitz. La famille a exprimé son souhait de ne pas voir le RN présent, mais le parti a maintenu sa participation.",
     "couvertures": [
       {
-        "source": "Mediapart",
-        "type": "investigation",
-        "angle": "Appel à la clarté nécessaire pour éviter le piège tendu par le macronisme tout en combattant les préjugés.",
-        "ton": "critique",
-        "url": "https://www.mediapart.fr/journal/culture-et-idees/151226/face-l-antisemitisme-l-urgence-de-la-clarte",
-        "citation_cle": "Il faut exiger des clarifications de Jean-Luc Mélenchon au risque d’offrir l’Élysée à un parti cofondé par d’anciens Waffen-SS.",
-        "auteur": "Lénaïg Bredoux, Joseph Confavreux",
-        "proprietaire_contexte": "Fonds pour une presse libre (indépendant)",
-        "orientation_source": "Gauche, investigation",
+        "source": "BFM TV",
+        "type": "mainstream",
+        "angle": "Focus sur la rupture familiale provoquée par la présence du RN.",
+        "ton": "factuel",
+        "url": "https://www.bfmtv.com/societe/direct-emmanuel-macron-preside-ce-jeudi-l-hommage-national-a-ginette-kolina-en-presence-du-rn_LN-202612170182.html",
+        "citation_cle": "Un de ses petits-fils annonce qu'il n'y assistera pas en raison de la présence du RN.",
+        "auteur": null,
+        "proprietaire_contexte": "Rodolphe Saadé (CMA CGM)",
+        "orientation_source": "Centre-droit",
         "groupe_media": {
-          "nom": "Mediapart",
-          "proprietaire": "Fonds pour une presse libre",
-          "type_proprietaire": "fondation",
-          "orientation": "gauche"
+          "nom": "CMA CGM",
+          "proprietaire": "Rodolphe Saadé",
+          "type_proprietaire": "milliardaire",
+          "orientation": "centre-droit"
         }
       },
       {
-        "source": "Arrêt sur images",
-        "type": "investigation",
-        "angle": "Analyse médiatique de la façon dont les propos de Mélenchon sont traités et instrumentalisés.",
-        "ton": "factuel",
-        "url": "https://www.arretsurimages.net/emissions/le-7-8-la-matinale-dasi/7-8-15-decembre-melenchon-questions-sur-lantisemitisme",
-        "citation_cle": "Mélenchon, questions sur l'antisémitisme.",
-        "auteur": null,
-        "proprietaire_contexte": "Indépendant",
-        "orientation_source": "Analyse des médias",
+        "source": "France 24",
+        "type": "mainstream",
+        "angle": "Mise en avant du dilemme protocolaire face à la volonté de la famille.",
+        "ton": "neutre",
+        "url": "https://www.france24.com/fr/france/20261217-emmanuel-macron-pr%C3%A9side-la-c%C3%A9r%C3%A9monie-d-hommage-%C3%A0-ginette-kolinka-en-pr%C3%A9sence-du-rn",
+        "citation_cle": "Une présence qui a conduit Roman, un des petits-fils, à refuser de se rendre à cet hommage.",
+        "auteur": "FRANCE 24",
+        "proprietaire_contexte": "État français",
+        "orientation_source": "Service public",
         "groupe_media": null
       }
     ],
-    "analyse_coherence": "L'analyse des couvertures révèle une fracture nette dans le traitement médiatique. Mediapart adopte une position d'exigence éthique, refusant le 'both-sidesism' mais pressant Mélenchon de lever toute ambiguïté pour ne pas fragiliser la lutte contre l'extrême droite. À l'inverse, une partie de la presse mainstream (non citée ici mais évoquée par Mediapart) tend à assimiler la critique du gouvernement à de l'antisémitisme, un amalgame dénoncé comme un 'piège macroniste'. Le double standard est flagrant : alors que le passé du RN est souvent minimisé ou 'normalisé' dans certains médias du groupe Bolloré ou même au Monde (selon la grille de lecture de Citoyens.ai), chaque mot de Mélenchon est passé au crible d'une suspicion systématique. Arrêt sur images souligne cette disproportion, montrant que le débat est devenu un outil de disqualification politique plutôt qu'une analyse de fond sur les préjugés réels. La cohérence éditoriale exige ici de distinguer la critique légitime de l'antisémitisme des opérations de communication politique visant à fracturer le front populaire.",
+    "analyse_coherence": "La couverture médiatique de cet hommage révèle une tension entre le respect du protocole républicain et la mémoire historique. Alors que les médias mainstream (BFM TV, France 24) se concentrent sur la réaction factuelle de la famille (le refus du petit-fils d'assister à la cérémonie), Libération adopte un ton plus politique en soulignant l'incohérence éthique de la présence d'un parti fondé par des membres liés à la collaboration lors d'un hommage à une déportée. On observe un double standard persistant : le 'respect des institutions' est invoqué par l'Élysée pour justifier l'invitation de tous les groupes parlementaires, occultant la spécificité morale du combat de Ginette Kolinka contre l'antisémitisme et l'extrême droite. Cette 'normalisation' par le protocole heurte frontalement le droit des familles à définir les conditions de leur deuil, un aspect peu questionné dans sa dimension juridique par les sources citées.",
     "biais_detectes": [
-      "Amalgame politique",
-      "Normalisation de l'extrême droite par contraste",
-      "Focalisation médiatique asymétrique"
+      "Normalisation protocolaire",
+      "Effacement du contexte historique du RN"
     ],
-    "ce_quil_faut_retenir": "Le débat sur l'antisémitisme est devenu un enjeu de clarification vitale pour la gauche, mais il est aussi instrumentalisé par le pouvoir pour masquer la montée de l'extrême droite."
+    "ce_quil_faut_retenir": "L'hommage national devient un terrain de conflit mémoriel où la légitimité institutionnelle du RN se heurte à la volonté explicite des survivants de la Shoah."
   },
   "regard_etranger": [
     {
-      "source": "France 24 EN",
-      "pays": "France/International",
-      "titre": "Meta condamné à 275 millions d'euros d'amende par le régulateur français",
-      "titre_original": "Meta fined €275 million by French watchdog over online advertising practices",
-      "angle": "Focus sur la sévérité de l'Autorité de la concurrence française face à l'abus de position dominante des Big Tech.",
-      "url": "https://www.france24.com/en/business/20261215-meta-fined-275-million-euros-french-watchdog-social-media-advertising-practices",
+      "source": "Al Jazeera",
+      "pays": "Qatar",
+      "titre": "Trump oppose son veto au projet de loi Epstein juste avant minuit",
+      "titre_original": "Trump vetoes Epstein bill minutes before midnight deadline",
+      "angle": "Souligne l'entrave au droit des victimes d'accéder à leurs propres dossiers FBI.",
+      "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill",
       "groupe_media": {
-        "nom": "France Médias Monde",
-        "proprietaire": "État français",
+        "nom": "Al Jazeera Media Network",
+        "proprietaire": "État du Qatar",
         "type_proprietaire": "etat",
-        "orientation": "centre"
-      }
-    },
-    {
-      "source": "BBC News",
-      "pays": "Royaume-Uni",
-      "titre": "La Belgique confirme des perquisitions dans des maisons liées au président de la RDC",
-      "titre_original": "Belgium confirms raids on houses linked to DR Congo president",
-      "angle": "Regard critique sur les liens entre l'entourage de Félix Tshisekedi et des soupçons de blanchiment d'argent en Europe.",
-      "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
-      "groupe_media": {
-        "nom": "BBC",
-        "proprietaire": "État britannique",
-        "type_proprietaire": "etat",
-        "orientation": "centre"
+        "orientation": "variable"
       }
     }
   ],
   "chiffre_du_jour": {
-    "valeur": "275 millions d’euros",
-    "contexte": "Montant de l'amende infligée à Meta par l'Autorité de la concurrence pour avoir refusé d'intégrer la société française Adloox dans ses partenariats de vérification publicitaire.",
-    "source": "Next / Autorité de la concurrence",
-    "source_url": "https://next.ink/brief-article/publicite-meta-ecope-dune-amende-de-275-millions-deuros-pour-pratiques-abusives/"
+    "valeur": "200 millions $",
+    "contexte": "Valeur des puces Nvidia volées puis récupérées par la police californienne après une course-poursuite.",
+    "source": "Al Jazeera / 20 Minutes",
+    "source_url": "https://www.20minutes.fr"
   },
   "a_surveiller": [
     {
-      "date": "2027-01-15",
-      "evenement": "Adoption formelle de la décision de la Commission européenne sur Tesla",
-      "type": "publication",
+      "date": "2026-12-19",
+      "evenement": "Mobilisation sociale nationale (Acte X des Gilets Jaunes)",
+      "type": "manifestation",
+      "lien": "https://www.20minutes.fr/societe/4270596-20261217-mobilisation-19-decembre-autorites-anticipent-samedi-haut-risque"
+    },
+    {
+      "date": "2027-03-04",
+      "evenement": "Examen du pourvoi en cassation de Marine Le Pen",
+      "type": "echeance",
       "lien": null
     }
   ],
   "signal_faible": [
     {
-      "titre": "Méga data centers lyonnais : une consommation électrique hors norme",
-      "rubrique": "economie",
-      "resume": "Trois projets à Villefontaine, Loire-sur-Rhône et Blyes pourraient consommer plus d'électricité que Lyon et Villeurbanne réunies. Le projet PIPA-DC1 à Blyes vise à lui seul 195 MW d'ici 2029 (Médiacités).",
+      "titre": "Lycées français et armée israélienne : des voyages scolaires sous surveillance",
+      "rubrique": "societe",
+      "resume": "Une enquête de Disclose révèle que des lycées juifs sous contrat organisent des séjours en Israël incluant des journées de 'volontariat' sur des bases militaires (préparation de colis, entretien de chars), malgré les consignes de sécurité du Quai d'Orsay déconseillant tout voyage.",
       "sources": [
         {
-          "nom": "Médiacités",
-          "url": "https://www.mediacites.fr/enquete/lyon/2026/12/15/mega-data-centers-dans-la-region-lyonnaise-trois-projets-consommeront-plus-delectricite-que-lyon-et-villeurbanne-reunies/",
+          "nom": "Disclose",
+          "url": "https://disclose.ngo/fr/article/des-lycees-francais-envoient-leurs-eleves-aider-larmee-en-israel",
           "type": "investigation"
         }
       ],
-      "pourquoi_signal": "Ce sujet révèle l'impensé énergétique de la 'révolution IA' et la pression insoutenable sur les réseaux électriques locaux, souvent ignorée par le discours tech optimiste."
+      "pourquoi_signal": "Ce sujet pointe une faille majeure dans le contrôle des voyages scolaires financés par l'État et l'implication de mineurs français dans des structures militaires étrangères en conflit."
     },
     {
-      "titre": "Nitrates : l'eau du robinet interdite aux plus fragiles",
-      "rubrique": "societe",
-      "resume": "Des dépassements du seuil de 50 mg/L de nitrates dans plusieurs communes forcent les femmes enceintes et nourrissons à ne plus consommer l'eau du robinet, faute d'action sur les pollutions agricoles (Reporterre).",
+      "titre": "Désinformation : la DGSE attribue un faux 'Macron-Burnham' à la Russie",
+      "rubrique": "international",
+      "resume": "Les services secrets français ont identifié une opération du SVR russe visant à diffuser une fausse transcription d'appel entre Emmanuel Macron et Andy Burnham pour déstabiliser le soutien à l'Ukraine. L'opération aurait été amplifiée par des officines liées à l'ex-galaxie Wagner.",
       "sources": [
         {
-          "nom": "Reporterre",
-          "url": "https://reporterre.net/On-a-eu-raison-de-douter-ces-femmes-enceintes-et-nourrissons-affectes-par-une-pollution",
+          "nom": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/international/171226/selon-la-dgse-les-services-de-renseignement-russes-ont-orchestre-la-fausse-conversation-macron-burn",
           "type": "investigation"
         }
       ],
-      "pourquoi_signal": "Il illustre la dégradation silencieuse des services publics de base (l'eau) et le transfert du coût de la pollution industrielle/agricole sur les familles."
+      "pourquoi_signal": "Illustre la sophistication croissante des 'deepfakes' textuels utilisés comme outils diplomatiques par des puissances étrangères."
     }
   ],
   "alerte_editoriale": [
     {
-      "titre": "Condamnation de Valérie Murat : bâillon sur la lanceuse d'alerte",
-      "rubrique": "justice_sociale",
-      "resume": "La cour d'appel de Bordeaux a confirmé l'amende de 125 000 € contre Valérie Murat pour avoir dénoncé des pesticides dans des vins certifiés HVE (20 Minutes, Reporterre).",
-      "axes_concernes": [
-        "liberte_expression",
-        "justice_sociale"
-      ],
-      "analyse": "Cette décision est une attaque frontale contre le droit à l'alerte environnementale. En utilisant le concept de 'dénigrement' commercial contre des faits de santé publique, la justice protège les intérêts financiers de la filière viticole au détriment de la transparence due aux citoyens. C'est un précédent dangereux pour toute critique des pratiques industrielles.",
-      "sources": [
-        {
-          "nom": "Reporterre",
-          "url": "https://reporterre.net/Ils-cherchent-a-l-abattre-Valerie-Murat-celle-que-les-lobbies-du-vin-veulent-faire-taire",
-          "type": "investigation"
-        }
-      ]
-    },
-    {
-      "titre": "Le Parlement européen vote le retour des aides à la surpêche",
+      "titre": "Cobalt en RDC : le prix radioactif de la transition énergétique",
       "rubrique": "ecologie_sociale",
-      "resume": "Une alliance allant des libéraux à l'extrême droite a voté en commission le rétablissement de subventions pour les méganavires de pêche industrielle (L'Humanité, Reporterre).",
+      "resume": "Des audits confidentiels révèlent des taux de radioactivité 600 fois supérieurs aux normes près des mines de cobalt au Katanga, exposant des milliers de riverains sans protection.",
       "axes_concernes": [
         "droit_international",
-        "justice_sociale"
+        "justice_sociale",
+        "ecologie_sociale"
       ],
-      "analyse": "Ce vote ignore les avis scientifiques sur l'effondrement de la biodiversité marine. En finançant la pêche industrielle avec l'argent public, l'UE favorise les grands groupes au détriment des artisans pêcheurs et de la souveraineté alimentaire, tout en violant les engagements internationaux sur la protection des océans.",
+      "analyse": "Ce dossier met en lumière l'hypocrisie de la transition énergétique occidentale, qui repose sur l'extraction minière dévastatrice dans le Sud global. Le respect de la vie humaine en RDC est ici sacrifié au profit de la traçabilité opaque des composants de nos batteries 'vertes'.",
       "sources": [
         {
-          "nom": "L'Humanité",
-          "url": "https://www.humanite.fr/environnement/mers-et-oceans/les-oceans-seffondrent-et-le-parlement-europeen-vote-le-retour-des-aides-aux-navires-de-peche-industrielle",
+          "nom": "Les Décodeurs",
+          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html",
+          "type": "fact-check"
+        },
+        {
+          "nom": "RFI",
+          "url": "https://www.rfi.fr/fr/afrique/20261217-des-centaines-de-congolais-expos%C3%A9s-%C3%A0-une-radioactivit%C3%A9-trop-%C3%A9lev%C3%A9e",
           "type": "mainstream"
         }
       ]
     }
   ],
-  "date": "2026-12-16",
-  "genere_a": "2026-12-16T05:34:58.806Z",
+  "date": "2026-12-17",
+  "genere_a": "2026-12-17T08:08:26.673Z",
   "meta": {
-    "nb_articles_analyses": 714,
-    "nb_topics": 201,
-    "nb_topics_selectionnes": 16,
-    "nb_articles_dans_selection": 32,
-    "sources_francaises": 476,
-    "sources_etrangeres": 238,
+    "nb_articles_analyses": 589,
+    "nb_topics": 197,
+    "nb_topics_selectionnes": 15,
+    "nb_articles_dans_selection": 43,
+    "sources_francaises": 390,
+    "sources_etrangeres": 199,
     "rubriques_couvertes": [
-      "tech",
-      "societe",
       "economie",
+      "societe",
       "politique",
       "international"
     ],

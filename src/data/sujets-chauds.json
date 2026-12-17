@@ -1,83 +1,205 @@
 {
-  "date": "2026-12-16",
-  "genere_a": "2026-12-16T05:35:40.902Z",
+  "date": "2026-12-17",
+  "genere_a": "2026-12-17T08:09:43.594Z",
   "sujets_actifs": [
     {
-      "titre": "Clôture du G20 à Miami : Clivages sur l'Ukraine et absence de régulation de l'IA",
-      "slug": "g20-miami-cloture-ukraine-ia",
-      "rubrique": "international",
+      "titre": "Hommage national à Ginette Kolinka : tensions autour de la présence du Rassemblement National",
+      "slug": "hommage-ginette-kolinka-polemique-rn",
+      "rubrique": "societe",
       "tldr": [
-        "Déclaration finale sans mention de l'Ukraine suite à l'opposition de la Russie et du Brésil.",
-        "Donald Trump affirme que Poutine veut un accord de paix contrairement à Zelensky.",
-        "Échec d'un cadre mondial de régulation de l'IA, renvoyé à des discussions bilatérales USA-Chine."
+        "Hommage national présidé par Emmanuel Macron aux Invalides ce 17 décembre.",
+        "Fracture familiale : un petit-fils boycotte la cérémonie face à la présence de Marine Le Pen.",
+        "Action de l'UEJF devant le siège du RN pour dénoncer une « récupération politique »."
       ],
-      "resume": "Le sommet du G20 organisé par Donald Trump à Miami s'est achevé sur un constat de rupture diplomatique majeure. Pour la première fois, la déclaration finale fait l'impasse sur le conflit en Ukraine, provoquant le regret d'Emmanuel Macron (Le Figaro). Donald Trump a profité de la clôture pour isoler diplomatiquement Volodymyr Zelensky, affirmant que le président ukrainien est le principal obstacle à la paix face à un Vladimir Poutine qu'il juge prêt à négocier (BBC News). En parallèle, les discussions sur l'IA ont abouti à une impasse : le président américain refuse tout garde-fou mondial, préférant une approche « légère » coordonnée directement avec Xi Jinping pour contrer l'influence européenne (The Guardian).",
-      "contexte_historique": "Le G20, créé en 1999 pour répondre aux crises financières, est devenu le principal forum de coopération économique mondiale. L'absence de mention d'un conflit majeur dans une déclaration finale est une rupture avec la tradition diplomatique observée depuis le sommet de Bali en 2022, où la guerre en Ukraine était explicitement condamnée (ONU, 2022).",
+      "resume": "La France rend hommage ce jeudi à Ginette Kolinka, rescapée d'Auschwitz-Birkenau disparue à 101 ans. La cérémonie est marquée par une vive polémique due à la présence annoncée de représentants du Rassemblement National, malgré l'opposition d'une partie de la famille (BFM TV). Roman Kolinka, l'un de ses petits-fils, a annoncé son boycott, estimant que le RN « vole cet adieu à la Nation » (Le Figaro). À l'inverse, son frère Mathis sera présent, appelant à ce que chacun devienne un « passeur de mémoire » (RFI). Cette tension illustre le débat persistant sur la « normalisation » du RN face à l'histoire de la Shoah.",
+      "contexte_historique": "Ginette Kolinka était l'une des dernières voix françaises de la déportation. Historiquement, le Front National (ancêtre du RN) a été marqué par les propos de Jean-Marie Le Pen qualifiant les chambres à gaz de « point de détail de l'histoire », une condamnation qui nourrit encore aujourd'hui l'ostracisme d'une partie des associations mémorielles (Libération).",
       "implications": [
-        "Affaiblissement de la position diplomatique de l'Ukraine avant les sommets européens de 2027.",
-        "Émergence d'un duopole USA-Chine sur les normes de l'IA, contournant les régulations de l'UE (AI Act)."
+        "Risque de perturbation symbolique d'une cérémonie d'unité nationale.",
+        "Accélération de la stratégie de 'dédiabolisation' du RN en s'affichant lors d'hommages liés à la Shoah."
       ],
       "chronologie": [
         {
-          "date": "2026-12-16",
-          "texte": "Donald Trump clôture le sommet en critiquant Zelensky et dîne avec Xi Jinping.",
-          "source": "NYT World"
+          "date": "2026-12-17",
+          "texte": "Début de la cérémonie nationale aux Invalides présidée par Emmanuel Macron.",
+          "source": "France 24 FR"
         },
         {
-          "date": "2026-12-15",
-          "texte": "Publication de la déclaration finale sans mention de l'Ukraine.",
-          "source": "Le Figaro"
+          "date": "2026-12-17",
+          "texte": "L'UEJF projette des témoignages de Ginette Kolinka sur la façade du siège du RN.",
+          "source": "Libération"
         },
         {
-          "date": "2026-12-13",
-          "texte": "Ouverture du sommet marquée par des tensions sur les tarifs douaniers.",
-          "source": "Citoyens.ai"
+          "date": "2026-12-09",
+          "texte": "Décès de Ginette Kolinka à l'âge de 101 ans.",
+          "source": "RFI"
         }
       ],
       "couvertures": [
         {
-          "source": "Le Monde",
+          "source": "Libération",
           "type": "mainstream",
-          "angle": "Analyse de la proximité affichée entre Trump et Poutine au détriment des alliés européens.",
+          "angle": "Focus sur les actions militantes (UEJF) contre la présence du RN.",
           "ton": "critique",
-          "url": "https://www.lemonde.fr/international/article/2026/12/16/au-g20-de-miami-donald-trump-fait-etalage-de-sa-proximite-avec-vladimir-poutine_6822135_3210.html",
-          "citation_cle": "Donald Trump a clôturé « son » sommet en clouant au pilori son homologue ukrainien.",
+          "url": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lunion-des-etudiants-juifs-de-france-diffuse-des-paroles-de-ginette-kolinka-sur-la-facade-du-siege-du-rn-20261217_BASXQVSA5NGD5KSPM2PVICSATU/",
+          "citation_cle": "Le RN lui vole son adieu à la nation.",
           "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "nom": "Libération",
+            "proprietaire": "Fonds de dotation",
+            "type_proprietaire": "fondation",
+            "orientation": "centre-gauche"
+          }
+        },
+        {
+          "source": "Le Figaro",
+          "type": "mainstream",
+          "angle": "Analyse de la légitimité républicaine de l'invitation sans exclusives.",
+          "ton": "neutre",
+          "url": "https://www.lefigaro.fr/politique/guillaume-tabard-ginette-kolinka-merite-un-hommage-sans-exclusives-20261217",
+          "citation_cle": "La personnalité honorée n’appartient plus aux siens seulement ; elle appartient à tout le monde.",
+          "groupe_media": null
+        },
+        {
+          "source": "Arrêt sur images",
+          "type": "investigation",
+          "angle": "7/8, 17 décembre. RN à l'hommage Kolinka : la règle et la décence",
+          "ton": "factuel",
+          "url": "https://www.arretsurimages.net/emissions/le-7-8-la-matinale-dasi/7-8-17-decembre-rn-a-lhommage-kolinka-la-regle-et-la-decence",
+          "citation_cle": null,
+          "groupe_media": null
+        }
+      ],
+      "ce_quon_ne_sait_pas": [
+        "Quelle sera l'attitude d'Emmanuel Macron lors de son discours face à Marine Le Pen ?",
+        "Y aura-t-il des sifflets ou des manifestations aux abords des Invalides ?"
+      ],
+      "sources": [
+        {
+          "nom": "BFM TV",
+          "url": "https://www.bfmtv.com/societe/le-rassemblement-national-lui-vole-cet-adieu-a-la-nation-un-des-petits-fils-de-ginette-kolinka-n-ira-pas-a-l-hommage-national-a-cause-du-rn_AD-202612170260.html",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
             "type_proprietaire": "milliardaire",
             "orientation": "centre-droit"
           }
         },
         {
-          "source": "The Guardian",
-          "type": "etranger",
-          "angle": "Focus sur l'échec de la régulation de l'IA et la stratégie bilatérale de Trump avec la Chine.",
-          "ton": "factuel",
-          "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
-          "citation_cle": "L'avenir de la sécurité de l'IA dépendra des actions de Pékin, selon Trump.",
+          "nom": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/en-direct-hommage-national-ginette-kolinka-famille-rn-emmanuel-macron-ceremonie-invalides-20261217",
+          "type": "mainstream",
+          "groupe_media": null
+        },
+        {
+          "nom": "Libération",
+          "url": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lunion-des-etudiants-juifs-de-france-diffuse-des-paroles-de-ginette-kolinka-sur-la-facade-du-siege-du-rn-20261217_BASXQVSA5NGD5KSPM2PVICSATU/",
+          "type": "mainstream",
           "groupe_media": {
-            "nom": "Scott Trust",
-            "proprietaire": "Scott Trust Limited",
+            "nom": "Libération",
+            "proprietaire": "Fonds de dotation",
+            "type_proprietaire": "fondation",
+            "orientation": "centre-gauche"
+          }
+        },
+        {
+          "nom": "RFI",
+          "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261217-%C3%A0-pr%C3%A9sent-nous-sommes-tous-des-passeurs-de-m%C3%A9moire-affirme-le-petit-fils-de-ginette-kolinka",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "France Médias Monde",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "France 24 FR",
+          "url": "https://www.france24.com/fr/france/20261217-emmanuel-macron-pr%C3%A9side-la-c%C3%A9r%C3%A9monie-d-hommage-%C3%A0-ginette-kolinka-en-pr%C3%A9sence-du-rn",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "France Médias Monde",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "premiere_apparition": "2026-12-15"
+    },
+    {
+      "titre": "Affaire Epstein : Donald Trump bloque la loi sur la transparence par veto",
+      "slug": "trump-veto-affaire-epstein-transparence",
+      "rubrique": "international",
+      "tldr": [
+        "Veto présidentiel déposé 20 minutes avant l'expiration du délai légal.",
+        "La loi visait à forcer la publication de documents confidentiels du DOJ.",
+        "Trump qualifie le texte de « manifestement anticonstitutionnel »."
+      ],
+      "resume": "Donald Trump a opposé son veto à une loi, adoptée à la quasi-unanimité par le Congrès, qui imposait une plus grande transparence sur les dossiers liés au pédocriminel Jeffrey Epstein (BBC News). Le président a justifié cette décision en affirmant que le texte empiétait sur les prérogatives du pouvoir exécutif et du ministère de la Justice (Le Figaro). Ce blocage intervient alors que l'opinion publique et les victimes réclament la divulgation des noms de complices potentiels jamais inquiétés. Le Congrès peut encore outrepasser ce veto par un vote à la majorité des deux tiers.",
+      "contexte_historique": "L'affaire Epstein secoue les élites mondiales depuis 2019. Donald Trump, comme d'autres personnalités (Bill Clinton, le Prince Andrew), a fréquenté Epstein dans les années 90/2000, ce qui alimente les spéculations sur un conflit d'intérêts dans l'usage de son droit de veto (Libération).",
+      "implications": [
+        "Maintien sous secret de documents clés pour les victimes d'Epstein.",
+        "Tension accrue entre la Maison Blanche et un Congrès pourtant bipartisan sur ce sujet."
+      ],
+      "chronologie": [
+        {
+          "date": "2026-12-16",
+          "texte": "Donald Trump signe le veto officiel à 23h40.",
+          "source": "BBC News"
+        },
+        {
+          "date": "2026-12-05",
+          "texte": "Le Congrès adopte la loi sur la transparence Epstein à une écrasante majorité.",
+          "source": "20 Minutes"
+        }
+      ],
+      "couvertures": [
+        {
+          "source": "BBC News",
+          "type": "etranger",
+          "angle": "Focus sur le timing théâtral du veto juste avant la deadline.",
+          "ton": "factuel",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+          "citation_cle": "Le veto a été annoncé 20 minutes avant que le projet ne devienne loi.",
+          "groupe_media": {
+            "nom": "BBC",
+            "proprietaire": "État britannique",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        },
+        {
+          "source": "L'Obs",
+          "type": "mainstream",
+          "angle": "Analyse des liens potentiels entre le scandale Nvidia et l'affaire Epstein.",
+          "ton": "critique",
+          "url": "https://www.nouvelobs.com/monde/20261217.OBS248681/pourquoi-trump-a-bloque-in-extremis-une-loi-pour-la-transparence-dans-l-affaire-epstein.html",
+          "citation_cle": "Le texte était censé donner aux victimes la possibilité de poursuivre le ministère de la justice.",
+          "groupe_media": null
+        },
+        {
+          "source": "Libération",
+          "type": "mainstream",
+          "angle": "Affaire Epstein : Donald Trump bloque in extremis une loi pour plus de transparence",
+          "ton": "factuel",
+          "url": "https://www.liberation.fr/international/amerique/affaire-epstein-donald-trump-bloque-in-extremis-une-loi-pour-plus-de-transparence-20261217_VJN5XAKQMRAV3IWCD2XGUUPXWA/",
+          "citation_cle": "Le président américain a mis son veto mercredi 16 décembre à un texte adopté par le Congrès début décembre qui appelait ",
+          "groupe_media": {
+            "nom": "Libération",
+            "proprietaire": "Fonds de dotation",
             "type_proprietaire": "fondation",
             "orientation": "centre-gauche"
           }
         }
       ],
       "ce_quon_ne_sait_pas": [
-        "Le contenu exact des 'guidelines' sur l'IA discutées lors du dîner privé Trump-Xi.",
-        "La réaction officielle de Kiev face aux accusations directes de Donald Trump."
+        "Le Congrès trouvera-t-il la majorité de deux tiers pour annuler le veto ?",
+        "Quels noms spécifiques figurent dans les documents que Trump refuse de publier ?"
       ],
       "sources": [
         {
-          "nom": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/en-direct-sommet-g20-donald-trump-vladimir-poutine-miami-dirigeants-europeens-xi-jinping-ia-20261215",
-          "type": "mainstream",
-          "groupe_media": null
-        },
-        {
           "nom": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
           "type": "etranger",
           "groupe_media": {
             "nom": "BBC",
@@ -87,104 +209,105 @@
           }
         },
         {
-          "nom": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
-          "type": "etranger",
+          "nom": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/affaire-epstein-donald-trump-bloque-in-extremis-une-loi-pour-la-transparence-20261217",
+          "type": "mainstream",
+          "groupe_media": null
+        },
+        {
+          "nom": "Libération",
+          "url": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lunion-des-etudiants-juifs-de-france-diffuse-des-paroles-de-ginette-kolinka-sur-la-facade-du-siege-du-rn-20261217_BASXQVSA5NGD5KSPM2PVICSATU/",
+          "type": "mainstream",
           "groupe_media": {
-            "nom": "Scott Trust",
-            "proprietaire": "Scott Trust Limited",
+            "nom": "Libération",
+            "proprietaire": "Fonds de dotation",
             "type_proprietaire": "fondation",
             "orientation": "centre-gauche"
           }
         },
         {
-          "nom": "NYT World",
-          "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "The New York Times Company",
-            "proprietaire": "Famille Ochs-Sulzberger",
-            "type_proprietaire": "famille",
-            "orientation": "centre"
-          }
+          "nom": "20 Minutes",
+          "url": "https://www.20minutes.fr/societe/4270596-20261217-mobilisation-19-decembre-autorites-anticipent-samedi-haut-risque?at_medium=display&at_campaign=149",
+          "type": "mainstream",
+          "groupe_media": null
         },
         {
-          "nom": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/16/au-g20-de-miami-donald-trump-fait-etalage-de-sa-proximite-avec-vladimir-poutine_6822135_3210.html",
+          "nom": "L'Obs",
+          "url": "https://www.nouvelobs.com/monde/20261217.OBS248681/pourquoi-trump-a-bloque-in-extremis-une-loi-pour-la-transparence-dans-l-affaire-epstein.html",
           "type": "mainstream",
-          "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
+          "groupe_media": null
         }
       ],
-      "premiere_apparition": "2026-12-13"
+      "premiere_apparition": "2026-12-17"
     },
     {
-      "titre": "Présidentielle 2027 : Marine Le Pen face à l'échéance décisive de la Cour de cassation",
-      "slug": "marine-le-pen-cassation-ineligibilite-2027",
-      "rubrique": "politique",
+      "titre": "Procès Bolloré : 4 ans de prison avec sursis requis pour corruption au Togo",
+      "slug": "proces-bollore-corruption-togo-requisitoire",
+      "rubrique": "justice",
       "tldr": [
-        "Examen ce mercredi des QPC sur l'inéligibilité automatique dans l'affaire des assistants FN.",
-        "Si les QPC sont rejetées, l'audience finale est fixée au 4 mars 2027.",
-        "Risque d'inéligibilité immédiate à quelques semaines du premier tour."
+        "Peine de 4 ans avec sursis et amende maximale requises contre Vincent Bolloré.",
+        "Le parquet demande 5 ans d'interdiction de gestion avec exécution provisoire.",
+        "Accusations de financement occulte de la campagne du président Faure Gnassingbé."
       ],
-      "resume": "La Cour de cassation examine ce mercredi les Questions prioritaires de constitutionnalité (QPC) déposées par la défense de Marine Le Pen dans l'affaire des assistants parlementaires du FN. L'enjeu est de contester l'automaticité de la peine d'inéligibilité (BFM TV). Si la Cour juge ces questions non sérieuses, le pourvoi sera examiné sur le fond le 4 mars 2027, une date extrêmement proche du scrutin présidentiel (franceinfo). Cette procédure pourrait aboutir à une condamnation définitive rendant la candidate inéligible juste avant le dépôt officiel des candidatures, provoquant un séisme politique majeur.",
-      "contexte_historique": "L'article 131-26-2 du Code pénal, issu des lois sur la transparence de la vie publique de 2013 et 2017, prévoit une peine d'inéligibilité obligatoire pour les délits de détournement de fonds publics, sauf décision motivée du juge.",
+      "resume": "Le Parquet National Financier (PNF) a frappé fort lors du procès de Vincent Bolloré, accusé d'avoir utilisé les activités de communication d'Havas pour obtenir des concessions portuaires au Togo (Mediapart). Le procureur a fustigé des pratiques qui ont « terni l'image de la France » et a requis une interdiction de gérer qui écarterait de fait le milliardaire de son empire industriel (L'Humanité). La défense dénonce un acharnement et un dossier reposant sur des faits datant de 2010. Le jugement pourrait marquer un tournant dans la lutte contre la corruption transnationale « à la française ».",
+      "contexte_historique": "En 2021, Vincent Bolloré avait tenté une procédure de plaider-coupable (CJIP), mais le tribunal avait refusé de l'homologuer, estimant qu'un procès public était nécessaire vu la gravité des faits (L'Obs). Ce dossier s'inscrit dans la longue histoire des relations complexes entre les groupes industriels français et les présidences africaines, souvent qualifiée de 'Françafrique'.",
       "implications": [
-        "Possible retrait forcé de la principale candidate d'opposition à deux mois du scrutin.",
-        "Jurisprudence majeure sur l'application des peines automatiques aux élus en période électorale."
+        "Potentielle mise en retrait forcée de Vincent Bolloré de la direction de Vivendi et Bolloré SE.",
+        "Signal fort envoyé aux entreprises françaises opérant à l'étranger sur les risques de corruption."
       ],
       "chronologie": [
         {
           "date": "2026-12-16",
-          "texte": "Audience de la Cour de cassation sur les QPC de Marine Le Pen.",
-          "source": "BFM TV"
+          "texte": "Le PNF requiert 4 ans de prison avec sursis et l'interdiction de gérer.",
+          "source": "Mediapart"
         },
         {
-          "date": "2026-12-12",
-          "texte": "Confirmation de la date potentielle du 4 mars pour l'examen du pourvoi.",
-          "source": "franceinfo"
+          "date": "2026-12-11",
+          "texte": "Ouverture du procès devant la 32e chambre du tribunal correctionnel de Paris.",
+          "source": "L'Obs"
         },
         {
-          "date": "2026-11-15",
-          "texte": "Condamnation en appel à l'inéligibilité, Marine Le Pen se pourvoit en cassation.",
-          "source": "Le Monde"
+          "date": "2010-01-01",
+          "texte": "Période présumée des faits lors de l'élection présidentielle togolaise.",
+          "source": "L'Humanité"
         }
       ],
       "couvertures": [
         {
-          "source": "franceinfo",
-          "type": "mainstream",
-          "angle": "Analyse juridique des scénarios possibles selon le calendrier électoral.",
-          "ton": "factuel",
-          "url": "https://www.franceinfo.fr/economie/immobilier/90-des-proprietaires-sont-satisfaits-de-leurs-conditions-de-logement-contre-52-des-locataires-selon-une-enquete-ici-odoxa_8331240.html#xtor=RSS-3-[lestitres]",
-          "citation_cle": "La date du 4 mars sera retenue si aucune QPC n'est jugée nouvelle ou sérieuse.",
+          "source": "Mediapart",
+          "type": "investigation",
+          "angle": "Focus sur la volonté du parquet d'écarter Bolloré de son empire.",
+          "ton": "critique",
+          "url": "https://www.mediapart.fr/journal/france/171226/corruption-au-togo-le-parquet-veut-ecarter-vincent-bollore-de-son-empire",
+          "citation_cle": "Le parquet veut écarter Vincent Bolloré de son empire.",
           "groupe_media": {
-            "nom": "France Télévisions",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
+            "nom": "Mediapart",
+            "proprietaire": "Fonds pour une presse libre",
+            "type_proprietaire": "fondation",
+            "orientation": "gauche"
           }
         },
         {
-          "source": "20 Minutes",
+          "source": "L'Humanité",
           "type": "mainstream",
-          "angle": "Rappel des positions passées de la candidate sur l'inéligibilité des élus.",
-          "ton": "neutre",
-          "url": "https://www.20minutes.fr/politique/4270355-20261216-direct-presidentielle-2027-lisnard-remporte-prix-humour-politique-2026?at_medium=display&at_campaign=149",
-          "citation_cle": "Marine Le Pen demandait l'inéligibilité à vie pour les élus condamnés par le passé.",
-          "groupe_media": null
+          "angle": "Dénonciation d'un système qui détruit l'État de droit.",
+          "ton": "engagé",
+          "url": "https://www.humanite.fr/societe/corruption/vous-etes-lhomme-qui-detruit-letat-de-droit-et-la-republique-quatre-ans-de-prison-avec-sursis-requis-contre-vincent-bollore-dans-laffaire-des",
+          "citation_cle": "Vous êtes l’homme qui détruit l’État de droit et la République.",
+          "groupe_media": {
+            "nom": "L'Humanité",
+            "proprietaire": "Société des lecteurs et salariés",
+            "type_proprietaire": "cooperative",
+            "orientation": "gauche"
+          }
         },
         {
           "source": "BFM TV",
           "type": "mainstream",
-          "angle": "Affaire des assistants parlementaires du FN: étape importante pour Marine Le Pen ce mercredi devant la Cour de cassation",
+          "angle": "Togo : lourde peine requise contre Bolloré",
           "ton": "factuel",
-          "url": "https://www.bfmtv.com/politique/elections/presidentielle/affaire-des-assistants-parlementaires-du-fn-etape-importante-pour-marine-le-pen-ce-mercredi-devant-la-cour-de-cassation_AN-202612160086.html",
-          "citation_cle": "Ce mercredi 16 décembre, la Cour de cassation doit examiner les Questions prioritaires de constitutionnalité déposées pa",
+          "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-togo-lourde-peine-requise-contre-bollore_VN-202612170245.html",
+          "citation_cle": "Il est soupçonné d'avoir corrompu le president du Togo en 2010. Les procureurs ont requis hier 4 ans de prison avec surs",
           "groupe_media": {
             "nom": "CMA CGM",
             "proprietaire": "Rodolphe Saadé",
@@ -194,107 +317,41 @@
         }
       ],
       "ce_quon_ne_sait_pas": [
-        "Le plan de substitution du Rassemblement National en cas d'inéligibilité confirmée en mars.",
-        "L'impact d'une telle décision sur le climat social à l'approche de l'élection."
+        "Le tribunal suivra-t-il l'exécution provisoire, ce qui forcerait un départ immédiat malgré un appel ?",
+        "Quel impact sur la stratégie média du groupe (Canal+ en cas de condamnation ?"
       ],
       "sources": [
         {
-          "nom": "BFM TV",
-          "url": "https://www.bfmtv.com/politique/elections/presidentielle/affaire-des-assistants-parlementaires-du-fn-etape-importante-pour-marine-le-pen-ce-mercredi-devant-la-cour-de-cassation_AN-202612160086.html",
-          "type": "mainstream",
+          "nom": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/france/171226/corruption-au-togo-le-parquet-veut-ecarter-vincent-bollore-de-son-empire",
+          "type": "investigation",
           "groupe_media": {
-            "nom": "CMA CGM",
-            "proprietaire": "Rodolphe Saadé",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
+            "nom": "Mediapart",
+            "proprietaire": "Fonds pour une presse libre",
+            "type_proprietaire": "fondation",
+            "orientation": "gauche"
           }
         },
         {
-          "nom": "franceinfo",
-          "url": "https://www.franceinfo.fr/economie/immobilier/90-des-proprietaires-sont-satisfaits-de-leurs-conditions-de-logement-contre-52-des-locataires-selon-une-enquete-ici-odoxa_8331240.html#xtor=RSS-3-[lestitres]",
+          "nom": "L'Humanité",
+          "url": "https://www.humanite.fr/societe/corruption/vous-etes-lhomme-qui-detruit-letat-de-droit-et-la-republique-quatre-ans-de-prison-avec-sursis-requis-contre-vincent-bollore-dans-laffaire-des",
           "type": "mainstream",
           "groupe_media": {
-            "nom": "France Télévisions",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
+            "nom": "L'Humanité",
+            "proprietaire": "Société des lecteurs et salariés",
+            "type_proprietaire": "cooperative",
+            "orientation": "gauche"
           }
         },
         {
-          "nom": "20 Minutes",
-          "url": "https://www.20minutes.fr/politique/4270355-20261216-direct-presidentielle-2027-lisnard-remporte-prix-humour-politique-2026?at_medium=display&at_campaign=149",
+          "nom": "L'Obs",
+          "url": "https://www.nouvelobs.com/justice/20261217.OBS248623/vous-avez-terni-l-image-de-la-france-au-tribunal-la-sale-journee-de-bollore-que-le-pnf-veut-mettre-a-la-retraite.html",
           "type": "mainstream",
           "groupe_media": null
-        }
-      ],
-      "premiere_apparition": "2026-12-12"
-    },
-    {
-      "titre": "Intensification des frappes russes sur Kiev et nouveau système de défense 'Freyja'",
-      "slug": "ukraine-frappes-balistiques-freyja-paris",
-      "rubrique": "international",
-      "tldr": [
-        "Au moins 7 morts à Kiev après une attaque massive de missiles balistiques russes.",
-        "Zelensky attendu à Paris pour valider le projet d'intercepteur européen 'Freyja'.",
-        "Échange massif de 1 000 prisonniers de guerre facilité par les USA.",
-        "DeepSeek-v4.1-Flash et GPT-6.3 Astra dominent les tendances tech (HackerNews)."
-      ],
-      "resume": "La Russie a mené mardi soir l'une de ses plus violentes attaques de missiles balistiques sur Kiev, faisant au moins sept morts et provoquant des coupures d'électricité massives (BFM TV). Face à cette escalade, Volodymyr Zelensky se rend à Paris ce mercredi pour une réunion cruciale sur le projet 'Freyja', un futur système d'intercepteurs balistiques européen destiné à protéger les civils ukrainiens (La Croix). En marge de ces combats, un échange exceptionnel de 1 000 prisonniers a été réalisé, une opération que Donald Trump présente comme le premier signe de sa capacité de médiation, bien que les tensions sur le terrain restent à leur comble (20 Minutes).",
-      "contexte_historique": "Le système Freyja s'inscrit dans l'initiative européenne de défense aérienne lancée en 2024 pour réduire la dépendance aux systèmes américains Patriot. Les frappes russes sur les infrastructures énergétiques en hiver sont une tactique documentée depuis 2022 visant à briser le moral de la population civile.",
-      "implications": [
-        "Accélération de l'autonomie stratégique européenne en matière de défense antibalistique.",
-        "Risque de crise humanitaire majeure en Ukraine si les infrastructures de chauffage sont détruites."
-      ],
-      "chronologie": [
-        {
-          "date": "2026-12-16",
-          "texte": "Zelensky à Paris pour la réunion sur le système Freyja.",
-          "source": "La Croix"
         },
-        {
-          "date": "2026-12-16",
-          "texte": "Échange de 1 000 prisonniers entre Kiev et Moscou.",
-          "source": "20 Minutes"
-        },
-        {
-          "date": "2026-12-15",
-          "texte": "Frappes balistiques meurtrières sur Kiev et Dnipro.",
-          "source": "Ouest-France"
-        }
-      ],
-      "couvertures": [
-        {
-          "source": "BFM TV",
-          "type": "mainstream",
-          "angle": "Explication technique du système Freyja et enjeux de la visite de Zelensky.",
-          "ton": "factuel",
-          "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-l-edito-international-guerre-en-ukraine-qu-est-ce-que-freyja-le-systeme-de-defense-antibalistiques_VN-202612160088.html",
-          "citation_cle": "L'urgence est de protéger les civils ukrainiens cet hiver.",
-          "groupe_media": {
-            "nom": "CMA CGM",
-            "proprietaire": "Rodolphe Saadé",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        },
-        {
-          "source": "Ouest-France",
-          "type": "mainstream",
-          "angle": "Bilan humain et matériel des frappes de la nuit.",
-          "ton": "factuel",
-          "url": "https://www.ouest-france.fr/monde/inde/une-explosion-dans-une-mine-de-charbon-en-inde-fait-au-moins-18-morts-70e32b3a-f90e-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "citation_cle": "La Russie a tiré une salve de missiles balistiques provoquant des coupures de courant.",
-          "groupe_media": null
-        }
-      ],
-      "ce_quon_ne_sait_pas": [
-        "Le délai de déploiement opérationnel réel du système Freyja sur le sol ukrainien.",
-        "Si cet échange de prisonniers sera suivi d'une trêve pour les fêtes de Noël."
-      ],
-      "sources": [
         {
           "nom": "BFM TV",
-          "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-l-edito-international-guerre-en-ukraine-qu-est-ce-que-freyja-le-systeme-de-defense-antibalistiques_VN-202612160088.html",
+          "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-togo-lourde-peine-requise-contre-bollore_VN-202612170245.html",
           "type": "mainstream",
           "groupe_media": {
             "nom": "CMA CGM",
@@ -302,53 +359,50 @@
             "type_proprietaire": "milliardaire",
             "orientation": "centre-droit"
           }
-        },
-        {
-          "nom": "La Croix",
-          "url": "https://www.la-croix.com/international/alice-rufo-ministre-deleguee-aux-armees-l-urgence-est-de-proteger-les-civils-ukrainiens-cet-hiver-20261215",
-          "type": "mainstream",
-          "groupe_media": null
-        },
-        {
-          "nom": "20 Minutes",
-          "url": "https://www.20minutes.fr/politique/4270355-20261216-direct-presidentielle-2027-lisnard-remporte-prix-humour-politique-2026?at_medium=display&at_campaign=149",
-          "type": "mainstream",
-          "groupe_media": null
-        },
-        {
-          "nom": "Ouest-France",
-          "url": "https://www.ouest-france.fr/monde/inde/une-explosion-dans-une-mine-de-charbon-en-inde-fait-au-moins-18-morts-70e32b3a-f90e-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "type": "mainstream",
-          "groupe_media": null
         }
       ],
-      "premiere_apparition": "2026-12-15"
+      "premiere_apparition": "2026-12-11"
     }
   ],
   "sujets_refroidis": [
     {
-      "titre": "Affaire Marion Wagon : Décret sur l'ADN",
-      "slug": "marion-wagon-decret-adn",
-      "rubrique": "societe",
-      "resume": "Le décret autorisant l'intégration de l'ADN dans le fichier national pour les disparitions inquiétantes est désormais acté. Le sujet bascule dans une phase de mise en œuvre technique.",
+      "titre": "Clôture du G20 à Miami",
+      "slug": "cloture-g20-miami",
+      "rubrique": "international",
+      "resume": "Le sommet s'est achevé sur un constat de division profonde concernant l'Ukraine et une absence de consensus sur la régulation de l'IA, malgré les appels de l'UE.",
       "chronologie": [
         {
           "date": "2026-12-14",
-          "texte": "Signature du décret par le Premier ministre.",
-          "source": "Citoyens.ai"
+          "texte": "Publication du communiqué final a minima.",
+          "source": "France 24 EN"
         }
       ],
-      "couvertures": [],
-      "ce_quon_ne_sait_pas": [
-        "Le temps nécessaire pour croiser les 15 000 scellés en attente."
+      "couvertures": [
+        {
+          "source": "France 24 EN",
+          "type": "etranger",
+          "angle": "Échec des négociations sur le climat et l'IA.",
+          "ton": "factuel",
+          "url": "https://www.france24.com/en/tag/g20/",
+          "citation_cle": "Un sommet pour rien ?"
+        }
       ],
-      "sources": [],
-      "derniere_mise_a_jour": "2026-12-16",
-      "statut": "Sujet stabilisé suite à la validation réglementaire."
+      "ce_quon_ne_sait_pas": [
+        "L'impact réel des discussions bilatérales hors communiqué."
+      ],
+      "sources": [
+        {
+          "nom": "France 24 EN",
+          "url": "https://www.france24.com/en/tag/g20/",
+          "type": "etranger"
+        }
+      ],
+      "derniere_mise_a_jour": "2026-12-17",
+      "statut": "Le sujet sort de l'immédiateté médiatique après le départ des délégations."
     }
   ],
   "meta": {
-    "nb_articles_analyses": 714,
+    "nb_articles_analyses": 589,
     "modele": "gemini/gemini-3-flash-preview",
     "version_pipeline": "3.0.0"
   }
