@@ -1,81 +1,225 @@
 {
-  "date": "2026-12-17",
-  "genere_a": "2026-12-17T08:09:43.594Z",
+  "date": "2026-12-19",
+  "genere_a": "2026-12-19T05:35:47.051Z",
   "sujets_actifs": [
     {
-      "titre": "Hommage national à Ginette Kolinka : tensions autour de la présence du Rassemblement National",
-      "slug": "hommage-ginette-kolinka-polemique-rn",
-      "rubrique": "societe",
+      "titre": "Condamnation de Luigi Mangione à 35 ans de prison pour le meurtre d'un PDG",
+      "slug": "condamnation-luigi-mangione-meurtre-pdg-unitedhealthcare",
+      "rubrique": "international",
       "tldr": [
-        "Hommage national présidé par Emmanuel Macron aux Invalides ce 17 décembre.",
-        "Fracture familiale : un petit-fils boycotte la cérémonie face à la présence de Marine Le Pen.",
-        "Action de l'UEJF devant le siège du RN pour dénoncer une « récupération politique »."
+        "Luigi Mangione condamné à 35 ans de prison par la justice fédérale américaine.",
+        "Il a reconnu avoir tué par balle Brian Thompson, PDG de UnitedHealthcare, en 2024.",
+        "Le mobile était lié à une critique radicale du système d'assurance-santé américain."
       ],
-      "resume": "La France rend hommage ce jeudi à Ginette Kolinka, rescapée d'Auschwitz-Birkenau disparue à 101 ans. La cérémonie est marquée par une vive polémique due à la présence annoncée de représentants du Rassemblement National, malgré l'opposition d'une partie de la famille (BFM TV). Roman Kolinka, l'un de ses petits-fils, a annoncé son boycott, estimant que le RN « vole cet adieu à la Nation » (Le Figaro). À l'inverse, son frère Mathis sera présent, appelant à ce que chacun devienne un « passeur de mémoire » (RFI). Cette tension illustre le débat persistant sur la « normalisation » du RN face à l'histoire de la Shoah.",
-      "contexte_historique": "Ginette Kolinka était l'une des dernières voix françaises de la déportation. Historiquement, le Front National (ancêtre du RN) a été marqué par les propos de Jean-Marie Le Pen qualifiant les chambres à gaz de « point de détail de l'histoire », une condamnation qui nourrit encore aujourd'hui l'ostracisme d'une partie des associations mémorielles (Libération).",
+      "resume": "La justice fédérale américaine a condamné Luigi Mangione à une peine de 35 ans de prison pour l'assassinat de Brian Thompson, patron du géant de l'assurance-santé UnitedHealthcare. L'affaire, qui avait suscité un débat national intense sur le système de santé aux États-Unis, s'est conclue par des aveux de l'accusé. Lors de l'audience, Mangione a présenté des excuses détaillées tout en maintenant ses critiques structurelles contre les pratiques de l'industrie de l'assurance. La famille de la victime a livré des témoignages poignants, marquant la fin d'une saga judiciaire de deux ans qui avait initialement vu Mangione devenir une figure de ralliement pour certains critiques du système médical américain (BBC, Courrier International).",
+      "contexte_historique": "Le meurtre s'était produit en décembre 2024 devant un hôtel de New York. L'arme utilisée portait des inscriptions gravées telles que 'déni', 'retard' et 'défense', faisant référence aux tactiques utilisées par les assureurs pour ne pas rembourser les soins (The Guardian). En 2024, UnitedHealthcare était la plus grande entreprise de santé au monde par chiffre d'affaires.",
       "implications": [
-        "Risque de perturbation symbolique d'une cérémonie d'unité nationale.",
-        "Accélération de la stratégie de 'dédiabolisation' du RN en s'affichant lors d'hommages liés à la Shoah."
+        "Renforcement de la sécurité des dirigeants de l'industrie de la santé aux États-Unis.",
+        "Mise en lumière persistante des failles du système d'assurance-santé américain malgré la condamnation criminelle."
       ],
       "chronologie": [
         {
-          "date": "2026-12-17",
-          "texte": "Début de la cérémonie nationale aux Invalides présidée par Emmanuel Macron.",
-          "source": "France 24 FR"
+          "date": "2026-12-18",
+          "texte": "Condamnation à 35 ans de prison par un juge fédéral.",
+          "source": "Al Jazeera"
         },
         {
-          "date": "2026-12-17",
-          "texte": "L'UEJF projette des témoignages de Ginette Kolinka sur la façade du siège du RN.",
-          "source": "Libération"
+          "date": "2026-12-18",
+          "texte": "Mangione formule des excuses officielles lors de son audience de sentence.",
+          "source": "BBC News"
         },
         {
-          "date": "2026-12-09",
-          "texte": "Décès de Ginette Kolinka à l'âge de 101 ans.",
-          "source": "RFI"
+          "date": "2024-12-04",
+          "texte": "Assassinat de Brian Thompson devant l'hôtel Hilton à New York.",
+          "source": "The Guardian"
         }
       ],
       "couvertures": [
         {
-          "source": "Libération",
-          "type": "mainstream",
-          "angle": "Focus sur les actions militantes (UEJF) contre la présence du RN.",
-          "ton": "critique",
-          "url": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lunion-des-etudiants-juifs-de-france-diffuse-des-paroles-de-ginette-kolinka-sur-la-facade-du-siege-du-rn-20261217_BASXQVSA5NGD5KSPM2PVICSATU/",
-          "citation_cle": "Le RN lui vole son adieu à la nation.",
+          "source": "The Guardian",
+          "type": "etranger",
+          "angle": "Analyse de l'impact social du crime et du statut de 'héros' ambivalent que Mangione a acquis chez certains.",
+          "ton": "neutre",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson",
+          "citation_cle": "La condamnation de Mangione marque la fin d'une saga de deux ans qui a choqué l'Amérique.",
           "groupe_media": {
-            "nom": "Libération",
-            "proprietaire": "Fonds de dotation",
+            "nom": "Scott Trust",
+            "proprietaire": "Scott Trust Limited",
             "type_proprietaire": "fondation",
             "orientation": "centre-gauche"
           }
         },
         {
-          "source": "Le Figaro",
-          "type": "mainstream",
-          "angle": "Analyse de la légitimité républicaine de l'invitation sans exclusives.",
-          "ton": "neutre",
-          "url": "https://www.lefigaro.fr/politique/guillaume-tabard-ginette-kolinka-merite-un-hommage-sans-exclusives-20261217",
-          "citation_cle": "La personnalité honorée n’appartient plus aux siens seulement ; elle appartient à tout le monde.",
-          "groupe_media": null
+          "source": "Courrier international",
+          "type": "etranger",
+          "angle": "Focus sur la dimension politique et systémique du procès.",
+          "ton": "factuel",
+          "url": "https://www.courrierinternational.com/article/etats-unis-luigi-mangione-ecope-de-35-ans-de-prison-pour-le-meurtre-d-un-patron-d-assurance-sante_296508",
+          "citation_cle": "Luigi Mangione a été condamné vendredi à plus de 35 ans de prison par la justice fédérale américaine.",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
         },
         {
-          "source": "Arrêt sur images",
-          "type": "investigation",
-          "angle": "7/8, 17 décembre. RN à l'hommage Kolinka : la règle et la décence",
+          "source": "BBC News",
+          "type": "etranger",
+          "angle": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
           "ton": "factuel",
-          "url": "https://www.arretsurimages.net/emissions/le-7-8-la-matinale-dasi/7-8-17-decembre-rn-a-lhommage-kolinka-la-regle-et-la-decence",
-          "citation_cle": null,
-          "groupe_media": null
+          "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+          "citation_cle": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson i",
+          "groupe_media": {
+            "nom": "BBC",
+            "proprietaire": "État britannique",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
         }
       ],
       "ce_quon_ne_sait_pas": [
-        "Quelle sera l'attitude d'Emmanuel Macron lors de son discours face à Marine Le Pen ?",
-        "Y aura-t-il des sifflets ou des manifestations aux abords des Invalides ?"
+        "L'impact réel de ce procès sur d'éventuelles réformes législatives du secteur de l'assurance-santé.",
+        "Les conditions spécifiques de détention de Mangione compte tenu de la nature politique de son acte."
       ],
       "sources": [
         {
+          "nom": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "type": "institutionnel",
+          "groupe_media": {
+            "nom": "BBC",
+            "proprietaire": "État britannique",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "Scott Trust",
+            "proprietaire": "Scott Trust Limited",
+            "type_proprietaire": "fondation",
+            "orientation": "centre-gauche"
+          }
+        },
+        {
+          "nom": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Al Jazeera Media Network",
+            "proprietaire": "État du Qatar",
+            "type_proprietaire": "etat",
+            "orientation": "variable"
+          }
+        },
+        {
+          "nom": "Courrier international",
+          "url": "https://www.courrierinternational.com/article/etats-unis-luigi-mangione-ecope-de-35-ans-de-prison-pour-le-meurtre-d-un-patron-d-assurance-sante_296508",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        }
+      ],
+      "premiere_apparition": "2024-12-04"
+    },
+    {
+      "titre": "Adoption définitive du budget 2027 après le rejet des motions de censure",
+      "slug": "adoption-budget-2027-france-motions-censure-rejetees",
+      "rubrique": "politique",
+      "tldr": [
+        "Le budget de l'État et de la Sécurité sociale pour 2027 est adopté.",
+        "Sébastien Lecornu survit aux motions de censure grâce à l'abstention du RN.",
+        "Le climat social reste tendu avec des appels à manifester ce samedi."
+      ],
+      "resume": "Le gouvernement de Sébastien Lecornu a franchi l'étape cruciale de l'adoption du budget 2027. Vendredi soir, les dernières motions de censure déposées par la gauche ont été rejetées, faute de soutien du Rassemblement National. Cette adoption sécurise les finances publiques pour l'année à venir, marquée par une forte rigueur budgétaire visant à réduire le déficit. Le Premier ministre a bénéficié de ce que certains observateurs appellent une 'bienveillance' ou une 'neutralité tactique' du RN, qui préfère ne pas renverser le gouvernement avant l'élection présidentielle de 2027. Cependant, l'opposition dénonce un budget 'anti-social' et des manifestations sont attendues dans tout le pays ce samedi (Le Monde, BFM TV).",
+      "contexte_historique": "L'utilisation répétée de l'article 49.3 et la survie par le rejet des motions de censure rappellent les crises budgétaires de 2023 et 2024. Le déficit public français est sous surveillance étroite de la Commission Européenne (procédure pour déficit excessif ouverte en 2024).",
+      "implications": [
+        "Mise en œuvre immédiate de coupes budgétaires dans plusieurs ministères.",
+        "Poursuite de la stratégie de normalisation institutionnelle du Rassemblement National."
+      ],
+      "chronologie": [
+        {
+          "date": "2026-12-18",
+          "texte": "Rejet des motions de censure et adoption définitive du texte.",
+          "source": "Le Monde"
+        },
+        {
+          "date": "2026-12-15",
+          "texte": "Engagements budgétaires sur les tickets-restaurant en supermarché maintenus.",
+          "source": "BFM TV"
+        }
+      ],
+      "couvertures": [
+        {
+          "source": "Le Monde",
+          "type": "mainstream",
+          "angle": "Analyse du rôle pivot du RN dans la survie du gouvernement Lecornu.",
+          "ton": "factuel",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-sebastien-lecornu-survit-a-la-censure-et-fait-adopter-les-textes-grace-a-la-bienveillance-du-rn_6823252_823448.html",
+          "citation_cle": "L’Assemblée nationale a ainsi adopté les textes budgétaires grâce à la bienveillance du RN.",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        },
+        {
+          "source": "NYT World",
+          "type": "etranger",
+          "angle": "Vision internationale d'une France assiégée par les crises fiscales et les protestations.",
+          "ton": "neutre",
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+          "citation_cle": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget.",
+          "groupe_media": {
+            "nom": "The New York Times Company",
+            "proprietaire": "Famille Ochs-Sulzberger",
+            "type_proprietaire": "famille",
+            "orientation": "centre"
+          }
+        },
+        {
+          "source": "BFM TV",
+          "type": "mainstream",
+          "angle": "Budget 2027: Sébastien Lecornu survit à toutes les motions de censure",
+          "ton": "factuel",
+          "url": "https://www.bfmtv.com/politique/video-budget-2027-sebastien-lecornu-survit-a-toutes-les-motions-de-censure_VN-202612190065.html",
+          "citation_cle": "Les textes budgétaires de la Sécurité sociale et de l'État ont été définitivement adoptés vendredi 18 décembre, les ulti",
+          "groupe_media": {
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        }
+      ],
+      "ce_quon_ne_sait_pas": [
+        "L'ampleur de la mobilisation sociale prévue ce samedi 19 décembre.",
+        "La capacité du gouvernement à maintenir cette majorité relative sans nouvelles concessions au RN."
+      ],
+      "sources": [
+        {
+          "nom": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-sebastien-lecornu-survit-a-la-censure-et-fait-adopter-les-textes-grace-a-la-bienveillance-du-rn_6823252_823448.html",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        },
+        {
           "nom": "BFM TV",
-          "url": "https://www.bfmtv.com/societe/le-rassemblement-national-lui-vole-cet-adieu-a-la-nation-un-des-petits-fils-de-ginette-kolinka-n-ira-pas-a-l-hommage-national-a-cause-du-rn_AD-202612170260.html",
+          "url": "https://www.bfmtv.com/politique/video-budget-2027-le-texte-definitivement-adopte-apres-le-rejet-des-motions-de-censure_VN-202612190062.html",
           "type": "mainstream",
           "groupe_media": {
             "nom": "CMA CGM",
@@ -85,324 +229,167 @@
           }
         },
         {
-          "nom": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/en-direct-hommage-national-ginette-kolinka-famille-rn-emmanuel-macron-ceremonie-invalides-20261217",
-          "type": "mainstream",
-          "groupe_media": null
-        },
-        {
-          "nom": "Libération",
-          "url": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lunion-des-etudiants-juifs-de-france-diffuse-des-paroles-de-ginette-kolinka-sur-la-facade-du-siege-du-rn-20261217_BASXQVSA5NGD5KSPM2PVICSATU/",
-          "type": "mainstream",
+          "nom": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+          "type": "etranger",
           "groupe_media": {
-            "nom": "Libération",
-            "proprietaire": "Fonds de dotation",
-            "type_proprietaire": "fondation",
-            "orientation": "centre-gauche"
-          }
-        },
-        {
-          "nom": "RFI",
-          "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261217-%C3%A0-pr%C3%A9sent-nous-sommes-tous-des-passeurs-de-m%C3%A9moire-affirme-le-petit-fils-de-ginette-kolinka",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "France Médias Monde",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "France 24 FR",
-          "url": "https://www.france24.com/fr/france/20261217-emmanuel-macron-pr%C3%A9side-la-c%C3%A9r%C3%A9monie-d-hommage-%C3%A0-ginette-kolinka-en-pr%C3%A9sence-du-rn",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "France Médias Monde",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
+            "nom": "The New York Times Company",
+            "proprietaire": "Famille Ochs-Sulzberger",
+            "type_proprietaire": "famille",
             "orientation": "centre"
           }
         }
       ],
-      "premiere_apparition": "2026-12-15"
+      "premiere_apparition": "2026-12-10"
     },
     {
-      "titre": "Affaire Epstein : Donald Trump bloque la loi sur la transparence par veto",
-      "slug": "trump-veto-affaire-epstein-transparence",
+      "titre": "Fraude et paris sur Polymarket : un militaire américain condamné",
+      "slug": "militaire-americain-polymarket-paris-maduro",
       "rubrique": "international",
       "tldr": [
-        "Veto présidentiel déposé 20 minutes avant l'expiration du délai légal.",
-        "La loi visait à forcer la publication de documents confidentiels du DOJ.",
-        "Trump qualifie le texte de « manifestement anticonstitutionnel »."
+        "Gannon Van Dyke reconnu coupable de fraude électronique pour des paris sur Polymarket.",
+        "Il a misé 400 000 dollars sur la capture de Nicolas Maduro alors qu'il participait à l'opération.",
+        "Premier cas majeur de condamnation pour délit d'initié sur une plateforme de prédiction crypto."
       ],
-      "resume": "Donald Trump a opposé son veto à une loi, adoptée à la quasi-unanimité par le Congrès, qui imposait une plus grande transparence sur les dossiers liés au pédocriminel Jeffrey Epstein (BBC News). Le président a justifié cette décision en affirmant que le texte empiétait sur les prérogatives du pouvoir exécutif et du ministère de la Justice (Le Figaro). Ce blocage intervient alors que l'opinion publique et les victimes réclament la divulgation des noms de complices potentiels jamais inquiétés. Le Congrès peut encore outrepasser ce veto par un vote à la majorité des deux tiers.",
-      "contexte_historique": "L'affaire Epstein secoue les élites mondiales depuis 2019. Donald Trump, comme d'autres personnalités (Bill Clinton, le Prince Andrew), a fréquenté Epstein dans les années 90/2000, ce qui alimente les spéculations sur un conflit d'intérêts dans l'usage de son droit de veto (Libération).",
+      "resume": "Un soldat des forces spéciales américaines, Gannon Van Dyke, a été reconnu coupable de fraude électronique par un tribunal fédéral. Il était accusé d'avoir utilisé des informations confidentielles pour parier sur la chute et la capture du président vénézuélien Nicolas Maduro sur la plateforme de prédiction Polymarket. Bien qu'il ait été acquitté de l'accusation spécifique d'utilisation illégale d'informations confidentielles, le verdict de fraude marque un tournant dans la régulation des marchés de prédiction. Van Dyke avait remporté plus de 400 000 dollars grâce à ces paris effectués alors qu'il était directement impliqué dans la mission de capture (BFM TV, Wired).",
+      "contexte_historique": "Nicolas Maduro a été capturé par les forces américaines le 3 janvier 2026. L'utilisation de Polymarket pour parier sur des événements géopolitiques a explosé durant l'année 2024-2025, créant un flou juridique sur la notion de délit d'initié hors des marchés financiers traditionnels.",
       "implications": [
-        "Maintien sous secret de documents clés pour les victimes d'Epstein.",
-        "Tension accrue entre la Maison Blanche et un Congrès pourtant bipartisan sur ce sujet."
+        "Jurisprudence accrue pour la surveillance des plateformes de prédiction décentralisées par le DOJ.",
+        "Révision des protocoles de confidentialité au sein des forces spéciales américaines concernant l'usage des cryptomonnaies."
       ],
       "chronologie": [
         {
-          "date": "2026-12-16",
-          "texte": "Donald Trump signe le veto officiel à 23h40.",
-          "source": "BBC News"
+          "date": "2026-12-18",
+          "texte": "Verdict de culpabilité pour fraude électronique rendu par le jury.",
+          "source": "Wired"
         },
         {
-          "date": "2026-12-05",
-          "texte": "Le Congrès adopte la loi sur la transparence Epstein à une écrasante majorité.",
-          "source": "20 Minutes"
+          "date": "2026-01-03",
+          "texte": "Capture de Nicolas Maduro par les forces américaines.",
+          "source": "Le Monde"
+        }
+      ],
+      "couvertures": [
+        {
+          "source": "Wired",
+          "type": "tech",
+          "angle": "Analyse de l'échec partiel du gouvernement à prouver le délit d'initié strict, tout en obtenant une condamnation pour fraude.",
+          "ton": "factuel",
+          "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
+          "citation_cle": "Le verdict partagé est un revers pour les efforts fédéraux visant à policer les délits d'initiés sur les marchés de prédiction.",
+          "groupe_media": {
+            "nom": "Condé Nast",
+            "proprietaire": "Famille Newhouse (Advance Publications)",
+            "type_proprietaire": "famille",
+            "orientation": "centre"
+          }
+        },
+        {
+          "source": "BFM TV",
+          "type": "mainstream",
+          "angle": "Focus sur les gains financiers records réalisés par le militaire.",
+          "ton": "neutre",
+          "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/il-avait-remporte-plus-de-400-000-dollars-un-militaire-americain-reconnu-coupable-pour-des-paris-sur-la-chute-du-president-venezuelien-nicolas-maduro_AD-202612190069.html",
+          "citation_cle": "Il avait remporté plus de 400.000 dollars sur la plateforme Polymarket.",
+          "groupe_media": {
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        }
+      ],
+      "ce_quon_ne_sait_pas": [
+        "La peine exacte qui sera prononcée lors de l'audience de sentence.",
+        "Si Polymarket sera contraint de geler ou de restituer les fonds remportés."
+      ],
+      "sources": [
+        {
+          "nom": "BFM TV",
+          "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/il-avait-remporte-plus-de-400-000-dollars-un-militaire-americain-reconnu-coupable-pour-des-paris-sur-la-chute-du-president-venezuelien-nicolas-maduro_AD-202612190069.html",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        },
+        {
+          "nom": "Wired",
+          "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
+          "type": "tech",
+          "groupe_media": {
+            "nom": "Condé Nast",
+            "proprietaire": "Famille Newhouse (Advance Publications)",
+            "type_proprietaire": "famille",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/19/un-militaire-americain-reconnu-coupable-de-fraude-pour-avoir-mise-sur-la-chute-de-nicolas-maduro-tout-en-etant-implique-dans-sa-capture_6823018_3210.html",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        }
+      ],
+      "premiere_apparition": "2026-10-15"
+    }
+  ],
+  "sujets_refroidis": [
+    {
+      "titre": "Affaire Epstein : Veto de Donald Trump sur la loi de transparence",
+      "slug": "trump-veto-loi-epstein-transparence",
+      "rubrique": "international",
+      "resume": "Après le veto présidentiel de Donald Trump, le débat s'est déplacé vers le Congrès où les républicains se divisent sur la nécessité de passer outre ce veto. Les experts juridiques prévoient de longs délais avant toute nouvelle révélation.",
+      "chronologie": [
+        {
+          "date": "2026-12-18",
+          "texte": "Trump affirme que son veto est populaire auprès de sa base.",
+          "source": "The Guardian"
+        },
+        {
+          "date": "2026-12-17",
+          "texte": "Veto officiel opposé à la loi sur la déclassification des dossiers Epstein.",
+          "source": "BBC News"
         }
       ],
       "couvertures": [
         {
           "source": "BBC News",
           "type": "etranger",
-          "angle": "Focus sur le timing théâtral du veto juste avant la deadline.",
+          "angle": "Analyse des obstacles juridiques persistants malgré la pression législative.",
           "ton": "factuel",
-          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-          "citation_cle": "Le veto a été annoncé 20 minutes avant que le projet ne devienne loi.",
-          "groupe_media": {
-            "nom": "BBC",
-            "proprietaire": "État britannique",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
-        },
-        {
-          "source": "L'Obs",
-          "type": "mainstream",
-          "angle": "Analyse des liens potentiels entre le scandale Nvidia et l'affaire Epstein.",
-          "ton": "critique",
-          "url": "https://www.nouvelobs.com/monde/20261217.OBS248681/pourquoi-trump-a-bloque-in-extremis-une-loi-pour-la-transparence-dans-l-affaire-epstein.html",
-          "citation_cle": "Le texte était censé donner aux victimes la possibilité de poursuivre le ministère de la justice.",
-          "groupe_media": null
-        },
-        {
-          "source": "Libération",
-          "type": "mainstream",
-          "angle": "Affaire Epstein : Donald Trump bloque in extremis une loi pour plus de transparence",
-          "ton": "factuel",
-          "url": "https://www.liberation.fr/international/amerique/affaire-epstein-donald-trump-bloque-in-extremis-une-loi-pour-plus-de-transparence-20261217_VJN5XAKQMRAV3IWCD2XGUUPXWA/",
-          "citation_cle": "Le président américain a mis son veto mercredi 16 décembre à un texte adopté par le Congrès début décembre qui appelait ",
-          "groupe_media": {
-            "nom": "Libération",
-            "proprietaire": "Fonds de dotation",
-            "type_proprietaire": "fondation",
-            "orientation": "centre-gauche"
-          }
+          "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo",
+          "citation_cle": "La libération des nouveaux fichiers fait face à un chemin incertain."
         }
       ],
       "ce_quon_ne_sait_pas": [
-        "Le Congrès trouvera-t-il la majorité de deux tiers pour annuler le veto ?",
-        "Quels noms spécifiques figurent dans les documents que Trump refuse de publier ?"
+        "Si le Congrès obtiendra la majorité des deux tiers pour annuler le veto."
       ],
       "sources": [
         {
           "nom": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "BBC",
-            "proprietaire": "État britannique",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
+          "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo",
+          "type": "institutionnel"
         },
         {
-          "nom": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/affaire-epstein-donald-trump-bloque-in-extremis-une-loi-pour-la-transparence-20261217",
-          "type": "mainstream",
-          "groupe_media": null
-        },
-        {
-          "nom": "Libération",
-          "url": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lunion-des-etudiants-juifs-de-france-diffuse-des-paroles-de-ginette-kolinka-sur-la-facade-du-siege-du-rn-20261217_BASXQVSA5NGD5KSPM2PVICSATU/",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Libération",
-            "proprietaire": "Fonds de dotation",
-            "type_proprietaire": "fondation",
-            "orientation": "centre-gauche"
-          }
-        },
-        {
-          "nom": "20 Minutes",
-          "url": "https://www.20minutes.fr/societe/4270596-20261217-mobilisation-19-decembre-autorites-anticipent-samedi-haut-risque?at_medium=display&at_campaign=149",
-          "type": "mainstream",
-          "groupe_media": null
-        },
-        {
-          "nom": "L'Obs",
-          "url": "https://www.nouvelobs.com/monde/20261217.OBS248681/pourquoi-trump-a-bloque-in-extremis-une-loi-pour-la-transparence-dans-l-affaire-epstein.html",
-          "type": "mainstream",
-          "groupe_media": null
+          "nom": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+          "type": "mainstream"
         }
       ],
-      "premiere_apparition": "2026-12-17"
-    },
-    {
-      "titre": "Procès Bolloré : 4 ans de prison avec sursis requis pour corruption au Togo",
-      "slug": "proces-bollore-corruption-togo-requisitoire",
-      "rubrique": "justice",
-      "tldr": [
-        "Peine de 4 ans avec sursis et amende maximale requises contre Vincent Bolloré.",
-        "Le parquet demande 5 ans d'interdiction de gestion avec exécution provisoire.",
-        "Accusations de financement occulte de la campagne du président Faure Gnassingbé."
-      ],
-      "resume": "Le Parquet National Financier (PNF) a frappé fort lors du procès de Vincent Bolloré, accusé d'avoir utilisé les activités de communication d'Havas pour obtenir des concessions portuaires au Togo (Mediapart). Le procureur a fustigé des pratiques qui ont « terni l'image de la France » et a requis une interdiction de gérer qui écarterait de fait le milliardaire de son empire industriel (L'Humanité). La défense dénonce un acharnement et un dossier reposant sur des faits datant de 2010. Le jugement pourrait marquer un tournant dans la lutte contre la corruption transnationale « à la française ».",
-      "contexte_historique": "En 2021, Vincent Bolloré avait tenté une procédure de plaider-coupable (CJIP), mais le tribunal avait refusé de l'homologuer, estimant qu'un procès public était nécessaire vu la gravité des faits (L'Obs). Ce dossier s'inscrit dans la longue histoire des relations complexes entre les groupes industriels français et les présidences africaines, souvent qualifiée de 'Françafrique'.",
-      "implications": [
-        "Potentielle mise en retrait forcée de Vincent Bolloré de la direction de Vivendi et Bolloré SE.",
-        "Signal fort envoyé aux entreprises françaises opérant à l'étranger sur les risques de corruption."
-      ],
-      "chronologie": [
-        {
-          "date": "2026-12-16",
-          "texte": "Le PNF requiert 4 ans de prison avec sursis et l'interdiction de gérer.",
-          "source": "Mediapart"
-        },
-        {
-          "date": "2026-12-11",
-          "texte": "Ouverture du procès devant la 32e chambre du tribunal correctionnel de Paris.",
-          "source": "L'Obs"
-        },
-        {
-          "date": "2010-01-01",
-          "texte": "Période présumée des faits lors de l'élection présidentielle togolaise.",
-          "source": "L'Humanité"
-        }
-      ],
-      "couvertures": [
-        {
-          "source": "Mediapart",
-          "type": "investigation",
-          "angle": "Focus sur la volonté du parquet d'écarter Bolloré de son empire.",
-          "ton": "critique",
-          "url": "https://www.mediapart.fr/journal/france/171226/corruption-au-togo-le-parquet-veut-ecarter-vincent-bollore-de-son-empire",
-          "citation_cle": "Le parquet veut écarter Vincent Bolloré de son empire.",
-          "groupe_media": {
-            "nom": "Mediapart",
-            "proprietaire": "Fonds pour une presse libre",
-            "type_proprietaire": "fondation",
-            "orientation": "gauche"
-          }
-        },
-        {
-          "source": "L'Humanité",
-          "type": "mainstream",
-          "angle": "Dénonciation d'un système qui détruit l'État de droit.",
-          "ton": "engagé",
-          "url": "https://www.humanite.fr/societe/corruption/vous-etes-lhomme-qui-detruit-letat-de-droit-et-la-republique-quatre-ans-de-prison-avec-sursis-requis-contre-vincent-bollore-dans-laffaire-des",
-          "citation_cle": "Vous êtes l’homme qui détruit l’État de droit et la République.",
-          "groupe_media": {
-            "nom": "L'Humanité",
-            "proprietaire": "Société des lecteurs et salariés",
-            "type_proprietaire": "cooperative",
-            "orientation": "gauche"
-          }
-        },
-        {
-          "source": "BFM TV",
-          "type": "mainstream",
-          "angle": "Togo : lourde peine requise contre Bolloré",
-          "ton": "factuel",
-          "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-togo-lourde-peine-requise-contre-bollore_VN-202612170245.html",
-          "citation_cle": "Il est soupçonné d'avoir corrompu le president du Togo en 2010. Les procureurs ont requis hier 4 ans de prison avec surs",
-          "groupe_media": {
-            "nom": "CMA CGM",
-            "proprietaire": "Rodolphe Saadé",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        }
-      ],
-      "ce_quon_ne_sait_pas": [
-        "Le tribunal suivra-t-il l'exécution provisoire, ce qui forcerait un départ immédiat malgré un appel ?",
-        "Quel impact sur la stratégie média du groupe (Canal+ en cas de condamnation ?"
-      ],
-      "sources": [
-        {
-          "nom": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/france/171226/corruption-au-togo-le-parquet-veut-ecarter-vincent-bollore-de-son-empire",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Mediapart",
-            "proprietaire": "Fonds pour une presse libre",
-            "type_proprietaire": "fondation",
-            "orientation": "gauche"
-          }
-        },
-        {
-          "nom": "L'Humanité",
-          "url": "https://www.humanite.fr/societe/corruption/vous-etes-lhomme-qui-detruit-letat-de-droit-et-la-republique-quatre-ans-de-prison-avec-sursis-requis-contre-vincent-bollore-dans-laffaire-des",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "L'Humanité",
-            "proprietaire": "Société des lecteurs et salariés",
-            "type_proprietaire": "cooperative",
-            "orientation": "gauche"
-          }
-        },
-        {
-          "nom": "L'Obs",
-          "url": "https://www.nouvelobs.com/justice/20261217.OBS248623/vous-avez-terni-l-image-de-la-france-au-tribunal-la-sale-journee-de-bollore-que-le-pnf-veut-mettre-a-la-retraite.html",
-          "type": "mainstream",
-          "groupe_media": null
-        },
-        {
-          "nom": "BFM TV",
-          "url": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-togo-lourde-peine-requise-contre-bollore_VN-202612170245.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "CMA CGM",
-            "proprietaire": "Rodolphe Saadé",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        }
-      ],
-      "premiere_apparition": "2026-12-11"
-    }
-  ],
-  "sujets_refroidis": [
-    {
-      "titre": "Clôture du G20 à Miami",
-      "slug": "cloture-g20-miami",
-      "rubrique": "international",
-      "resume": "Le sommet s'est achevé sur un constat de division profonde concernant l'Ukraine et une absence de consensus sur la régulation de l'IA, malgré les appels de l'UE.",
-      "chronologie": [
-        {
-          "date": "2026-12-14",
-          "texte": "Publication du communiqué final a minima.",
-          "source": "France 24 EN"
-        }
-      ],
-      "couvertures": [
-        {
-          "source": "France 24 EN",
-          "type": "etranger",
-          "angle": "Échec des négociations sur le climat et l'IA.",
-          "ton": "factuel",
-          "url": "https://www.france24.com/en/tag/g20/",
-          "citation_cle": "Un sommet pour rien ?"
-        }
-      ],
-      "ce_quon_ne_sait_pas": [
-        "L'impact réel des discussions bilatérales hors communiqué."
-      ],
-      "sources": [
-        {
-          "nom": "France 24 EN",
-          "url": "https://www.france24.com/en/tag/g20/",
-          "type": "etranger"
-        }
-      ],
-      "derniere_mise_a_jour": "2026-12-17",
-      "statut": "Le sujet sort de l'immédiateté médiatique après le départ des délégations."
+      "derniere_mise_a_jour": "2026-12-19",
+      "statut": "Le sujet entre dans une phase de blocage législatif et judiciaire prolongée."
     }
   ],
   "meta": {
-    "nb_articles_analyses": 589,
+    "nb_articles_analyses": 663,
     "modele": "gemini/gemini-3-flash-preview",
     "version_pipeline": "3.0.0"
   }

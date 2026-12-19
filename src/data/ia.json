@@ -1,58 +1,47 @@
 {
-  "date": "2026-12-17",
-  "genere_a": "2026-12-17T08:08:47.265Z",
+  "date": "2026-12-19",
+  "genere_a": "2026-12-19T05:35:21.021Z",
   "faits_ia": [
     {
-      "titre": "OpenAI lance GPT-6.3 Astra, un agent capable d'autonomie prolongée",
+      "titre": "OpenAI dévoile GPT-Live-1.2 avec interaction vidéo en temps réel",
       "sous_section": "annonces",
-      "resume": "OpenAI introduit GPT-6.3 Astra, une évolution majeure transformant l'assistant en collaborateur autonome capable de gérer des projets sur plusieurs heures sans intervention humaine. Le modèle démontre des capacités d'analyse visuelle stupéfiantes, comme la reconstitution de documents déchiquetés ou la déduction de codes de déverrouillage de smartphones.",
-      "pourquoi_ca_compte": "On passe de l'IA conversationnelle à l'IA 'agente' : cela pose des questions cruciales sur la responsabilité juridique des actions de l'IA et sur la sécurité des données personnelles (codes d'accès).",
+      "resume": "OpenAI a lancé GPT-Live-1.2, une mise à jour majeure permettant à ChatGPT d'interagir en vidéo via la caméra d'un smartphone. Cette version supporte le 'full-duplex', signifiant que l'IA peut voir, écouter et répondre simultanément sans interruption, analysant l'environnement de l'utilisateur en direct pour répondre à ses questions.",
+      "pourquoi_ca_compte": "Cette évolution transforme l'IA en un assistant visuel omniprésent, posant des questions inédites sur la vie privée et la capture de données biométriques en temps réel.",
       "sources": [
         {
-          "nom": "Futura Sciences",
-          "url": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-gpt-63-astra-openai-veut-transformer-votre-assistant-conversationnel-veritable-collaborateur-capable-travailler-seul-pendant-heures-140269/#xtor%3DRSS-8",
-          "type": "mainstream",
+          "nom": "OpenAI Blog",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "type": "institutionnel",
           "groupe_media": {
-            "nom": "Futura",
-            "proprietaire": "Futura (indépendant)",
+            "nom": "OpenAI",
+            "proprietaire": "OpenAI Inc. (for-profit transition)",
             "type_proprietaire": "independant",
             "orientation": "centre"
           }
         },
         {
-          "nom": "Next",
-          "url": "https://next.ink/274261/gpt-6-3-astra-devine-les-codes-des-iphone-et-reconstitue-les-documents-dechiquetes/",
-          "type": "investigation",
+          "nom": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "type": "mainstream",
           "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
+            "nom": "Yahoo (AOL / Oath)",
+            "proprietaire": "Apollo Global Management",
+            "type_proprietaire": "milliardaire",
             "orientation": "centre"
           }
         }
       ],
-      "lien": "https://next.ink/274261/gpt-6-3-astra-devine-les-codes-des-iphone-et-reconstitue-les-documents-dechiquetes/"
+      "lien": "https://openai.com/index/introducing-gpt-live-1-2"
     },
     {
-      "titre": "Quatre États américains demandent la suspension des IA les plus risquées",
-      "sous_section": "regulation",
-      "resume": "Prenant au mot les alertes des dirigeants de la tech, quatre États américains ont saisi la justice pour suspendre le développement des modèles d'IA à haut risque. Ils exigent un moratoire le temps d'imposer des cadres de sécurité stricts, s'inspirant des régulations des industries dangereuses comme le nucléaire ou la chimie.",
-      "pourquoi_ca_compte": "C'est un bras de fer direct entre le pouvoir politique local et les Big Tech, marquant une volonté de passer des promesses éthiques à des contraintes légales fermes.",
+      "titre": "L'IA bouscule les mathématiques avec une nouvelle théorie de résolution",
+      "sous_section": "recherche",
+      "resume": "Des résultats publiés par OpenAI le 15 décembre révèlent qu'une IA a développé une méthode de résolution de problèmes mathématiques totalement inédite. Cette avancée suggère une forme de créativité machine capable de dépasser la simple synthèse de connaissances humaines existantes pour explorer de nouveaux champs théoriques.",
+      "pourquoi_ca_compte": "Si l'IA devient capable de formuler ses propres théories scientifiques, cela accélère la recherche mais pose le défi de la 'boîte noire' : pourrons-nous toujours comprendre les démonstrations produites ?",
       "sources": [
         {
-          "nom": "Next",
-          "url": "https://next.ink/274307/quatre-etats-us-veulent-faire-suspendre-le-developpement-des-ia-les-plus-dangereuses/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        },
-        {
           "nom": "The Conversation FR",
-          "url": "https://theconversation.com/ce-que-la-regulation-de-lia-pourrait-apprendre-des-industries-les-plus-dangereuses-du-monde-298059",
+          "url": "https://theconversation.com/une-cartographie-de-lia-entre-logiciels-de-preuves-mathematiques-et-ia-generatives-298764",
           "type": "mainstream",
           "groupe_media": {
             "nom": "The Conversation",
@@ -62,17 +51,17 @@
           }
         }
       ],
-      "lien": "https://next.ink/274307/quatre-etats-us-veulent-faire-suspendre-le-developpement-des-ia-les-plus-dangereuses/"
+      "lien": null
     },
     {
-      "titre": "Donald Trump écarte toute régulation mondiale de l'IA au G20",
+      "titre": "Newsweek poursuit OpenAI pour violation de copyright",
       "sous_section": "regulation",
-      "resume": "Lors du sommet du G20, le président américain Donald Trump a fermement rejeté les appels internationaux à une régulation coordonnée de l'IA. Il privilégie une approche de compétition débridée, craignant que des freins réglementaires n'affaiblissent la domination technologique des États-Unis face à leurs rivaux.",
-      "pourquoi_ca_compte": "Cette position fragilise les efforts de gouvernance mondiale (comme l'AI Act européen) et risque de créer une 'course aux armements' algorithmique sans garde-fous.",
+      "resume": "Le magazine Newsweek a déposé une plainte contre OpenAI, rejoignant une liste croissante de médias accusant l'entreprise d'utiliser leurs contenus protégés sans autorisation ni rémunération pour entraîner ses modèles. Cette action s'ajoute à une série de litiges juridiques qui pourraient redéfinir la notion de 'fair use' pour l'IA générative.",
+      "pourquoi_ca_compte": "L'issue de ces procès déterminera si le modèle économique de l'IA peut reposer sur l'exploitation gratuite de l'information produite par les journalistes.",
       "sources": [
         {
           "nom": "Next",
-          "url": "https://next.ink/274236/g20-donald-trump-ecarte-toute-regulation-mondiale-de-lia/",
+          "url": "https://next.ink/brief-article/le-magazine-newsweek-attaque-en-justice-openai-pour-violation-du-copyright/",
           "type": "investigation",
           "groupe_media": {
             "nom": "Next (ex-Next INpact)",
@@ -80,10 +69,39 @@
             "type_proprietaire": "independant",
             "orientation": "centre"
           }
-        },
+        }
+      ],
+      "lien": "https://next.ink/brief-article/le-magazine-newsweek-attaque-en-justice-openai-pour-violation-du-copyright/"
+    },
+    {
+      "titre": "NVIDIA envisage de louer ses puces IA plutôt que de les vendre",
+      "sous_section": "business",
+      "resume": "NVIDIA étudie un changement radical de modèle économique : passer de la vente de processeurs à un système de location avec partage de revenus. Cette stratégie viserait à garder un contrôle strict sur l'usage des puces et à limiter les risques de contrebande vers des pays sous embargo.",
+      "pourquoi_ca_compte": "En restant propriétaire du matériel, NVIDIA renforce son monopole et s'octroie un droit de regard permanent sur les projets développés par ses clients.",
+      "sources": [
+        {
+          "nom": "Next",
+          "url": "https://next.ink/274700/nvidia-envisage-de-louer-ses-puces-ia-pour-mieux-en-controler-les-usages/",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": "https://next.ink/274700/nvidia-envisage-de-louer-ses-puces-ia-pour-mieux-en-controler-les-usages/"
+    },
+    {
+      "titre": "Désinformation : des portraits générés par IA utilisés par l'extrême droite",
+      "sous_section": "societe",
+      "resume": "Suite au meurtre de Valentin Rey à Nîmes, des visuels générés par intelligence artificielle présentant de faux suspects ont été massivement relayés par des cercles d'extrême droite. Ces images visaient à donner un visage aux suspects avant toute confirmation officielle, alimentant des tensions lors de manifestations non déclarées.",
+      "pourquoi_ca_compte": "L'IA devient une arme de propagande immédiate pour manipuler l'opinion lors de faits divers tragiques, rendant le travail de vérification des faits vital pour la paix civile.",
+      "sources": [
         {
           "nom": "France 24 FR",
-          "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261216-g20-donald-trump-a-t-il-insult%C3%A9-emmanuel-macron-et-humili%C3%A9-andy-burnham",
+          "url": "https://www.france24.com/fr/france/20261218-faux-portraits-suspects-meurtre-valentin-rey-relay%C3%A9s-en-masse-par-extr%C3%AAme-droite",
           "type": "mainstream",
           "groupe_media": {
             "nom": "France Médias Monde",
@@ -91,232 +109,101 @@
             "type_proprietaire": "etat",
             "orientation": "centre"
           }
+        },
+        {
+          "nom": "CheckNews",
+          "url": "https://www.liberation.fr/checknews/mort-de-valentin-rey-qui-sont-les-militants-dextreme-droite-qui-ont-defile-a-nimes-20261216_H6RYQCPTJJH4NKPOBH5QMSVDMM/",
+          "type": "fact-check",
+          "groupe_media": {
+            "nom": "Libération",
+            "proprietaire": "Fonds de dotation",
+            "type_proprietaire": "fondation",
+            "orientation": "centre-gauche"
+          }
         }
       ],
-      "lien": "https://next.ink/274236/g20-donald-trump-ecarte-toute-regulation-mondiale-de-lia/"
+      "lien": null
     },
     {
-      "titre": "Les bots et l'IA représentent désormais la majorité du trafic internet",
+      "titre": "Grève historique chez OVHcloud : les travailleurs de l'ombre de l'IA",
+      "sous_section": "societe",
+      "resume": "Les salariés des centres de données d'OVHcloud sont en grève pour dénoncer des conditions de travail dégradées : températures extrêmes en salle, sous-effectifs et salaires stagnants. Certains techniciens rapportent devoir gérer jusqu'à quinze machines simultanément dans un contexte de forte croissance du secteur.",
+      "pourquoi_ca_compte": "Derrière la dématérialisation de l'IA se cachent des infrastructures physiques et des travailleurs précaires dont les droits sont essentiels à la souveraineté numérique européenne.",
+      "sources": [
+        {
+          "nom": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/economie-et-social/181226/chez-ovh-des-salaries-des-data-centers-en-greve-parfois-je-gere-quinze-machines-simultanement",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Mediapart",
+            "proprietaire": "Fonds pour une presse libre",
+            "type_proprietaire": "fondation",
+            "orientation": "gauche"
+          }
+        }
+      ],
+      "lien": "https://www.mediapart.fr/journal/economie-et-social/181226/chez-ovh-des-salaries-des-data-centers-en-greve-parfois-je-gere-quinze-machines-simultanement"
+    },
+    {
+      "titre": "Google lance un modèle d'IA à poids ouverts pour la biomédecine",
       "sous_section": "recherche",
-      "resume": "Pour la première fois, les données confirment que les bots ont dépassé les humains en volume d'activité sur le web. Cette 'prise de contrôle' change radicalement la nature du réseau, créant un environnement où les interactions automatisées dominent les échanges réels.",
-      "pourquoi_ca_compte": "Cela pose un problème de confiance : comment distinguer le contenu humain de la génération synthétique à grande échelle et quel impact sur la formation de l'opinion publique ?",
+      "resume": "Google a publié un nouveau modèle d'IA spécialisé en biomédecine sous licence à poids ouverts. Cette initiative vise à accélérer la recherche en imagerie médicale et le diagnostic, tout en soulevant des questions sur la dépendance des professionnels de santé envers ces outils automatisés.",
+      "pourquoi_ca_compte": "L'ouverture des modèles permet une meilleure transparence scientifique, mais nécessite un encadrement pour éviter une perte de compétence des praticiens humains.",
       "sources": [
         {
-          "nom": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-          "type": "etranger",
+          "nom": "Next",
+          "url": "https://next.ink/brief-article/google-lance-un-modele-a-poids-ouverts-en-biomedecine/",
+          "type": "investigation",
           "groupe_media": {
-            "nom": "MIT (Massachusetts Institute of Technology)",
-            "proprietaire": "MIT",
-            "type_proprietaire": "fondation",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "MIT (Massachusetts Institute of Technology)",
-            "proprietaire": "MIT",
-            "type_proprietaire": "fondation",
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
+            "type_proprietaire": "independant",
             "orientation": "centre"
           }
         }
       ],
-      "lien": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+      "lien": "https://next.ink/brief-article/google-lance-un-modele-a-poids-ouverts-en-biomedecine/"
     },
     {
-      "titre": "Jensen Huang (Nvidia) au cœur d'un scandale personnel et politique",
-      "sous_section": "business",
-      "resume": "Le PDG de Nvidia, Jensen Huang, fait face à une surveillance accrue après avoir admis devant le Congrès américain des relations inappropriées avec des ressortissants étrangers. Des allégations de liens avec une espionne chinoise présumée circulent, menaçant la stabilité de l'entreprise leader des puces IA.",
-      "pourquoi_ca_compte": "Nvidia étant le pilier de l'infrastructure IA mondiale, toute déstabilisation de sa direction a des répercussions immédiates sur les marchés financiers et la chaîne d'approvisionnement technologique.",
+      "titre": "L'EFF lance une extension pour supprimer l'IA des recherches Google",
+      "sous_section": "regulation",
+      "resume": "L'Electronic Frontier Foundation (EFF) a critiqué le déploiement forcé de 'AI Overviews' par Google et a lancé une extension de navigateur gratuite pour les supprimer. L'organisation demande que les utilisateurs puissent désactiver ces résumés générés par IA, comme c'est déjà le cas pour les comptes scolaires.",
+      "pourquoi_ca_compte": "Il s'agit d'une lutte pour le contrôle de l'interface utilisateur et le droit de choisir entre une information sourcée traditionnellement et une synthèse automatisée.",
       "sources": [
         {
-          "nom": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "BBC",
-            "proprietaire": "État britannique",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
-        },
-        {
           "nom": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-          "type": "etranger",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+          "type": "mainstream",
           "groupe_media": {
             "nom": "Yahoo (AOL / Oath)",
             "proprietaire": "Apollo Global Management",
             "type_proprietaire": "milliardaire",
             "orientation": "centre"
           }
-        }
-      ],
-      "lien": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
-    },
-    {
-      "titre": "Saisie record de 200 millions de dollars de puces Nvidia volées",
-      "sous_section": "business",
-      "resume": "La police californienne a récupéré un stock massif de puces Nvidia lors d'une course-poursuite. Ces composants, essentiels pour l'entraînement des modèles d'IA, font l'objet d'un marché noir florissant en raison des pénuries et de leur valeur stratégique.",
-      "pourquoi_ca_compte": "La criminalité organisée s'attaque désormais aux infrastructures physiques de l'IA, soulignant que ces puces sont devenues 'l'or numérique' du 21e siècle.",
-      "sources": [
-        {
-          "nom": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Al Jazeera Media Network",
-            "proprietaire": "État du Qatar",
-            "type_proprietaire": "etat",
-            "orientation": "variable"
-          }
         },
         {
-          "nom": "20 Minutes",
-          "url": "https://www.20minutes.fr/monde/etats-unis/4270581-20261217-etats-unis-plus-200-millions-dollars-puces-nvidia-volees-retrouvees-californie?at_medium=display&at_campaign=149",
-          "type": "mainstream",
-          "groupe_media": null
-        }
-      ],
-      "lien": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss"
-    },
-    {
-      "titre": "L'IA menace la sécurité bancaire et le chiffrage des données",
-      "sous_section": "societe",
-      "resume": "Geoffrey Hinton, prix Nobel et pionnier de l'IA, alerte sur la capacité des nouveaux modèles à concevoir des cyberattaques imprévisibles pouvant faire s'effondrer les grandes banques. Parallèlement, le renseignement américain s'inquiète de la menace de l'IA sur la cryptographie actuelle.",
-      "pourquoi_ca_compte": "Si le chiffrage de nos communications et la sécurité de nos comptes bancaires deviennent obsolètes face à l'IA, c'est tout l'édifice de la confiance numérique qui s'écroule.",
-      "sources": [
-        {
-          "nom": "Slate FR",
-          "url": "https://www.slate.fr/economie/les-grandes-banques-pourraient-s-effondrer-a-cause-de-cyberattaques-affirme-un-prix-nobel-specialiste-de-l-ia",
-          "type": "mainstream",
+          "nom": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
+          "type": "etranger",
           "groupe_media": {
-            "nom": "Slate FR",
-            "proprietaire": "Slate.fr (indépendant)",
+            "nom": "The Register",
+            "proprietaire": "Situation Publishing",
             "type_proprietaire": "independant",
             "orientation": "centre"
           }
-        },
-        {
-          "nom": "L'Obs",
-          "url": "https://www.nouvelobs.com/economie/20261215.OBS237815/l-ia-menace-t-elle-le-chiffrage-qui-securise-tous-nos-echanges-numeriques-on-n-est-certain-de-rien.html",
-          "type": "mainstream",
-          "groupe_media": null
         }
       ],
-      "lien": "https://www.slate.fr/economie/les-grandes-banques-pourraient-s-effondrer-a-cause-de-cyberattaques-affirme-un-prix-nobel-specialiste-de-l-ia"
+      "lien": null
     },
     {
-      "titre": "L'essor de l'IA aux USA provoque une ruée vers les centrales à gaz",
-      "sous_section": "societe",
-      "resume": "Pour répondre aux besoins énergétiques colossaux des centres de données IA, au moins 130 nouvelles centrales à gaz sont prévues aux États-Unis. Ces installations pourraient émettre autant de gaz à effet de serre que l'Allemagne entière chaque année.",
-      "pourquoi_ca_compte": "Le coût environnemental de l'IA entre en contradiction directe avec les objectifs climatiques mondiaux, forçant un arbitrage entre progrès technologique et survie écologique.",
-      "sources": [
-        {
-          "nom": "The Guardian",
-          "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Scott Trust",
-            "proprietaire": "Scott Trust Limited",
-            "type_proprietaire": "fondation",
-            "orientation": "centre-gauche"
-          }
-        },
-        {
-          "nom": "Sciences et Avenir",
-          "url": "https://www.sciencesetavenir.fr/high-tech/intelligence-artificielle/aux-etats-unis-l-essor-de-l-ia-provoque-une-ruee-vers-les-centrales-a-gaz_196874?xtor=RSS-12",
-          "type": "mainstream",
-          "groupe_media": null
-        }
-      ],
-      "lien": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany"
-    },
-    {
-      "titre": "Meta déploie son assistant Muse sur les lunettes Ray-Ban aux USA",
+      "titre": "Comparatif massif : les petits modèles d'IA (5B) pour le code local",
       "sous_section": "annonces",
-      "resume": "Meta commence le déploiement de son IA Muse sur ses lunettes connectées. Les utilisateurs peuvent désormais interagir avec l'assistant de manière fluide, synchroniser leurs conversations entre appareils et utiliser des mots de réveil personnalisés.",
-      "pourquoi_ca_compte": "L'IA devient 'portable' et visuelle, s'intégrant dans le quotidien physique des citoyens, ce qui renforce les enjeux de vie privée et de surveillance constante.",
+      "resume": "Une étude comparative portant sur une centaine de modèles d'IA de moins de 5 milliards de paramètres a été réalisée pour évaluer leurs capacités de programmation en local. Le protocole utilise des exercices inédits pour éviter que les modèles ne 'trichent' en utilisant des données d'entraînement déjà vues sur le web.",
+      "pourquoi_ca_compte": "Le développement d'IA performantes capables de tourner localement garantit la confidentialité du code source pour les entreprises et les citoyens.",
       "sources": [
-        {
-          "nom": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Yahoo (AOL / Oath)",
-            "proprietaire": "Apollo Global Management",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Vox Media",
-            "proprietaire": "Vox Media Inc.",
-            "type_proprietaire": "independant",
-            "orientation": "centre-gauche"
-          }
-        }
-      ],
-      "lien": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
-    },
-    {
-      "titre": "L'Apple Vision Pro en difficulté dans les boutiques physiques",
-      "sous_section": "business",
-      "resume": "L'Apple Vision Pro semble marquer le pas. Le produit n'est plus disponible pour retrait immédiat dans la quasi-totalité des magasins Apple aux États-Unis. Le personnel de vente décrit un produit 'mort' commercialement, alors qu'Apple se tournerait vers des lunettes plus légères.",
-      "pourquoi_ca_compte": "L'échec potentiel du casque d'Apple montre que même les géants de la tech peinent à imposer des interfaces immersives coûteuses face à des usages IA plus simples (lunettes, agents).",
-      "sources": [
-        {
-          "nom": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Yahoo (AOL / Oath)",
-            "proprietaire": "Apollo Global Management",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "The Verge",
-          "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Vox Media",
-            "proprietaire": "Vox Media Inc.",
-            "type_proprietaire": "independant",
-            "orientation": "centre-gauche"
-          }
-        }
-      ],
-      "lien": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/"
-    },
-    {
-      "titre": "Divulgation d'une faille iOS non corrigée suite au silence d'Apple",
-      "sous_section": "societe",
-      "resume": "Frustré par l'absence de réponse d'Apple après plusieurs mois, un chercheur en sécurité a publié le code d'exploitation 'hotd0g' pour une faille iOS. Elle permet à une application malveillante d'accéder aux fichiers d'autres applications.",
-      "pourquoi_ca_compte": "Cela souligne les limites des programmes de 'Bug Bounty' et met en danger des millions d'utilisateurs d'iPhone par une divulgation publique forcée.",
-      "sources": [
-        {
-          "nom": "Numerama",
-          "url": "https://www.numerama.com/cyberguerre/2402861-excede-par-le-silence-dapple-un-chercheur-lache-hotd0g-dans-la-nature-une-faille-dios-que-personne-na-encore-corrigee.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Humanoid",
-            "proprietaire": "Humanoid (indépendant)",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        },
         {
           "nom": "Next",
-          "url": "https://next.ink/274201/frustre-un-chercheur-publie-les-details-dune-faille-ios-quapple-na-pas-corrigee/",
+          "url": "https://next.ink/268951/comparatif-geant-de-100-ia-pour-coder-en-local-on-debute-avec-les-modeles-jusqua-5b/",
           "type": "investigation",
           "groupe_media": {
             "nom": "Next (ex-Next INpact)",
@@ -326,86 +213,83 @@
           }
         }
       ],
-      "lien": "https://next.ink/274201/frustre-un-chercheur-publie-les-details-dune-faille-ios-quapple-na-pas-corrigee/"
+      "lien": "https://next.ink/268951/comparatif-geant-de-100-ia-pour-coder-en-local-on-debute-avec-les-modeles-jusqua-5b/"
     },
     {
-      "titre": "Fermeture forcée de la bibliothèque clandestine Anna’s Archive",
+      "titre": "Colossal Biosciences : doutes sur la résurrection d'espèces éteintes",
       "sous_section": "societe",
-      "resume": "La célèbre bibliothèque en ligne gratuite Anna’s Archive a annoncé sa fermeture suite à une mesure coercitive ayant coupé l'accès à ses serveurs. Le site était un pilier de l'accès libre (mais illégal) à la connaissance mondiale.",
-      "pourquoi_ca_compte": "C'est une victoire majeure pour les ayants droit, mais une perte pour l'accès aux ressources académiques dans les pays où les abonnements officiels sont inaccessibles.",
+      "resume": "La start-up Colossal Biosciences, valorisée à 10 milliards de dollars, est accusée d'avoir survendu ses avancées sur la résurrection d'espèces comme le loup sinistre. Des enquêtes révèlent que l'entreprise aurait contourné certains contrôles réglementaires tout en exagérant la fidélité génétique de ses animaux modifiés.",
+      "pourquoi_ca_compte": "Ce dossier illustre le risque de 'techno-solutionnisme' où des promesses spectaculaires attirent les capitaux sans garantie d'efficacité écologique ou d'éthique scientifique.",
       "sources": [
         {
-          "nom": "Next",
-          "url": "https://next.ink/brief-article/annas-archive-annonce-sa-fermeture/",
-          "type": "investigation",
+          "nom": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+          "type": "etranger",
           "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
+            "nom": "The New York Times Company",
+            "proprietaire": "Famille Ochs-Sulzberger",
+            "type_proprietaire": "famille",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "NYT World",
+          "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "The New York Times Company",
+            "proprietaire": "Famille Ochs-Sulzberger",
+            "type_proprietaire": "famille",
             "orientation": "centre"
           }
         }
       ],
-      "lien": "https://next.ink/brief-article/annas-archive-annonce-sa-fermeture/"
+      "lien": null
     }
   ],
   "regard_croise_ia": {
-    "sujet": "La fausse conversation Macron-Burnham et l'ingérence russe",
-    "contexte": "Une fausse conversation entre Emmanuel Macron et Andy Burnham (maire de Manchester) a circulé massivement lors du G20, provoquant des polémiques diplomatiques avant d'être identifiée comme une manipulation.",
+    "sujet": "La contestation des 'AI Overviews' de Google par l'EFF",
+    "contexte": "Google a intégré des résumés générés par IA en haut de ses résultats de recherche, une fonctionnalité impossible à désactiver pour le grand public alors qu'elle l'est pour les institutions éducatives.",
     "couvertures": [
       {
-        "source": "Mediapart",
-        "type": "investigation",
-        "angle": "Attribution aux services secrets russes (SVR) et aux officines Wagner pour déstabiliser l'Europe.",
-        "ton": "critique",
-        "url": "https://www.mediapart.fr/journal/international/171226/selon-la-dgse-les-services-de-renseignement-russes-ont-orchestre-la-fausse-conversation-macron-burn",
-        "citation_cle": "Le SVR a confié à deux officines de propagande issues de la galaxie Wagner le soin d’amplifier ce faux échange.",
-        "groupe_media": {
-          "nom": "Mediapart",
-          "proprietaire": "Fonds pour une presse libre",
-          "type_proprietaire": "fondation",
-          "orientation": "gauche"
-        }
-      },
-      {
-        "source": "France 24 FR",
+        "source": "TechCrunch",
         "type": "mainstream",
-        "angle": "Fact-checking sur la viralité des polémiques au G20 et l'impact sur l'image des dirigeants.",
+        "angle": "Droit des utilisateurs et outils techniques",
         "ton": "factuel",
-        "url": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261216-g20-donald-trump-a-t-il-insult%C3%A9-emmanuel-macron-et-humili%C3%A9-andy-burnham",
-        "citation_cle": "Deux polémiques virales enflamment les réseaux sociaux.",
+        "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+        "citation_cle": "L'EFF demande à Google de laisser tout le monde désactiver l'IA dans la recherche.",
         "groupe_media": {
-          "nom": "France Médias Monde",
-          "proprietaire": "État français",
-          "type_proprietaire": "etat",
+          "nom": "Yahoo (AOL / Oath)",
+          "proprietaire": "Apollo Global Management",
+          "type_proprietaire": "milliardaire",
           "orientation": "centre"
         }
       },
       {
-        "source": "Next",
-        "type": "investigation",
-        "angle": "Lien avec le refus de Trump de réguler l'IA, créant un terreau fertile pour ces deepfakes.",
-        "ton": "neutre",
-        "url": "https://next.ink/274236/g20-donald-trump-ecarte-toute-regulation-mondiale-de-lia/",
-        "citation_cle": "Donald Trump s’est montré ferme, malgré les demandes des autres pays sur la régulation.",
+        "source": "The Register",
+        "type": "etranger",
+        "angle": "Inégalité de traitement entre écoliers et grand public",
+        "ton": "critique",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
+        "citation_cle": "Si Google peut désactiver les AI Overviews pour les écoliers, pourquoi pas pour nous ?",
         "groupe_media": {
-          "nom": "Next (ex-Next INpact)",
-          "proprietaire": "Équipe fondatrice",
+          "nom": "The Register",
+          "proprietaire": "Situation Publishing",
           "type_proprietaire": "independant",
           "orientation": "centre"
         }
       }
     ],
-    "analyse_coherence": "La couverture de cet événement illustre une fracture entre l'analyse technique du deepfake et l'analyse géopolitique. Mediapart se concentre sur l'origine étatique de la manipulation , là où France 24 reste sur une approche 'Info ou Intox' classique de vérification des faits. Le lien établi par Next est le plus politique : il suggère que l'absence de régulation mondiale, prônée par les États-Unis au même sommet, facilite précisément ce type d'attaques informationnelles. On observe une cohérence sur les faits (la conversation est fausse), mais une divergence sur l'implication : simple 'fake news' pour certains, acte de guerre hybride pour d'autres.",
+    "analyse_coherence": "Les deux sources s'accordent sur le caractère intrusif de la stratégie de Google. TechCrunch se concentre sur l'aspect pratique et le lancement de l'extension de l'EFF, tandis que The Register adopte une posture plus politique en soulignant le double standard appliqué par Google : l'entreprise reconnaît implicitement que l'IA peut être problématique ou non souhaitée (en permettant aux écoles de la bloquer) mais refuse cette liberté au grand public pour protéger son nouveau modèle publicitaire. Cette convergence médiatique met en lumière une tension croissante entre l'expérience utilisateur 'propre' et les impératifs de monétisation de l'IA générative.",
     "biais_detectes": [
-      "Focalisation sur l'attribution russe (Mediapart)",
-      "Approche centrée sur la viralité plutôt que sur la technologie IA utilisée (France 24)"
+      "Biais pro-utilisateur/libertés numériques (commun aux sources tech)",
+      "Absence de la réponse officielle détaillée de Google dans les brèves"
     ],
-    "ce_quil_faut_retenir": "L'IA générative est devenue une arme diplomatique de premier plan, utilisée pour créer des incidents factices entre alliés lors de sommets internationaux."
+    "ce_quil_faut_retenir": "La résistance s'organise contre l'imposition de l'IA dans nos outils quotidiens, passant d'une simple critique éthique à la création d'outils de blocage technique."
   },
   "dernier_decryptage_slug": null,
   "meta": {
-    "nb_articles_ia": 177,
+    "nb_articles_ia": 171,
     "nb_topics_ia": 64,
     "modele": "gemini/gemini-3-flash-preview",
     "version_pipeline": "5.0.0"
