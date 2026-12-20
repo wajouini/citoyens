@@ -1,122 +1,67 @@
 {
-  "date": "2026-12-19",
-  "genere_a": "2026-12-19T05:35:21.021Z",
+  "date": "2026-12-20",
+  "genere_a": "2026-12-20T05:35:25.488Z",
   "faits_ia": [
     {
-      "titre": "OpenAI dévoile GPT-Live-1.2 avec interaction vidéo en temps réel",
-      "sous_section": "annonces",
-      "resume": "OpenAI a lancé GPT-Live-1.2, une mise à jour majeure permettant à ChatGPT d'interagir en vidéo via la caméra d'un smartphone. Cette version supporte le 'full-duplex', signifiant que l'IA peut voir, écouter et répondre simultanément sans interruption, analysant l'environnement de l'utilisateur en direct pour répondre à ses questions.",
-      "pourquoi_ca_compte": "Cette évolution transforme l'IA en un assistant visuel omniprésent, posant des questions inédites sur la vie privée et la capture de données biométriques en temps réel.",
+      "titre": "Intégration de l'IA dans le contrôle aérien aux États-Unis",
+      "sous_section": "regulation",
+      "resume": "Des responsables de l'Administration fédérale de l'aviation (FAA) envisagent de confier à l'IA la gestion des trajectoires d'avions à haute altitude pour seconder les contrôleurs humains. Bien que l'information ait été initialement rapportée par le New York Times, la FAA a par la suite nuancé ces affirmations, soulignant la complexité de la mise en œuvre sécurisée de tels systèmes.",
+      "pourquoi_ca_compte": "Cela pose la question de la responsabilité légale et de la sécurité des passagers face à une automatisation critique de l'espace aérien.",
       "sources": [
         {
-          "nom": "OpenAI Blog",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "type": "institutionnel",
-          "groupe_media": {
-            "nom": "OpenAI",
-            "proprietaire": "OpenAI Inc. (for-profit transition)",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
+          "nom": "20 Minutes",
+          "url": "https://www.20minutes.fr/monde/4271109-20261219-etats-unis-intelligence-artificielle-va-seconder-controleurs-aeriens",
+          "type": "mainstream",
+          "groupe_media": null
         },
         {
-          "nom": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "nom": "BFM Business",
+          "url": "https://www.bfmtv.com/economie/entreprises/transports/l-intelligence-artificielle-pourrait-diriger-les-avions-a-haute-altitude-les-etats-unis-veulent-un-role-pour-l-ia-dans-le-controle-aerien_AD-202612190250.html",
           "type": "mainstream",
           "groupe_media": {
-            "nom": "Yahoo (AOL / Oath)",
-            "proprietaire": "Apollo Global Management",
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
             "type_proprietaire": "milliardaire",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "https://openai.com/index/introducing-gpt-live-1-2"
-    },
-    {
-      "titre": "L'IA bouscule les mathématiques avec une nouvelle théorie de résolution",
-      "sous_section": "recherche",
-      "resume": "Des résultats publiés par OpenAI le 15 décembre révèlent qu'une IA a développé une méthode de résolution de problèmes mathématiques totalement inédite. Cette avancée suggère une forme de créativité machine capable de dépasser la simple synthèse de connaissances humaines existantes pour explorer de nouveaux champs théoriques.",
-      "pourquoi_ca_compte": "Si l'IA devient capable de formuler ses propres théories scientifiques, cela accélère la recherche mais pose le défi de la 'boîte noire' : pourrons-nous toujours comprendre les démonstrations produites ?",
-      "sources": [
-        {
-          "nom": "The Conversation FR",
-          "url": "https://theconversation.com/une-cartographie-de-lia-entre-logiciels-de-preuves-mathematiques-et-ia-generatives-298764",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "The Conversation",
-            "proprietaire": "Consortium d'universités",
-            "type_proprietaire": "fondation",
-            "orientation": "centre"
+            "orientation": "centre-droit"
           }
         }
       ],
       "lien": null
     },
     {
-      "titre": "Newsweek poursuit OpenAI pour violation de copyright",
-      "sous_section": "regulation",
-      "resume": "Le magazine Newsweek a déposé une plainte contre OpenAI, rejoignant une liste croissante de médias accusant l'entreprise d'utiliser leurs contenus protégés sans autorisation ni rémunération pour entraîner ses modèles. Cette action s'ajoute à une série de litiges juridiques qui pourraient redéfinir la notion de 'fair use' pour l'IA générative.",
-      "pourquoi_ca_compte": "L'issue de ces procès déterminera si le modèle économique de l'IA peut reposer sur l'exploitation gratuite de l'information produite par les journalistes.",
+      "titre": "Anthropic : un mathématicien s'excuse pour des preuves illisibles",
+      "sous_section": "recherche",
+      "resume": "Levent Alpöge, chercheur chez Anthropic ayant démontré l'hypothèse de Riemann, fait l'objet d'un appel au boycott par 300 signataires. On lui reproche de publier des démonstrations mathématiques incompréhensibles, ce qu'il justifie par les restrictions de sécurité (garde-fous) de l'IA utilisée pour assister ses travaux.",
+      "pourquoi_ca_compte": "L'opacité des preuves générées ou assistées par IA menace la vérifiabilité scientifique et la transparence de la recherche fondamentale.",
       "sources": [
         {
-          "nom": "Next",
-          "url": "https://next.ink/brief-article/le-magazine-newsweek-attaque-en-justice-openai-pour-violation-du-copyright/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "https://next.ink/brief-article/le-magazine-newsweek-attaque-en-justice-openai-pour-violation-du-copyright/"
-    },
-    {
-      "titre": "NVIDIA envisage de louer ses puces IA plutôt que de les vendre",
-      "sous_section": "business",
-      "resume": "NVIDIA étudie un changement radical de modèle économique : passer de la vente de processeurs à un système de location avec partage de revenus. Cette stratégie viserait à garder un contrôle strict sur l'usage des puces et à limiter les risques de contrebande vers des pays sous embargo.",
-      "pourquoi_ca_compte": "En restant propriétaire du matériel, NVIDIA renforce son monopole et s'octroie un droit de regard permanent sur les projets développés par ses clients.",
-      "sources": [
-        {
-          "nom": "Next",
-          "url": "https://next.ink/274700/nvidia-envisage-de-louer-ses-puces-ia-pour-mieux-en-controler-les-usages/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "https://next.ink/274700/nvidia-envisage-de-louer-ses-puces-ia-pour-mieux-en-controler-les-usages/"
-    },
-    {
-      "titre": "Désinformation : des portraits générés par IA utilisés par l'extrême droite",
-      "sous_section": "societe",
-      "resume": "Suite au meurtre de Valentin Rey à Nîmes, des visuels générés par intelligence artificielle présentant de faux suspects ont été massivement relayés par des cercles d'extrême droite. Ces images visaient à donner un visage aux suspects avant toute confirmation officielle, alimentant des tensions lors de manifestations non déclarées.",
-      "pourquoi_ca_compte": "L'IA devient une arme de propagande immédiate pour manipuler l'opinion lors de faits divers tragiques, rendant le travail de vérification des faits vital pour la paix civile.",
-      "sources": [
-        {
-          "nom": "France 24 FR",
-          "url": "https://www.france24.com/fr/france/20261218-faux-portraits-suspects-meurtre-valentin-rey-relay%C3%A9s-en-masse-par-extr%C3%AAme-droite",
+          "nom": "Numerama (Boycott)",
+          "url": "https://www.numerama.com/sciences/2404365-appel-au-boycott-du-mathematicien-danthropic-23-millions-dhypotheses-en-biologie-a-verifier-course-au-soleil-artificiel-le-recap-sciences-de-la-semaine.html",
           "type": "mainstream",
-          "groupe_media": {
-            "nom": "France Médias Monde",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
+          "groupe_media": null
         },
         {
-          "nom": "CheckNews",
-          "url": "https://www.liberation.fr/checknews/mort-de-valentin-rey-qui-sont-les-militants-dextreme-droite-qui-ont-defile-a-nimes-20261216_H6RYQCPTJJH4NKPOBH5QMSVDMM/",
-          "type": "fact-check",
+          "nom": "Numerama (Excuses)",
+          "url": "https://www.numerama.com/sciences/2404869-il-est-temps-que-jecrive-quelque-chose-de-compréhensible-vise-par-un-appel-au-boycott-le-mathematicien-danthropic-qui-a-demontre-lhypothese-de-riemann-s.html",
+          "type": "mainstream",
+          "groupe_media": null
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Explosion des cyberattaques dopées à l'IA",
+      "sous_section": "societe",
+      "resume": "Les entreprises de cybersécurité alertent sur une saturation de leurs services face à une vague de hacks automatisés par IA. Ces systèmes permettent désormais de diriger des attaques ciblées à grande échelle, rendant chaque organisation et citoyen potentiellement vulnérable.",
+      "pourquoi_ca_compte": "L'IA abaisse la barrière à l'entrée pour le cybercrime, menaçant la protection des données personnelles de masse.",
+      "sources": [
+        {
+          "nom": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+          "type": "etranger",
           "groupe_media": {
-            "nom": "Libération",
-            "proprietaire": "Fonds de dotation",
+            "nom": "Scott Trust",
+            "proprietaire": "Scott Trust Limited",
             "type_proprietaire": "fondation",
             "orientation": "centre-gauche"
           }
@@ -125,69 +70,49 @@
       "lien": null
     },
     {
-      "titre": "Grève historique chez OVHcloud : les travailleurs de l'ombre de l'IA",
-      "sous_section": "societe",
-      "resume": "Les salariés des centres de données d'OVHcloud sont en grève pour dénoncer des conditions de travail dégradées : températures extrêmes en salle, sous-effectifs et salaires stagnants. Certains techniciens rapportent devoir gérer jusqu'à quinze machines simultanément dans un contexte de forte croissance du secteur.",
-      "pourquoi_ca_compte": "Derrière la dématérialisation de l'IA se cachent des infrastructures physiques et des travailleurs précaires dont les droits sont essentiels à la souveraineté numérique européenne.",
+      "titre": "Odile AI et RoonaWorks : l'IA au service des PME françaises",
+      "sous_section": "business",
+      "resume": "Les agences Odile AI et RoonaWorks multiplient les initiatives pour démocratiser l'usage de l'intelligence artificielle et de l'automatisation au sein des TPE et PME françaises. L'objectif est de faciliter l'intégration d'outils productifs dans le quotidien opérationnel des petites structures.",
+      "pourquoi_ca_compte": "La survie économique des petites entreprises dépend de leur capacité à adopter ces technologies sans disposer des budgets des grands groupes.",
       "sources": [
         {
-          "nom": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/economie-et-social/181226/chez-ovh-des-salaries-des-data-centers-en-greve-parfois-je-gere-quinze-machines-simultanement",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Mediapart",
-            "proprietaire": "Fonds pour une presse libre",
-            "type_proprietaire": "fondation",
-            "orientation": "gauche"
-          }
-        }
-      ],
-      "lien": "https://www.mediapart.fr/journal/economie-et-social/181226/chez-ovh-des-salaries-des-data-centers-en-greve-parfois-je-gere-quinze-machines-simultanement"
-    },
-    {
-      "titre": "Google lance un modèle d'IA à poids ouverts pour la biomédecine",
-      "sous_section": "recherche",
-      "resume": "Google a publié un nouveau modèle d'IA spécialisé en biomédecine sous licence à poids ouverts. Cette initiative vise à accélérer la recherche en imagerie médicale et le diagnostic, tout en soulevant des questions sur la dépendance des professionnels de santé envers ces outils automatisés.",
-      "pourquoi_ca_compte": "L'ouverture des modèles permet une meilleure transparence scientifique, mais nécessite un encadrement pour éviter une perte de compétence des praticiens humains.",
-      "sources": [
-        {
-          "nom": "Next",
-          "url": "https://next.ink/brief-article/google-lance-un-modele-a-poids-ouverts-en-biomedecine/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "https://next.ink/brief-article/google-lance-un-modele-a-poids-ouverts-en-biomedecine/"
-    },
-    {
-      "titre": "L'EFF lance une extension pour supprimer l'IA des recherches Google",
-      "sous_section": "regulation",
-      "resume": "L'Electronic Frontier Foundation (EFF) a critiqué le déploiement forcé de 'AI Overviews' par Google et a lancé une extension de navigateur gratuite pour les supprimer. L'organisation demande que les utilisateurs puissent désactiver ces résumés générés par IA, comme c'est déjà le cas pour les comptes scolaires.",
-      "pourquoi_ca_compte": "Il s'agit d'une lutte pour le contrôle de l'interface utilisateur et le droit de choisir entre une information sourcée traditionnellement et une synthèse automatisée.",
-      "sources": [
-        {
-          "nom": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+          "nom": "BFM TV",
+          "url": "https://www.bfmtv.com/economie/replay-emissions/l-hebdo-des-pme/video-alexis-duquenoy-odile-ai-odile-ai-agence-ia-et-automatisation-pour-pme-19-12_VN-202612190383.html",
           "type": "mainstream",
           "groupe_media": {
-            "nom": "Yahoo (AOL / Oath)",
-            "proprietaire": "Apollo Global Management",
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
             "type_proprietaire": "milliardaire",
-            "orientation": "centre"
+            "orientation": "centre-droit"
           }
         },
         {
-          "nom": "The Register",
-          "url": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
-          "type": "etranger",
+          "nom": "BFM Business",
+          "url": "https://www.bfmtv.com/economie/replay-emissions/l-hebdo-des-pme/video-theo-gouin-roona-works-roona-works-aide-les-pme-a-se-lancer-dans-l-ia-19-12_VN-202612190211.html",
+          "type": "mainstream",
           "groupe_media": {
-            "nom": "The Register",
-            "proprietaire": "Situation Publishing",
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Anthropic investit 100M$ pour vérifier des hypothèses biologiques",
+      "sous_section": "recherche",
+      "resume": "Le laboratoire d'IA Anthropic a annoncé débloquer jusqu'à 100 millions de dollars pour financer la vérification expérimentale de 2,3 millions d'hypothèses en biologie générées par ses modèles. Cette démarche vise à transformer les prédictions numériques en avancées médicales concrètes.",
+      "pourquoi_ca_compte": "L'IA pourrait accélérer radicalement la découverte de traitements, mais nécessite une validation humaine massive pour éviter les fausses pistes.",
+      "sources": [
+        {
+          "nom": "Numerama",
+          "url": "https://www.numerama.com/sciences/2404365-appel-au-boycott-du-mathematicien-danthropic-23-millions-dhypotheses-en-biologie-a-verifier-course-au-soleil-artificiel-le-recap-sciences-de-la-semaine.html",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "Humanoid",
+            "proprietaire": "Humanoid (indépendant)",
             "type_proprietaire": "independant",
             "orientation": "centre"
           }
@@ -196,14 +121,71 @@
       "lien": null
     },
     {
-      "titre": "Comparatif massif : les petits modèles d'IA (5B) pour le code local",
+      "titre": "Pari illégal sur Polymarket : un militaire américain condamné",
+      "sous_section": "regulation",
+      "resume": "Gannon Van Dyke, un militaire ayant participé à l'opération de capture de Nicolas Maduro, a été reconnu coupable d'avoir parié sur la chute du dirigeant vénézuélien via la plateforme Polymarket. Il a utilisé des informations privilégiées pour obtenir des gains financiers sur cette plateforme de prédiction.",
+      "pourquoi_ca_compte": "Souligne les dérives éthiques liées aux marchés de prédiction basés sur la blockchain lors d'événements géopolitiques majeurs.",
+      "sources": [
+        {
+          "nom": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/venezuela/un-militaire-americain-reconnu-coupable-pour-des-paris-sur-la-chute-de-nicolas-maduro_8336382.html",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "France Télévisions",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "RFI",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-un-militaire-du-commando-ayant-captur%C3%A9-maduro-reconnu-coupable-d-avoir-pari%C3%A9-sur-sa-chute",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "France Médias Monde",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Cyberattaque massive contre la Renfe en Espagne",
+      "sous_section": "societe",
+      "resume": "La compagnie ferroviaire publique espagnole Renfe a subi une intrusion informatique majeure. Des données personnelles incluant des adresses mails, des numéros de téléphone et des mots de passe d'usagers ont été compromises, s'inscrivant dans une série noire de piratages en Espagne.",
+      "pourquoi_ca_compte": "La sécurité des infrastructures de transport public est un enjeu vital pour la protection de la vie privée des citoyens.",
+      "sources": [
+        {
+          "nom": "BFM Business",
+          "url": "https://www.bfmtv.com/economie/entreprises/transports/l-intrusion-a-permis-de-recueillir-des-adresses-mails-numeros-de-telephone-et-mots-de-passe-la-renfe-compagnie-ferroviaire-publique-espagnole-a-ete-la-cible-d-une-cyberattaque_AD-202612190258.html",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        },
+        {
+          "nom": "Sud-Ouest",
+          "url": "https://www.sudouest.fr/international/cybersecurite-la-compagnie-ferroviaire-espagnole-publique-renfe-visee-par-une-cyberattaque-31979339.php",
+          "type": "mainstream",
+          "groupe_media": null
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "La stratégie agressive de Dario Amodei (Anthropic) pour ses modèles",
       "sous_section": "annonces",
-      "resume": "Une étude comparative portant sur une centaine de modèles d'IA de moins de 5 milliards de paramètres a été réalisée pour évaluer leurs capacités de programmation en local. Le protocole utilise des exercices inédits pour éviter que les modèles ne 'trichent' en utilisant des données d'entraînement déjà vues sur le web.",
-      "pourquoi_ca_compte": "Le développement d'IA performantes capables de tourner localement garantit la confidentialité du code source pour les entreprises et les citoyens.",
+      "resume": "Dario Amodei, dirigeant d'Anthropic, affiche une ambition croissante pour imposer ses modèles de langage face à la concurrence. Cette poussée commerciale inquiète certains partenaires, dont Microsoft, qui redoutent une perte de contrôle sur ces entités numériques de plus en plus autonomes.",
+      "pourquoi_ca_compte": "La course à la domination du marché de l'IA pousse les entreprises à prendre des risques sur la sécurité des modèles.",
       "sources": [
         {
           "nom": "Next",
-          "url": "https://next.ink/268951/comparatif-geant-de-100-ia-pour-coder-en-local-on-debute-avec-les-modeles-jusqua-5b/",
+          "url": "https://next.ink/274925/flock-au-pied-lia/",
           "type": "investigation",
           "groupe_media": {
             "nom": "Next (ex-Next INpact)",
@@ -213,33 +195,42 @@
           }
         }
       ],
-      "lien": "https://next.ink/268951/comparatif-geant-de-100-ia-pour-coder-en-local-on-debute-avec-les-modeles-jusqua-5b/"
+      "lien": null
     },
     {
-      "titre": "Colossal Biosciences : doutes sur la résurrection d'espèces éteintes",
-      "sous_section": "societe",
-      "resume": "La start-up Colossal Biosciences, valorisée à 10 milliards de dollars, est accusée d'avoir survendu ses avancées sur la résurrection d'espèces comme le loup sinistre. Des enquêtes révèlent que l'entreprise aurait contourné certains contrôles réglementaires tout en exagérant la fidélité génétique de ses animaux modifiés.",
-      "pourquoi_ca_compte": "Ce dossier illustre le risque de 'techno-solutionnisme' où des promesses spectaculaires attirent les capitaux sans garantie d'efficacité écologique ou d'éthique scientifique.",
+      "titre": "Course au « Soleil artificiel » et fusion nucléaire",
+      "sous_section": "recherche",
+      "resume": "La compétition internationale pour maîtriser la fusion nucléaire (soleil artificiel) s'intensifie. Cette technologie promet une énergie quasi illimitée et décarbonée, un pilier jugé nécessaire par de nombreux experts pour soutenir la consommation énergétique colossale des futurs centres de données IA.",
+      "pourquoi_ca_compte": "L'avenir de l'IA est intrinsèquement lié à la résolution de l'équation énergétique mondiale.",
       "sources": [
         {
-          "nom": "NYT World",
-          "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
-          "type": "etranger",
+          "nom": "Numerama",
+          "url": "https://www.numerama.com/sciences/2404365-appel-au-boycott-du-mathematicien-danthropic-23-millions-dhypotheses-en-biologie-a-verifier-course-au-soleil-artificiel-le-recap-sciences-de-la-semaine.html",
+          "type": "mainstream",
           "groupe_media": {
-            "nom": "The New York Times Company",
-            "proprietaire": "Famille Ochs-Sulzberger",
-            "type_proprietaire": "famille",
+            "nom": "Humanoid",
+            "proprietaire": "Humanoid (indépendant)",
+            "type_proprietaire": "independant",
             "orientation": "centre"
           }
-        },
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Rachat de SFR : volet social et engagements technologiques",
+      "sous_section": "business",
+      "resume": "Une étape clé a été franchie dans la vente de SFR avec la signature d'accords engageants. Bouygues, Free et Orange se sont accordés sur le partage des activités télécoms, tandis que les syndicats ont obtenu des garanties sur le volet social de cette restructuration majeure du paysage numérique français.",
+      "pourquoi_ca_compte": "La consolidation des télécoms influence directement les prix et la qualité de l'accès internet pour des millions de foyers.",
+      "sources": [
         {
-          "nom": "NYT World",
-          "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
-          "type": "etranger",
+          "nom": "Next",
+          "url": "https://next.ink/274965/rachat-de-sfr-engagements-signes-y-compris-avec-les-syndicats/",
+          "type": "investigation",
           "groupe_media": {
-            "nom": "The New York Times Company",
-            "proprietaire": "Famille Ochs-Sulzberger",
-            "type_proprietaire": "famille",
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
+            "type_proprietaire": "independant",
             "orientation": "centre"
           }
         }
@@ -248,49 +239,44 @@
     }
   ],
   "regard_croise_ia": {
-    "sujet": "La contestation des 'AI Overviews' de Google par l'EFF",
-    "contexte": "Google a intégré des résumés générés par IA en haut de ses résultats de recherche, une fonctionnalité impossible à désactiver pour le grand public alors qu'elle l'est pour les institutions éducatives.",
+    "sujet": "L'IA dans le contrôle aérien : entre progrès et démentis",
+    "contexte": "Le New York Times a révélé que la FAA envisageait d'automatiser certaines tâches de contrôle aérien via l'IA, provoquant une réaction immédiate de l'agence.",
     "couvertures": [
       {
-        "source": "TechCrunch",
+        "source": "20 Minutes",
         "type": "mainstream",
-        "angle": "Droit des utilisateurs et outils techniques",
-        "ton": "factuel",
-        "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-        "citation_cle": "L'EFF demande à Google de laisser tout le monde désactiver l'IA dans la recherche.",
-        "groupe_media": {
-          "nom": "Yahoo (AOL / Oath)",
-          "proprietaire": "Apollo Global Management",
-          "type_proprietaire": "milliardaire",
-          "orientation": "centre"
-        }
+        "angle": "Sécurité et gestion humaine",
+        "ton": "neutre",
+        "url": "https://www.20minutes.fr/monde/4271109-20261219-etats-unis-intelligence-artificielle-va-seconder-controleurs-aeriens",
+        "citation_cle": "L’Intelligence artificielle va-t-elle seconder les contrôleurs aériens ?",
+        "groupe_media": null
       },
       {
-        "source": "The Register",
-        "type": "etranger",
-        "angle": "Inégalité de traitement entre écoliers et grand public",
-        "ton": "critique",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
-        "citation_cle": "Si Google peut désactiver les AI Overviews pour les écoliers, pourquoi pas pour nous ?",
+        "source": "BFM Business",
+        "type": "mainstream",
+        "angle": "Efficacité opérationnelle à haute altitude",
+        "ton": "factuel",
+        "url": "https://www.bfmtv.com/economie/entreprises/transports/l-intelligence-artificielle-pourrait-diriger-les-avions-a-haute-altitude-les-etats-unis-veulent-un-role-pour-l-ia-dans-le-controle-aerien_AD-202612190250.html",
+        "citation_cle": "L'intelligence artificielle pourrait 'diriger les avions à haute altitude'",
         "groupe_media": {
-          "nom": "The Register",
-          "proprietaire": "Situation Publishing",
-          "type_proprietaire": "independant",
-          "orientation": "centre"
+          "nom": "CMA CGM",
+          "proprietaire": "Rodolphe Saadé",
+          "type_proprietaire": "milliardaire",
+          "orientation": "centre-droit"
         }
       }
     ],
-    "analyse_coherence": "Les deux sources s'accordent sur le caractère intrusif de la stratégie de Google. TechCrunch se concentre sur l'aspect pratique et le lancement de l'extension de l'EFF, tandis que The Register adopte une posture plus politique en soulignant le double standard appliqué par Google : l'entreprise reconnaît implicitement que l'IA peut être problématique ou non souhaitée (en permettant aux écoles de la bloquer) mais refuse cette liberté au grand public pour protéger son nouveau modèle publicitaire. Cette convergence médiatique met en lumière une tension croissante entre l'expérience utilisateur 'propre' et les impératifs de monétisation de l'IA générative.",
+    "analyse_coherence": "La couverture médiatique montre une tension classique entre l'innovation technologique et la prudence institutionnelle. Alors que les sources citent le New York Times pour évoquer une volonté de la FAA d'intégrer l'IA, elles relaient également le démenti de cette dernière. On observe une focalisation sur les 'vols à haute altitude', zone jugée moins complexe et donc plus propice à une première phase d'automatisation. Cependant, l'angle citoyen reste peu exploré : l'acceptabilité sociale de confier des vies humaines à des algorithmes n'est mentionnée qu'en filigrane derrière les questions techniques de régulation.",
     "biais_detectes": [
-      "Biais pro-utilisateur/libertés numériques (commun aux sources tech)",
-      "Absence de la réponse officielle détaillée de Google dans les brèves"
+      "Biais de nouveauté (accent mis sur l'IA avant même la confirmation officielle)",
+      "Dépendance excessive à une source unique reprise par l'ensemble des médias français"
     ],
-    "ce_quil_faut_retenir": "La résistance s'organise contre l'imposition de l'IA dans nos outils quotidiens, passant d'une simple critique éthique à la création d'outils de blocage technique."
+    "ce_quil_faut_retenir": "Malgré les démentis officiels, l'idée d'une IA co-pilote du ciel fait son chemin dans les instances de régulation américaines, marquant une rupture potentielle dans la gestion de la sécurité aérienne."
   },
   "dernier_decryptage_slug": null,
   "meta": {
-    "nb_articles_ia": 171,
-    "nb_topics_ia": 64,
+    "nb_articles_ia": 122,
+    "nb_topics_ia": 43,
     "modele": "gemini/gemini-3-flash-preview",
     "version_pipeline": "5.0.0"
   }
