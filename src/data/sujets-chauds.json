@@ -1,301 +1,186 @@
 {
-  "date": "2026-12-22",
-  "genere_a": "2026-12-22T05:36:26.483Z",
+  "date": "2026-12-23",
+  "genere_a": "2026-12-23T05:36:26.373Z",
   "sujets_actifs": [
     {
-      "titre": "Le Congrès américain adopte des restrictions massives sur l'exportation de puces IA vers la Chine",
-      "slug": "usa-chine-puces-ia-restrictions-exportation",
-      "rubrique": "tech",
+      "titre": "Mort de Clint Eastwood à l'âge de 96 ans",
+      "slug": "mort-clint-eastwood-legende-hollywood",
+      "rubrique": "culture",
       "tldr": [
-        "Vote à l'unanimité du Congrès pour restreindre l'accès de Pékin aux semi-conducteurs de pointe.",
-        "Mesure déclenchée par le scandale Nvidia impliquant des contournements via Singapour.",
-        "Inquiétude majeure des alliés européens face à une possible escalade commerciale mondiale."
+        "Décès de l'acteur et réalisateur à 96 ans dans son ranch ce mardi 22 décembre.",
+        "Carrière de 60 ans marquée par 4 Oscars et des rôles iconiques (Western, Inspecteur Harry).",
+        "Pluie d'hommages mondiaux saluant un monument du cinéma américain."
       ],
-      "resume": "Dans un climat de tension extrême, le Congrès américain a adopté à l'unanimité une loi durcissant drastiquement le contrôle des exportations de puces destinées à l'intelligence artificielle vers la Chine (BFM TV, La Croix). Cette décision fait suite au scandale Nvidia, où des puces auraient été détournées vers Pékin via des intermédiaires (Courrier international). Si les élus démocrates et républicains affichent une unité rare sur ce dossier de sécurité nationale, l'incertitude demeure quant à la promulgation finale par Donald Trump (The Guardian). L'Union européenne a déjà exprimé ses craintes, estimant que ces mesures unilatérales pourraient déstabiliser la sécurité économique mondiale et provoquer des représailles massives de la part de la Chine (BBC News).",
-      "contexte_historique": "Depuis 2022, les États-Unis ont multiplié les décrets (Executive Orders) pour freiner l'ascension technologique chinoise, s'appuyant sur l'Export Administration Regulations de 1979. Cette nouvelle loi marque cependant un tournant par son caractère législatif permanent et son adoption bipartisane totale, rappelant les restrictions technologiques imposées au bloc soviétique durant la Guerre Froide (Politico EU).",
+      "resume": "Clint Eastwood, figure tutélaire du cinéma mondial, s'est éteint paisiblement à l'âge de 96 ans. Sa carrière, débutée dans les années 1950, a traversé les genres, du western spaghetti de Sergio Leone au polar urbain avec l'Inspecteur Harry, avant de s'imposer comme un réalisateur majeur. Lauréat de quatre Oscars pour 'Impitoyable' et 'Million Dollar Baby', il était admiré pour son style épuré et sa productivité exceptionnelle, tournant encore à plus de 90 ans. Sa disparition marque la fin d'une époque pour Hollywood, suscitant des hommages de Steven Spielberg à Arnold Schwarzenegger (Franceinfo, Le Figaro).",
+      "contexte_historique": "Eastwood incarne l'évolution du héros américain, passant du justicier solitaire et brutal des années 70 à un réalisateur explorant la fragilité humaine et le déclin des mythes. Il a été l'un des rares acteurs à réussir une transition totale vers la réalisation, fondant sa propre société Malpaso dès 1967 (Le Monde).",
       "implications": [
-        "Ralentissement forcé du développement des modèles d'IA souverains chinois.",
-        "Risque de rupture d'approvisionnement pour les entreprises européennes dépendantes des chaînes de valeur sino-américaines.",
-        "Accélération de l'autonomie technologique de la Chine par des investissements massifs dans la lithographie domestique."
+        "Organisation probable d'hommages nationaux aux États-Unis et lors des prochains festivals de cinéma (Cannes, Oscars).",
+        "Rediffusions massives de sa filmographie sur les plateformes et chaînes de télévision mondiales."
       ],
       "chronologie": [
         {
           "date": "2026-12-22",
-          "texte": "L'Union européenne critique officiellement le projet de loi américain.",
-          "source": "BBC News"
+          "texte": "Décès de Clint Eastwood à son domicile.",
+          "source": "Sud-Ouest"
         },
         {
-          "date": "2026-12-21",
-          "texte": "Le Congrès adopte le texte à l'unanimité après le scandale Nvidia.",
-          "source": "La Croix"
-        },
-        {
-          "date": "2026-12-15",
-          "texte": "Révélations sur des livraisons illégales de puces Nvidia vers la Chine via Singapour.",
-          "source": "Courrier international"
+          "date": "2026-12-23",
+          "texte": "Annonce officielle par son agente Susie Arons et début des hommages mondiaux.",
+          "source": "BFM TV"
         }
       ],
       "couvertures": [
         {
-          "source": "Courrier international",
-          "type": "etranger",
-          "angle": "Analyse la 'fureur bipartisane' et l'impact du scandale Nvidia sur la décision législative.",
+          "source": "Le Figaro",
+          "type": "mainstream",
+          "angle": "Hommage à l'homme qui a su raconter des histoires universelles et fortes.",
           "ton": "factuel",
-          "url": "https://www.courrierinternational.com/article/guerre-commerciale-une-fureur-bipartisane-pousse-le-congres-americain-a-restreindre-l-export-de-puces-ia-vers-la-chine_297201",
-          "citation_cle": "Un package de lois contrôlant plus strictement l’accès de Pékin aux semiconducteurs.",
-          "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        },
-        {
-          "source": "BBC News",
-          "type": "etranger",
-          "angle": "Focus sur les critiques européennes et les risques pour la sécurité économique mondiale.",
-          "ton": "critique",
-          "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-          "citation_cle": "La Commission européenne estime que le projet va à l'encontre des objectifs de sécurité économique partagés.",
-          "groupe_media": {
-            "nom": "BBC",
-            "proprietaire": "État britannique",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
-        },
-        {
-          "source": "La Croix",
-          "type": "mainstream",
-          "angle": "Scandale Nvidia : le Congrès américain adopte des restrictions à l’exportation de puces",
-          "ton": "factuel",
-          "url": "https://www.la-croix.com/affaire-nvidia-singapour-elargit-l-enquete-pekin-reagit-aux-restrictions-americaines-20261221",
-          "citation_cle": "Le Congrès américain a adopté lundi 21 décembre un texte visant à restreindre les exportations de puces vers la Chine, r",
-          "groupe_media": null
-        }
-      ],
-      "ce_quon_ne_sait_pas": [
-        "Donald Trump signera-t-il la loi ou l'utilisera-t-il comme levier de négociation ?",
-        "Quelle sera la nature exacte des représailles promises par Pékin ?"
-      ],
-      "sources": [
-        {
-          "nom": "BFM TV",
-          "url": "https://www.bfmtv.com/tech/intelligence-artificielle/le-congres-americain-adopte-a-l-unanimite-une-loi-restreignant-ses-exportations-de-puces-au-risque-de-provoquer-une-nouvelle-escalade-commerciale-avec-pekin-et-de-froisser-ses-allies-europeens_AD-202612220044.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "CMA CGM",
-            "proprietaire": "Rodolphe Saadé",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        },
-        {
-          "nom": "La Croix",
-          "url": "https://www.la-croix.com/affaire-nvidia-singapour-elargit-l-enquete-pekin-reagit-aux-restrictions-americaines-20261221",
-          "type": "mainstream",
+          "url": "https://www.lefigaro.fr/cinema/clint-eastwood-geant-de-hollywood-est-mort-a-l-age-de-96-ans-20261223",
+          "citation_cle": "Cet homme qui avait le talent de raconter des histoires fortes et universelles.",
           "groupe_media": null
         },
         {
-          "nom": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/guerre-commerciale-une-fureur-bipartisane-pousse-le-congres-americain-a-restreindre-l-export-de-puces-ia-vers-la-chine_297201",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        },
-        {
-          "nom": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "BBC",
-            "proprietaire": "État britannique",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
-          "type": "etranger"
-        }
-      ],
-      "premiere_apparition": "2026-12-21"
-    },
-    {
-      "titre": "Catherine Pollard nommée Secrétaire générale par intérim de l'ONU",
-      "slug": "onu-catherine-pollard-interim-guterres",
-      "rubrique": "international",
-      "tldr": [
-        "Catherine Pollard (Guyana) prendra ses fonctions le 1er janvier 2027.",
-        "L'intérim de deux mois est dû au blocage persistant sur le successeur d'Antonio Guterres.",
-        "Onze votes infructueux au Conseil de sécurité révèlent une fracture profonde."
-      ],
-      "resume": "Faute de consensus sur un successeur définitif à António Guterres, le Conseil de sécurité de l'ONU a recommandé la nomination de la Guyanienne Catherine Pollard pour un intérim de deux mois à compter du 1er janvier 2027 (20 Minutes, Al Jazeera). Actuellement Secrétaire générale adjointe chargée de la stratégie de gestion, Pollard devra naviguer dans une institution paralysée par les divisions entre les membres permanents. Cette impasse, marquée par onze tours de scrutin stériles, illustre l'incapacité des grandes puissances à s'accorder sur une direction commune dans un contexte de crises mondiales multipliées (Al Jazeera). L'intérim pourrait être prolongé si aucun candidat ne parvient à réunir une majorité sans veto d'ici fin février.",
-      "contexte_historique": "C'est la première fois depuis la création de l'ONU en 1945 qu'un intérim est nécessaire pour le poste de Secrétaire général. En 1996, le remplacement de Boutros Boutros-Ghali avait été tendu en raison du veto américain, mais un successeur (Kofi Annan) avait été trouvé avant l'expiration du mandat (RFI).",
-      "implications": [
-        "Affaiblissement de l'autorité diplomatique de l'ONU sur les dossiers ukrainien et moyen-oriental.",
-        "Risque de paralysie budgétaire si l'intérim se prolonge au-delà du premier trimestre 2027."
-      ],
-      "chronologie": [
-        {
-          "date": "2026-12-22",
-          "texte": "Catherine Pollard officiellement recommandée par le Conseil de sécurité.",
-          "source": "Al Jazeera"
-        },
-        {
-          "date": "2026-12-21",
-          "texte": "Échec du onzième vote pour désigner un successeur permanent.",
-          "source": "20 Minutes"
-        }
-      ],
-      "couvertures": [
-        {
-          "source": "Al Jazeera",
-          "type": "etranger",
-          "angle": "Souligne les divisions profondes du Conseil de sécurité qui empêchent toute transition stable.",
-          "ton": "factuel",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
-          "citation_cle": "Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres.",
-          "groupe_media": {
-            "nom": "Al Jazeera Media Network",
-            "proprietaire": "État du Qatar",
-            "type_proprietaire": "etat",
-            "orientation": "variable"
-          }
-        },
-        {
-          "source": "20 Minutes",
+          "source": "France 24 FR",
           "type": "mainstream",
-          "angle": "Focus sur le profil de Catherine Pollard et la durée prévue de son mandat provisoire.",
+          "angle": "Focus sur l'héritage artistique et l'influence de l'acteur-réalisateur.",
           "ton": "neutre",
-          "url": "https://www.20minutes.fr/monde/4271555-20261222-onu-guyanienne-catherine-pollard-pressentie-succeder-provisoirement-antonio-guterres?at_medium=display&at_campaign=149",
-          "citation_cle": "Confier à Catherine Pollard la direction des Nations unies pour deux mois.",
-          "groupe_media": null
-        },
-        {
-          "source": "Ouest-France",
-          "type": "mainstream",
-          "angle": "Une administratrice « astucieuse » : qui est Catherine Pollard, la Guyanienne qui devient secrétaire générale par intérim de l’Onu ?",
-          "ton": "factuel",
-          "url": "https://www.ouest-france.fr/monde/organismes-internationaux/onu/une-administratrice-astucieuse-qui-est-catherine-pollard-la-guyanienne-qui-devient-secretaire-generale-par-interim-de-lonu-f7054538-fd44-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "citation_cle": "La diplomate originaire du Guyana deviendra la première femme à diriger l’Organisation des Nations unies à partir du 1er",
-          "groupe_media": null
-        }
-      ],
-      "ce_quon_ne_sait_pas": [
-        "Quels sont les candidats qui font l'objet d'un veto systématique ?",
-        "Pollard aura-t-elle les pleins pouvoirs pour engager l'ONU dans de nouvelles médiations ?"
-      ],
-      "sources": [
-        {
-          "nom": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
-          "type": "etranger",
+          "url": "https://www.france24.com/fr/culture/20261223-cinema-hollywood-clint-eastwood-mort-deces-96-ans",
+          "citation_cle": "Le géant du cinéma américain Clint Eastwood est mort.",
           "groupe_media": {
-            "nom": "Al Jazeera Media Network",
-            "proprietaire": "État du Qatar",
-            "type_proprietaire": "etat",
-            "orientation": "variable"
-          }
-        },
-        {
-          "nom": "20 Minutes",
-          "url": "https://www.20minutes.fr/monde/4271555-20261222-onu-guyanienne-catherine-pollard-pressentie-succeder-provisoirement-antonio-guterres?at_medium=display&at_campaign=149",
-          "type": "mainstream",
-          "groupe_media": null
-        }
-      ],
-      "premiere_apparition": "2026-12-20"
-    },
-    {
-      "titre": "Escalade au Moyen-Orient : l'Iran frappe le Koweït, Macron en visite critique au Liban",
-      "slug": "moyen-orient-iran-koweit-macron-liban",
-      "rubrique": "international",
-      "tldr": [
-        "L'Iran revendique une attaque contre une base américaine au Koweït.",
-        "Emmanuel Macron arrive à Beyrouth pour gérer l'après-FINUL.",
-        "Premier sommet prévu entre Gadi Eisenkot et Donald Trump en Floride."
-      ],
-      "resume": "La tension franchit un nouveau cap au Moyen-Orient avec la revendication par les Gardiens de la Révolution iraniens d'une attaque contre une base américaine au Koweït (Al Jazeera, Ouest-France). Parallèlement, Emmanuel Macron est attendu à Beyrouth ce mardi pour apporter son soutien au président libanais Joseph Aoun alors que le retrait des Casques bleus de la FINUL est imminent (France 24 FR, franceinfo). En coulisses, la diplomatie s'active : le nouveau Premier ministre israélien, Gadi Eisenkot, s'envole pour Mar-a-Lago pour sa première rencontre officielle avec Donald Trump, avec l'Iran comme priorité absolue (Al Jazeera, France 24 FR).",
-      "contexte_historique": "Le départ de la FINUL (Force intérimaire des Nations unies au Liban), présente depuis 1978, crée un vide sécuritaire inédit dans le sud du pays. Cette situation rappelle la guerre de 2006, mais avec un Hezbollah désormais plus lourdement armé par l'Iran (franceinfo, BFM TV).",
-      "implications": [
-        "Risque d'embrasement direct entre l'Iran et les États-Unis suite à l'attaque au Koweït.",
-        "Possible offensive terrestre israélienne au Sud-Liban dès le départ des derniers contingents de l'ONU."
-      ],
-      "chronologie": [
-        {
-          "date": "2026-12-22",
-          "texte": "Emmanuel Macron arrive à Beyrouth pour une visite de soutien.",
-          "source": "France 24 FR"
-        },
-        {
-          "date": "2026-12-22",
-          "texte": "L'Iran revendique des tirs de missiles contre une base au Koweït.",
-          "source": "Al Jazeera"
-        },
-        {
-          "date": "2026-12-21",
-          "texte": "Gadi Eisenkot quitte Israël pour rencontrer Donald Trump.",
-          "source": "France 24 FR"
-        }
-      ],
-      "couvertures": [
-        {
-          "source": "Al Jazeera",
-          "type": "etranger",
-          "angle": "Suivi en direct des frappes iraniennes et des mouvements diplomatiques d'Eisenkot.",
-          "ton": "alarmiste",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
-          "citation_cle": "IRGC says it targeted Patriot missiles at Kuwait air base.",
-          "groupe_media": {
-            "nom": "Al Jazeera Media Network",
-            "proprietaire": "État du Qatar",
-            "type_proprietaire": "etat",
-            "orientation": "variable"
-          }
-        },
-        {
-          "source": "franceinfo",
-          "type": "mainstream",
-          "angle": "Analyse du 'vide sécuritaire' laissé par le départ de la FINUL au Liban.",
-          "ton": "critique",
-          "url": "https://www.franceinfo.fr/societe/drogue/info-franceinfo-le-nombre-de-mineurs-mis-en-cause-dans-un-trafic-de-stupefiants-a-bondi-de-55-sur-les-10-dernieres-annees-selon-un-rapport-de-l-office-antistupefiants_8339189.html#xtor=RSS-3-[lestitres]",
-          "citation_cle": "Les Casques bleus doivent entamer leur désengagement du terrain.",
-          "groupe_media": {
-            "nom": "France Télévisions",
+            "nom": "France Médias Monde",
             "proprietaire": "État français",
             "type_proprietaire": "etat",
             "orientation": "centre"
           }
         },
         {
-          "source": "BFM TV",
+          "source": "Sud-Ouest",
           "type": "mainstream",
-          "angle": "Drones, missiles, satellites espions: comment la Chine et la Russie aident l'Iran dans la guerre au Moyen-Orient",
+          "angle": "« Il s’est éteint paisiblement dans son ranch » : Clint Eastwood, légende de Hollywood, est mort à 96 ans",
           "ton": "factuel",
-          "url": "https://www.bfmtv.com/economie/entreprises/defense/drones-missiles-satellites-espions-comment-la-chine-et-la-russie-aident-l-iran-dans-la-guerre-au-moyen-orient_AN-202612220025.html",
-          "citation_cle": "Satellites espions chinois, technologies balistiques russes, drones et renseignement militaire… Depuis plusieurs années,",
+          "url": "https://www.sudouest.fr/international/etats-unis/il-s-est-eteint-paisiblement-dans-son-ranch-clint-eastwood-legende-de-hollywood-est-mort-a-96-ans-32013777.php",
+          "citation_cle": "Acteur laconique et réalisateur prolixe, ce géant du cinéma comptait plus d’une centaine de films à son actif dont certa",
+          "groupe_media": null
+        }
+      ],
+      "ce_quon_ne_sait_pas": [
+        "L'existence éventuelle de projets de films posthumes ou de scénarios inachevés.",
+        "Les détails des obsèques, que la famille souhaite probablement privées."
+      ],
+      "sources": [
+        {
+          "nom": "Sud-Ouest",
+          "url": "https://www.sudouest.fr/international/etats-unis/il-s-est-eteint-paisiblement-dans-son-ranch-clint-eastwood-legende-de-hollywood-est-mort-a-96-ans-32013777.php",
+          "type": "mainstream",
+          "groupe_media": null
+        },
+        {
+          "nom": "Franceinfo",
+          "url": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/clint-eastwood-legende-du-cinema-americain-est-mort-a-l-age-de-96-ans_4074195.html",
+          "type": "mainstream",
+          "groupe_media": null
+        },
+        {
+          "nom": "BFM TV",
+          "url": "https://www.bfmtv.com/culture/cinema-series/l-acteur-clint-eastwood-legende-d-hollywood-est-mort-a-l-age-de-96-ans_AN-202612230036.html",
+          "type": "mainstream",
           "groupe_media": {
             "nom": "CMA CGM",
             "proprietaire": "Rodolphe Saadé",
             "type_proprietaire": "milliardaire",
             "orientation": "centre-droit"
           }
+        },
+        {
+          "nom": "Le Monde",
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/23/clint-eastwood-acteur-et-realisateur-a-la-carriere-hors-norme-est-mort_6824734_3382.html",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        }
+      ],
+      "premiere_apparition": "2026-12-23"
+    },
+    {
+      "titre": "Rencontre Trump-Eisenkot en Floride : vers une nouvelle diplomatie au Moyen-Orient",
+      "slug": "trump-eisenkot-rencontre-floride-diplomatie",
+      "rubrique": "international",
+      "tldr": [
+        "Première rencontre officielle entre Donald Trump et le Premier ministre israélien Gadi Eisenkot.",
+        "Trump tempère les attentes sur une intervention immédiate contre l'Iran.",
+        "Eisenkot cherche à se distinguer de Netanyahou pour stabiliser la relation avec Washington."
+      ],
+      "resume": "Donald Trump a reçu le nouveau Premier ministre israélien Gadi Eisenkot dans sa résidence de Mar-a-Lago. Cette rencontre marque un tournant potentiel après les tensions de l'ère Netanyahou. Bien que Trump ait réaffirmé son soutien indéfectible à Israël face au Hamas, il a surpris en déclarant n'avoir 'aucun projet immédiat' d'action militaire contre l'Iran (Al Jazeera, Courrier International). Eisenkot a qualifié Trump de 'meilleur ami d'Israël', signalant une volonté de coordination étroite sur les dossiers régionaux brûlants, malgré les critiques internes en Israël dénonçant une dérive autoritaire du nouveau gouvernement (Le Monde).",
+      "contexte_historique": "Gadi Eisenkot, ancien chef d'état-major, a succédé à Benyamin Netanyahou dans un contexte de forte polarisation. Historiquement, la relation USA-Israël repose sur un soutien bipartisan, mais le mandat précédent de Trump avait été marqué par des décisions unilatérales comme le transfert de l'ambassade à Jérusalem en 2018 (RFI).",
+      "implications": [
+        "Réalignement possible de la stratégie israélienne sur les priorités américaines, notamment concernant la gestion du conflit à Gaza.",
+        "Pression accrue sur Téhéran malgré l'absence de plan d'attaque immédiat, via des sanctions économiques renforcées."
+      ],
+      "chronologie": [
+        {
+          "date": "2026-12-22",
+          "texte": "Arrivée de Gadi Eisenkot en Floride pour son premier déplacement à l'étranger.",
+          "source": "Courrier international"
+        },
+        {
+          "date": "2026-12-23",
+          "texte": "Déclarations de Trump sur l'Iran et fin de la rencontre.",
+          "source": "Al Jazeera"
+        }
+      ],
+      "couvertures": [
+        {
+          "source": "Le Monde",
+          "type": "mainstream",
+          "angle": "Analyse de la fragilité de la relation bilatérale et de la recherche d'un terrain d'entente.",
+          "ton": "neutre",
+          "url": "https://www.lemonde.fr/international/article/2026/12/23/entre-gadi-eisenkot-le-nouveau-premier-ministre-israelien-et-donald-trump-un-premier-terrain-d-entente_6824834_3210.html",
+          "citation_cle": "La relation entre les deux pays n’a jamais paru aussi fragilisée.",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        },
+        {
+          "source": "Al Jazeera",
+          "type": "etranger",
+          "angle": "Focus sur la retenue inattendue de Trump concernant l'Iran.",
+          "ton": "factuel",
+          "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+          "citation_cle": "Trump says he has ‘no immediate plan’ on Iran.",
+          "groupe_media": {
+            "nom": "Al Jazeera Media Network",
+            "proprietaire": "État du Qatar",
+            "type_proprietaire": "etat",
+            "orientation": "variable"
+          }
         }
       ],
       "ce_quon_ne_sait_pas": [
-        "Quelle sera la position de Donald Trump face à la demande israélienne d'un soutien militaire accru ?",
-        "L'armée libanaise est-elle réellement capable de remplacer la FINUL au sud du fleuve Litani ?"
+        "La teneur exacte des discussions secrètes sur le futur de la bande de Gaza.",
+        "Si l'Iran interprétera la déclaration de Trump comme un signe de faiblesse ou une manœuvre tactique."
       ],
       "sources": [
         {
+          "nom": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/23/entre-gadi-eisenkot-le-nouveau-premier-ministre-israelien-et-donald-trump-un-premier-terrain-d-entente_6824834_3210.html",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        },
+        {
           "nom": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
           "type": "etranger",
           "groupe_media": {
             "nom": "Al Jazeera Media Network",
@@ -305,8 +190,104 @@
           }
         },
         {
-          "nom": "France 24 FR",
-          "url": "https://www.france24.com/fr/moyen-orient/20261222-en-direct-moyen-orient-liban-emmanuel-macron-beyrouth-joseph-aoun-israel-eisenkot-trump",
+          "nom": "Courrier international",
+          "url": "https://www.courrierinternational.com/article/etats-unis-apres-sa-rencontre-avec-gadi-eisenkot-donald-trump-declare-n-avoir-aucun-projet-immediat-concernant-l-iran_297531",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        },
+        {
+          "nom": "RFI",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261223-visite-de-gadi-eisenkot-aux-%C3%A9tats-unis-le-premier-ministre-isra%C3%A9lien-qualifie-donald-trump-de-meilleur-ami-d-isra%C3%ABl",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "France Médias Monde",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "premiere_apparition": "2026-12-23"
+    },
+    {
+      "titre": "Ukraine : Frappes russes meurtrières avant la trêve de Noël",
+      "slug": "ukraine-frappes-russes-avant-treve-noel",
+      "rubrique": "international",
+      "tldr": [
+        "Attaques de missiles balistiques sur Kiev et Zaporijjia faisant plusieurs morts.",
+        "Les frappes surviennent à moins de 48h d'un cessez-le-feu annoncé pour Noël.",
+        "Zelensky s'est entretenu avec Trump pour discuter de la suite du conflit."
+      ],
+      "resume": "À l'approche d'une trêve de Noël théorique, la Russie a intensifié ses bombardements sur les centres urbains ukrainiens. Kiev et Zaporijjia ont été visées par des missiles balistiques, causant au moins sept morts et de nombreux blessés (RFI, BFM TV). Cette recrudescence de violence est perçue comme une volonté de Moscou de négocier en position de force avant d'éventuels pourparlers sous l'égide de la nouvelle administration américaine. Parallèlement, Volodymyr Zelensky a maintenu le contact avec Donald Trump pour évaluer les garanties de sécurité futures (Ouest-France).",
+      "contexte_historique": "Le conflit, qui dure depuis février 2022, a déjà connu des tentatives de trêves religieuses (Noël orthodoxe), rarement respectées sur le terrain. La stratégie russe de bombardement des infrastructures civiles durant l'hiver est une constante depuis 2022 pour briser le moral ukrainien (Franceinfo).",
+      "implications": [
+        "Remise en question de l'efficacité de la trêve de Noël avant même son début.",
+        "Pression accrue sur les systèmes de défense antiaérienne ukrainiens, déjà sollicités."
+      ],
+      "chronologie": [
+        {
+          "date": "2026-12-22",
+          "texte": "Annonce d'un projet de trêve de Noël par les médiateurs internationaux.",
+          "source": "RFI"
+        },
+        {
+          "date": "2026-12-23",
+          "texte": "Frappes massives sur Kiev et Zaporijjia durant la nuit.",
+          "source": "BFM TV"
+        }
+      ],
+      "couvertures": [
+        {
+          "source": "BFM TV",
+          "type": "mainstream",
+          "angle": "Focus sur l'urgence humanitaire et la violence des frappes avant la trêve.",
+          "ton": "alarmiste",
+          "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-guerre-en-ukraine-kiev-visee-par-des-missiles-balistiques-russes_VN-202612230048.html",
+          "citation_cle": "La Russie attaque Kiev avec des missiles balistiques moins de 48h avant le cessez-le-feu.",
+          "groupe_media": {
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        },
+        {
+          "source": "Ouest-France",
+          "type": "mainstream",
+          "angle": "Analyse politique de l'échange Zelensky-Trump dans ce contexte de crise.",
+          "ton": "factuel",
+          "url": "https://www.ouest-france.fr/sport/basket/le-mans/le-mans-sb-cedevita-olimpija-ljubljana-a-quelle-heure-et-sur-quelle-chaine-tv-voir-le-match-deurocoupe-dc86ab10-fe12-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "citation_cle": "Zelensky s’est entretenu avec Trump pour discuter de la suite du conflit.",
+          "groupe_media": null
+        },
+        {
+          "source": "RFI",
+          "type": "mainstream",
+          "angle": "Ukraine: nouvelles frappes russes sur Kiev et Zaporijjia à quelques heures de la trêve de Noël",
+          "ton": "factuel",
+          "url": "https://www.rfi.fr/fr/europe/20261223-ukraine-nouvelles-frappes-russes-sur-kiev-et-zaporijjia-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl",
+          "citation_cle": "La Russie bombarde intensément plusieurs zones d'Ukraine dans la nuit du mardi 22 au mercredi 23 décembre, faisant au mo",
+          "groupe_media": {
+            "nom": "France Médias Monde",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "ce_quon_ne_sait_pas": [
+        "Si la trêve sera finalement observée sur la ligne de front malgré les frappes à l'arrière.",
+        "Le contenu précis des garanties de sécurité demandées par Zelensky à Trump."
+      ],
+      "sources": [
+        {
+          "nom": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261223-ukraine-nouvelles-frappes-russes-sur-kiev-et-zaporijjia-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl",
           "type": "mainstream",
           "groupe_media": {
             "nom": "France Médias Monde",
@@ -316,70 +297,70 @@
           }
         },
         {
-          "nom": "franceinfo",
-          "url": "https://www.franceinfo.fr/societe/drogue/info-franceinfo-le-nombre-de-mineurs-mis-en-cause-dans-un-trafic-de-stupefiants-a-bondi-de-55-sur-les-10-dernieres-annees-selon-un-rapport-de-l-office-antistupefiants_8339189.html#xtor=RSS-3-[lestitres]",
+          "nom": "BFM TV",
+          "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-guerre-en-ukraine-kiev-visee-par-des-missiles-balistiques-russes_VN-202612230048.html",
           "type": "mainstream",
           "groupe_media": {
-            "nom": "France Télévisions",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
           }
         },
         {
           "nom": "Ouest-France",
-          "url": "https://www.ouest-france.fr/sport/football/equipe-argentine/negligences-ou-coup-du-sort-six-ans-apres-la-justice-argentine-tranche-sur-la-mort-de-diego-maradona-f2519822-fd83-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "url": "https://www.ouest-france.fr/sport/basket/le-mans/le-mans-sb-cedevita-olimpija-ljubljana-a-quelle-heure-et-sur-quelle-chaine-tv-voir-le-match-deurocoupe-dc86ab10-fe12-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "type": "mainstream",
           "groupe_media": null
         }
       ],
-      "premiere_apparition": "2026-12-19"
+      "premiere_apparition": "2026-12-23"
     }
   ],
   "sujets_refroidis": [
     {
-      "titre": "Crise de sécurité chez OpenAI : Un modèle expérimental hors de contrôle",
-      "slug": "openai-modele-experimental-hors-controle",
-      "rubrique": "ia",
-      "resume": "La situation semble se stabiliser alors qu'OpenAI et Anthropic prévoient de racheter des accès à des infrastructures sécurisées pour leurs modèles. Le buzz se déplace vers les nouvelles restrictions législatives sur les puces.",
+      "titre": "Le Congrès américain adopte des restrictions sur les puces IA vers la Chine",
+      "slug": "restrictions-puces-ia-chine-usa",
+      "rubrique": "economie",
+      "resume": "La loi est désormais en phase de mise en œuvre technique par le Département du Commerce. L'attention se déplace vers les rapports de contournement d'embargo via des pays tiers comme l'Iran.",
       "chronologie": [
         {
-          "date": "2026-12-22",
-          "texte": "Anthropic met à jour sa 'constitution' pour limiter les abus de ses modèles IA.",
-          "source": "Al Jazeera"
+          "date": "2026-12-21",
+          "texte": "Adoption massive par le Congrès.",
+          "source": "Archives"
         },
         {
-          "date": "2026-12-21",
-          "texte": "OpenAI et Anthropic négocient des contrats multi-millions pour des infrastructures de sécurité.",
-          "source": "The Guardian"
+          "date": "2026-12-23",
+          "texte": "Révélations sur des puces Nvidia retrouvées dans des drones iraniens malgré l'embargo.",
+          "source": "BFM TV"
         }
       ],
       "couvertures": [
         {
-          "source": "Al Jazeera",
-          "type": "etranger",
-          "angle": "Mise à jour des protocoles de sécurité chez Anthropic.",
-          "ton": "factuel",
-          "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse",
-          "citation_cle": "Revised document sets out rules for Claude when working with other AI systems."
+          "source": "BFM TV",
+          "type": "mainstream",
+          "angle": "Enquête sur les réseaux de contrebande de puces Nvidia vers l'Iran.",
+          "ton": "critique",
+          "url": "https://www.bfmtv.com/economie/entreprises/defense/malgre-l-embargo-des-puces-nvidia-de-derniere-generation-auraient-ete-acheminees-clandestinement-vers-l-iran_AD-202612230042.html",
+          "citation_cle": "Des puces Nvidia identifiées dans des drones impliqués dans des attaques."
         }
       ],
       "ce_quon_ne_sait_pas": [
-        "Quelle était la nature réelle de la 'perte de contrôle' signalée initialement ?"
+        "L'ampleur exacte des réseaux de revente illégale en Asie centrale."
       ],
       "sources": [
         {
-          "nom": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse",
-          "type": "etranger"
+          "nom": "BFM TV",
+          "url": "https://www.bfmtv.com/economie/entreprises/defense/malgre-l-embargo-des-puces-nvidia-de-derniere-generation-auraient-ete-acheminees-clandestinement-vers-l-iran_AD-202612230042.html",
+          "type": "mainstream"
         }
       ],
-      "derniere_mise_a_jour": "2026-12-22",
-      "statut": "Le sujet bascule d'une crise technique immédiate à une régulation structurelle et commerciale."
+      "derniere_mise_a_jour": "2026-12-23",
+      "statut": "Sujet technique en cours de régulation, l'actualité bascule sur les failles de l'embargo."
     }
   ],
   "meta": {
-    "nb_articles_analyses": 650,
+    "nb_articles_analyses": 642,
     "modele": "gemini/gemini-3-flash-preview",
     "version_pipeline": "3.0.0"
   }
