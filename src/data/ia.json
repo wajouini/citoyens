@@ -1,19 +1,256 @@
 {
-  "date": "2026-12-23",
-  "genere_a": "2026-12-23T05:36:01.354Z",
+  "date": "2026-12-25",
+  "genere_a": "2026-12-25T05:35:12.507Z",
   "faits_ia": [
     {
-      "titre": "ChatGPT-6.3 Astra : des capacités d'analyse vidéo et audio qui inquiètent",
-      "sous_section": "annonces",
-      "resume": "Depuis son lancement le 11 décembre, la version 6.3 Astra de ChatGPT suscite une vive attention médiatique. Le modèle est capable d'analyser des flux audio et vidéo en temps réel, permettant théoriquement de lire sur les lèvres ou de déduire un code bancaire en observant le mouvement des doigts sur un clavier. Cependant, des vérifications techniques nuancent ces prouesses, soulignant que si la multimodalité progresse, les démonstrations virales sur les réseaux sociaux simplifient parfois la complexité réelle de l'exécution.",
-      "pourquoi_ca_compte": "Ces avancées posent des défis majeurs pour la protection de la vie privée et la cybersécurité physique (shoulder surfing automatisé).",
+      "titre": "Les Pays-Bas interdisent la vente des lunettes connectées de Meta",
+      "sous_section": "regulation",
+      "resume": "Un tribunal néerlandais a ordonné l'arrêt immédiat de la vente des lunettes intelligentes de Meta aux Pays-Bas. La justice estime que l'appareil viole le RGPD et les droits à la vie privée, car il ne permet pas aux personnes filmées à leur insu de s'opposer à l'enregistrement, empêchant ainsi les citoyens de vivre « sans inhibition » dans l'espace public.",
+      "pourquoi_ca_compte": "C'est une décision historique qui remet en cause la légalité des caméras embarquées invisibles en Europe, privilégiant le droit à l'anonymat sur l'innovation technologique.",
       "sources": [
         {
-          "nom": "La Croix",
-          "url": "https://www.la-croix.com/societe/code-bancaire-devine-lecture-sur-les-levres-les-nouvelles-craintes-suscitees-par-chatgpt-63-20261222",
+          "nom": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "Yahoo (AOL / Oath)",
+            "proprietaire": "Apollo Global Management",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "Scott Trust",
+            "proprietaire": "Scott Trust Limited",
+            "type_proprietaire": "fondation",
+            "orientation": "centre-gauche"
+          }
+        },
+        {
+          "nom": "The Verge",
+          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "Vox Media",
+            "proprietaire": "Vox Media Inc.",
+            "type_proprietaire": "independant",
+            "orientation": "centre-gauche"
+          }
+        },
+        {
+          "nom": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "BBC",
+            "proprietaire": "État britannique",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "Next",
+          "url": "https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees/",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Trump durcit les restrictions sur l'exportation de puces IA vers la Chine",
+      "sous_section": "regulation",
+      "resume": "Le président Donald Trump a annoncé qu'il signerait un projet de loi du Congrès visant à restreindre drastiquement l'accès de la Chine aux technologies américaines de puces avancées. Pékin a réagi en accusant Washington de « militariser » le commerce et menace de prendre des contre-mesures résolues.",
+      "pourquoi_ca_compte": "Cette escalade technologique fragilise les chaînes d'approvisionnement mondiales et force une scission du marché de l'IA entre blocs géopolitiques.",
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Al Jazeera Media Network",
+            "proprietaire": "État du Qatar",
+            "type_proprietaire": "etat",
+            "orientation": "variable"
+          }
+        },
+        {
+          "nom": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "Scott Trust",
+            "proprietaire": "Scott Trust Limited",
+            "type_proprietaire": "fondation",
+            "orientation": "centre-gauche"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Piratage massif de la Commission de la carte de presse : un suspect arrêté",
+      "sous_section": "societe",
+      "resume": "Un homme de 19 ans a été interpellé à Tours après la cyberattaque contre la Commission de la carte d'identité des journalistes professionnels . Les données personnelles de 157 000 journalistes, actifs et retraités, ont été dérobées et diffusées, entraînant des plaintes de RSF et du SNJ.",
+      "pourquoi_ca_compte": "La compromission des données de milliers de journalistes pose un risque direct pour la liberté de la presse et la sécurité des sources d'information.",
+      "sources": [
+        {
+          "nom": "L'Obs",
+          "url": "https://www.nouvelobs.com/justice/20261224.OBS297810/piratage-de-la-commission-de-la-carte-de-presse-ce-que-l-on-sait-du-suspect-de-19-ans-interpelle-a-tours.html",
           "type": "mainstream",
           "groupe_media": null
         },
+        {
+          "nom": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/france/241226/un-suspect-interpelle-pour-la-cyberattaque-de-la-commission-de-la-carte-de-presse",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Mediapart",
+            "proprietaire": "Fonds pour une presse libre",
+            "type_proprietaire": "fondation",
+            "orientation": "gauche"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Mistral AI lance 'Discovery', un laboratoire de recherche fondamentale",
+      "sous_section": "recherche",
+      "resume": "La pépite française de l'IA, Mistral AI, a annoncé la création de Discovery, une équipe de recherche inspirée des Bell Labs. Ce laboratoire vise à faire progresser la science de l'IA via des modèles ouverts et souverains en nouant des partenariats internationaux.",
+      "pourquoi_ca_compte": "C'est une tentative de l'Europe de reprendre l'initiative dans la recherche fondamentale face aux géants fermés comme OpenAI ou Google.",
+      "sources": [
+        {
+          "nom": "Next",
+          "url": "https://next.ink/275393/mistral-ai-lance-discovery-un-laboratoire-de-recherche-scientifique-inspire-des-bell-labs/",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Cyber-résilience : les autorités conseillent de conserver de l'argent liquide",
+      "sous_section": "societe",
+      "resume": "Face à la recrudescence des cyberattaques et des pannes numériques, les autorités au Canada et en Europe recommandent aux citoyens de garder une réserve d'argent liquide. Cette annonce a provoqué un pic de retraits aux distributeurs au Canada après des avertissements d'Ottawa sur les risques d'interruption des services bancaires en ligne.",
+      "pourquoi_ca_compte": "Cela souligne la vulnérabilité de notre économie 100% numérique et marque un retour paradoxal vers des moyens de paiement physiques pour garantir la sécurité civile.",
+      "sources": [
+        {
+          "nom": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "BBC",
+            "proprietaire": "État britannique",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "Next",
+          "url": "https://next.ink/275647/cyberattaques-au-canada-comme-en-europe-les-autorites-conseillent-de-garder-du-liquide/",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "La 'quantification' des LLM : une analyse des performances de Qwen4",
+      "sous_section": "recherche",
+      "resume": "Une étude technique approfondie a testé 12 versions du modèle Qwen4-35B-A3B pour évaluer l'impact de la quantification (réduction de la précision des poids) sur les performances. Si cette technique permet de faire tourner des modèles sur des cartes graphiques grand public, elle dégrade significativement les capacités de raisonnement au-delà d'un certain seuil de compression.",
+      "pourquoi_ca_compte": "Comprendre ces limites est crucial pour démocratiser l'IA sur des terminaux locaux sans dépendre exclusivement du cloud.",
+      "sources": [
+        {
+          "nom": "Next",
+          "url": "https://next.ink/275542/la-quantification-a-lepreuve-on-a-teste-12-versions-de-qwen4-35b-a3b-de-bf16-a-q1/",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "Next",
+          "url": "https://next.ink/275480/ia-generative-la-quantification-des-llm-expliquee-simplement-avec-qwen4-35b-a3b/",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Rabbit tente une relance avec l'OS3 'agentique' pour le R1",
+      "sous_section": "annonces",
+      "resume": "Après un lancement critiqué, Rabbit déploie OS3, une mise à jour majeure pour son boîtier R1. Ce système se veut 'agentique', capable d'exécuter des tâches complexes de manière autonome, transformant l'appareil en un véritable assistant d'action plutôt qu'un simple gadget vocal.",
+      "pourquoi_ca_compte": "Cette mise à jour teste la viabilité du matériel dédié à l'IA face à l'intégration massive de l'IA dans les smartphones existants.",
+      "sources": [
+        {
+          "nom": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "Vox Media",
+            "proprietaire": "Vox Media Inc.",
+            "type_proprietaire": "independant",
+            "orientation": "centre-gauche"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Scaleway (Iliad) renforce son offre cloud pour l'IA en Europe",
+      "sous_section": "business",
+      "resume": "Aude Durand a détaillé la stratégie de Scaleway pour s'imposer comme l'alternative européenne face aux hyperscalers américains. Le groupe mise sur l'événement AI Pulse pour fédérer l'écosystème et propose des infrastructures optimisées pour l'entraînement de modèles souverains.",
+      "pourquoi_ca_compte": "Le développement d'un cloud européen est un impératif pour la souveraineté des données et l'indépendance technologique de l'UE.",
+      "sources": [
+        {
+          "nom": "BFM Business",
+          "url": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-scaleway-muscle-son-offre-pour-imposer-son-cloud_VN-202612240538.html",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "ChatGPT Astra 6.3 : entre prouesses virales et réalité technique",
+      "sous_section": "recherche",
+      "resume": "Depuis le lancement d'Astra 6.3, des vidéos montrant ChatGPT lire sur les lèvres ou deviner des codes PIN circulent massivement. Une analyse critique révèle toutefois que ces capacités sont souvent des interprétations probabilistes complexes plutôt que des fonctions de lecture 'optique' infaillibles.",
+      "pourquoi_ca_compte": "Il est essentiel de distinguer les démonstrations marketing des capacités réelles pour éviter de surestimer la fiabilité de l'IA dans des contextes de sécurité.",
+      "sources": [
         {
           "nom": "CheckNews",
           "url": "https://www.liberation.fr/checknews/lire-sur-les-levres-deviner-un-code-pin-la-derniere-version-de-chatgpt-est-elle-vraiment-capable-de-telles-prouesses-20261222_GQ67XFO3J5HRXLU46ISCSYK5SM/",
@@ -26,251 +263,17 @@
           }
         }
       ],
-      "lien": "https://www.la-croix.com/societe/code-bancaire-devine-lecture-sur-les-levres-les-nouvelles-craintes-suscitees-par-chatgpt-63-20261222"
+      "lien": null
     },
     {
-      "titre": "Meta lance Muse Network pour faire communiquer les agents IA entre eux",
+      "titre": "Enhance Lab utilise l'IA pour la restauration d'images haute qualité",
       "sous_section": "annonces",
-      "resume": "Meta a dévoilé 'Muse Network', une infrastructure permettant à ses agents d'intelligence artificielle de se connecter et d'interagir de manière autonome. L'objectif est de permettre aux assistants personnels de coordonner des agendas ou d'échanger des informations pour le compte de leurs utilisateurs respectifs, transformant le réseau social en un écosystème d'agents collaboratifs.",
-      "pourquoi_ca_compte": "C'est une étape vers une 'économie des agents' où les décisions quotidiennes sont déléguées à des entités logicielles.",
+      "resume": "La startup Enhance Lab, dirigée par Jean Ponce, a présenté ses travaux sur l'amélioration de la qualité d'image via l'IA. La technologie permet de restaurer des détails fins et de corriger des distorsions complexes, avec des applications allant de la photographie à la surveillance.",
+      "pourquoi_ca_compte": "Ces avancées facilitent la manipulation et l'amélioration de preuves visuelles, posant des questions sur l'authenticité des contenus à l'ère numérique.",
       "sources": [
         {
-          "nom": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Yahoo (AOL / Oath)",
-            "proprietaire": "Apollo Global Management",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "Next",
-          "url": "https://next.ink/275256/muse-network-les-agents-ia-de-meta-peuvent-maintenant-discuter-entre-eux/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "https://next.ink/275256/muse-network-les-agents-ia-de-meta-peuvent-maintenant-discuter-entre-eux/"
-    },
-    {
-      "titre": "Les USA durcissent l'embargo sur les puces pour freiner l'IA chinoise",
-      "sous_section": "regulation",
-      "resume": "Le Congrès américain a adopté à l'unanimité un projet de loi restreignant drastiquement l'exportation de puces de pointe et d'équipements de lithographie vers la Chine. Ce texte vise explicitement à limiter les capacités de calcul de Pékin pour l'entraînement de modèles d'IA souverains. L'Europe s'inquiète des répercussions sur ses propres fleurons technologiques, tandis que Pékin dénonce une entrave au libre-échange.",
-      "pourquoi_ca_compte": "Cette décision renforce la fragmentation technologique mondiale et place les infrastructures de calcul au cœur de la souveraineté nationale.",
-      "sources": [
-        {
-          "nom": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-durcissent-le-controle-des-exportations-des-puces-electroniques-pour-freiner-la-chine-dans-la-course-a-l-intelligence-artificielle_6824549_3234.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        },
-        {
-          "nom": "France 24 FR",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-%C3%A9tats-unis-le-congr%C3%A8s-adopte-des-restrictions-%C3%A0-l-exportation-de-puces",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "France Médias Monde",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "La Croix",
-          "url": "https://www.la-croix.com/economie/puces-electroniques-pourquoi-la-decision-americaine-de-restreindre-les-exportations-inquiete-l-europe-20261222",
-          "type": "mainstream",
-          "groupe_media": null
-        },
-        {
-          "nom": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/vu-de-pekin-restrictions-sur-l-exportation-de-puces-americaines-les-chinois-ne-cedent-pas-a-la-peur_297283",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        }
-      ],
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-durcissent-le-controle-des-exportations-des-puces-electroniques-pour-freiner-la-chine-dans-la-course-a-l-intelligence-artificielle_6824549_3234.html"
-    },
-    {
-      "titre": "La FTC poursuit Roblox pour défaut de protection des mineurs",
-      "sous_section": "regulation",
-      "resume": "La Federal Trade Commission (FTC) a déposé plainte contre la plateforme de jeu Roblox et son PDG David Baszucki. L'autorité accuse l'entreprise d'avoir trompé les parents sur l'efficacité de ses outils de sécurité, échouant notamment à empêcher les contacts entre enfants et prédateurs sexuels, tout en collectant indûment des données personnelles de mineurs.",
-      "pourquoi_ca_compte": "Cela souligne la responsabilité juridique croissante des plateformes sociales face à la sécurité des plus jeunes dans les mondes virtuels.",
-      "sources": [
-        {
-          "nom": "The Verge",
-          "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Vox Media",
-            "proprietaire": "Vox Media Inc.",
-            "type_proprietaire": "independant",
-            "orientation": "centre-gauche"
-          }
-        },
-        {
-          "nom": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Yahoo (AOL / Oath)",
-            "proprietaire": "Apollo Global Management",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
-    },
-    {
-      "titre": "L'Italie enquête sur les abonnements Gemini et Game Pass",
-      "sous_section": "regulation",
-      "resume": "L'autorité de la concurrence italienne (AGCM) a ouvert une enquête contre Google et Microsoft. Le régulateur soupçonne des modifications unilatérales et déloyales des conditions d'abonnement pour les services d'IA Gemini et le service de jeux Game Pass, au détriment de la transparence pour les consommateurs.",
-      "pourquoi_ca_compte": "C'est une alerte sur les pratiques commerciales des géants de la tech qui verrouillent les utilisateurs via des modèles par abonnement évolutifs.",
-      "sources": [
-        {
-          "nom": "Next",
-          "url": "https://next.ink/brief-article/litalie-sattaque-aux-modifications-unilaterales-des-abonnements-de-google-et-microsoft/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "The Register",
-          "url": "https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "The Register",
-            "proprietaire": "Situation Publishing",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "https://next.ink/brief-article/litalie-sattaque-aux-modifications-unilaterales-des-abonnements-de-google-et-microsoft/"
-    },
-    {
-      "titre": "Vers un 'plaider coupable' pour la cybercriminalité des entreprises",
-      "sous_section": "regulation",
-      "resume": "Une proposition de loi déposée au Sénat vise à étendre la convention judiciaire d'intérêt public (CJIP) au domaine de la cybercriminalité pour les personnes morales. Ce dispositif permettrait aux entreprises d'éviter un procès pénal en échange du paiement d'une amende pouvant atteindre 30 % de leur chiffre d'affaires et de la mise en conformité de leurs systèmes.",
-      "pourquoi_ca_compte": "Ce mécanisme vise à accélérer la réponse pénale face aux attaques cyber tout en garantissant des sanctions financières lourdes.",
-      "sources": [
-        {
-          "nom": "Sénat",
-          "url": "http://www.senat.fr/leg/ppl26-178.html",
-          "type": "institutionnel",
-          "groupe_media": {
-            "nom": "Institutions françaises",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "variable"
-          }
-        },
-        {
-          "nom": "Next",
-          "url": "https://next.ink/275128/une-proposition-de-loi-propose-detendre-le-plaider-coupable-a-la-cybercriminalite/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "http://www.senat.fr/leg/ppl26-178.html"
-    },
-    {
-      "titre": "Panne critique du système de refroidissement de l'ISS",
-      "sous_section": "recherche",
-      "resume": "L'une des deux boucles de refroidissement externes de la Station spatiale internationale est tombée en panne le 21 décembre. Les astronautes ont dû reconfigurer des câbles pour transférer la charge thermique. Bien que l'équipage soit en sécurité, la réparation est actuellement impossible, posant des questions sur la maintenance à long terme de la station.",
-      "pourquoi_ca_compte": "La station, dont l'exploitation pourrait être étendue à 2032, montre des signes d'obsolescence technique préoccupants pour la recherche spatiale.",
-      "sources": [
-        {
-          "nom": "Numerama",
-          "url": "https://www.numerama.com/sciences/2406215-alerte-dans-liss-un-systeme-de-refroidissement-est-en-panne-et-on-ne-peut-pas-le-reparer-pour-linstant.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Humanoid",
-            "proprietaire": "Humanoid (indépendant)",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "The Register",
-          "url": "https://www.theregister.com/science/2026/12/22/iss-has-cooling-loop-issues-nauts-reconfigure-jumper-cables-to-shift-thermal-load/5318141",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "The Register",
-            "proprietaire": "Situation Publishing",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "https://www.numerama.com/sciences/2406215-alerte-dans-liss-un-systeme-de-refroidissement-est-en-panne-et-on-ne-peut-pas-le-reparer-pour-linstant.html"
-    },
-    {
-      "titre": "SpaceX : récupération historique du Starship et de son booster",
-      "sous_section": "business",
-      "resume": "Lors de son 16ème vol d'essai, SpaceX a réussi pour la première fois à récupérer simultanément le vaisseau Starship et son lanceur Super Heavy. Cette double récupération marque un tournant vers une réutilisabilité totale et rapide des systèmes de lancement lourds.",
-      "pourquoi_ca_compte": "La réduction drastique des coûts d'accès à l'espace accélère la mise en place de constellations de satellites et les futures missions lunaires.",
-      "sources": [
-        {
-          "nom": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Yahoo (AOL / Oath)",
-            "proprietaire": "Apollo Global Management",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "The Register",
-          "url": "https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "The Register",
-            "proprietaire": "Situation Publishing",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
-    },
-    {
-      "titre": "Des puces Nvidia retrouvées dans des drones iraniens malgré l'embargo",
-      "sous_section": "societe",
-      "resume": "Des composants Nvidia de dernière génération ont été identifiés dans des drones iraniens utilisés contre des forces américaines. Ces puces auraient transité par des réseaux de contrebande via l'Asie du Sud-Est et la Chine, contournant les sanctions internationales strictes.",
-      "pourquoi_ca_compte": "Cela révèle la difficulté de contrôler la diffusion mondiale des technologies duales (civiles/militaires) indispensables à l'IA.",
-      "sources": [
-        {
-          "nom": "BFM TV",
-          "url": "https://www.bfmtv.com/economie/entreprises/defense/malgre-l-embargo-des-puces-nvidia-de-derniere-generation-auraient-ete-acheminees-clandestinement-vers-l-iran-et-retrouvées-dans-des-drones-utilises-lors-d-attaques-contre-les-forces-americaines_AD-202612230042.html",
+          "nom": "BFM Business",
+          "url": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-jean-ponce-enhance-lab-enhance-lab-l-ia-pour-ameliorer-la-qualite-des-images-24-12_VN-202612240494.html",
           "type": "mainstream",
           "groupe_media": {
             "nom": "CMA CGM",
@@ -278,101 +281,69 @@
             "type_proprietaire": "milliardaire",
             "orientation": "centre-droit"
           }
-        },
-        {
-          "nom": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/des-puces-nvidia-retrouvees-dans-des-drones-iraniens-20261222",
-          "type": "mainstream",
-          "groupe_media": null
         }
       ],
-      "lien": "https://www.lefigaro.fr/secteur/high-tech/des-puces-nvidia-retrouvees-dans-des-drones-iraniens-20261222"
-    },
-    {
-      "titre": "Google admet que l'IA réduit drastiquement le trafic vers les sites web",
-      "sous_section": "societe",
-      "resume": "Dans un billet de blog publié par erreur puis supprimé, Google a reconnu que ses fonctionnalités d'IA générative dans les résultats de recherche diminuaient le nombre de clics vers les éditeurs de contenus. Cette admission contredit les discours officiels de l'entreprise qui affirmaient jusqu'ici favoriser l'engagement.",
-      "pourquoi_ca_compte": "Le modèle économique du web ouvert, basé sur le trafic publicitaire des éditeurs, est directement menacé par l'IA qui 'répond à la place' des sites.",
-      "sources": [
-        {
-          "nom": "The Verge",
-          "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Vox Media",
-            "proprietaire": "Vox Media Inc.",
-            "type_proprietaire": "independant",
-            "orientation": "centre-gauche"
-          }
-        },
-        {
-          "nom": "Next",
-          "url": "https://next.ink/275177/google-contredit-google-sur-les-consequences-des-apercus-ia-pour-le-trafic-web/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "https://next.ink/275177/google-contredit-google-sur-les-consequences-des-apercus-ia-pour-le-trafic-web/"
+      "lien": null
     }
   ],
   "regard_croise_ia": {
-    "sujet": "La guerre des puces et le contrôle des exportations vers la Chine",
-    "contexte": "Le Congrès américain vient de durcir les règles d'exportation des semi-conducteurs, impactant non seulement Nvidia mais aussi les fabricants d'équipements tiers.",
+    "sujet": "L'interdiction des lunettes Meta aux Pays-Bas pour violation de la vie privée",
+    "contexte": "Le 24 décembre 2026, un tribunal néerlandais a banni la vente des lunettes intelligentes de Meta, jugeant que le dispositif de capture d'images sans consentement explicite violait le RGPD.",
     "couvertures": [
       {
-        "source": "Le Monde",
-        "type": "mainstream",
-        "angle": "Géopolitique et course à la puissance de calcul pour l'IA.",
-        "ton": "factuel",
-        "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-durcissent-le-controle-des-exportations-des-puces-electroniques-pour-freiner-la-chine-dans-la-course-a-l-intelligence-artificielle_6824549_3234.html",
-        "citation_cle": "freiner la Chine dans la course à l’intelligence artificielle",
+        "source": "TechCrunch",
+        "type": "Média Tech (Apollo Global Management)",
+        "angle": "Risques pour la vie privée publique et terminologie 'pervert glasses'",
+        "ton": "critique",
+        "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+        "citation_cle": "Une plainte clé est que les wearables connectés à Internet violent la vie privée en ne permettant pas aux gens de refuser les enregistrements.",
         "groupe_media": {
-          "nom": "Groupe Le Monde",
-          "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+          "nom": "Yahoo (AOL / Oath)",
+          "proprietaire": "Apollo Global Management",
           "type_proprietaire": "milliardaire",
-          "orientation": "centre-droit"
+          "orientation": "centre"
         }
       },
       {
-        "source": "La Croix",
-        "type": "mainstream",
-        "angle": "Inquiétudes économiques pour les entreprises européennes du secteur.",
-        "ton": "critique",
-        "url": "https://www.la-croix.com/economie/puces-electroniques-pourquoi-la-decision-americaine-de-restreindre-les-exportations-inquiete-l-europe-20261222",
-        "citation_cle": "pourrait fragiliser le fleuron européen des semi-conducteurs",
-        "groupe_media": null
+        "source": "The Guardian",
+        "type": "Fondation (Scott Trust)",
+        "angle": "Victoire juridique pour les défenseurs des libertés civiles",
+        "ton": "engagé",
+        "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+        "citation_cle": "La technologie empêcherait les gens de vivre 'sans inhibition'.",
+        "groupe_media": {
+          "nom": "Scott Trust",
+          "proprietaire": "Scott Trust Limited",
+          "type_proprietaire": "fondation",
+          "orientation": "centre-gauche"
+        }
       },
       {
-        "source": "Courrier international",
-        "type": "etranger",
-        "angle": "Réaction de Pékin et résilience de l'industrie chinoise.",
-        "ton": "neutre",
-        "url": "https://www.courrierinternational.com/article/vu-de-pekin-restrictions-sur-l-exportation-de-puces-americaines-les-chinois-ne-cedent-pas-a-la-peur_297283",
-        "citation_cle": "Les Chinois ne cèdent pas à la peur",
+        "source": "Next",
+        "type": "Indépendant",
+        "angle": "Analyse juridique et conséquences potentielles pour l'Europe",
+        "ton": "factuel",
+        "url": "https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees/",
+        "citation_cle": "La décision... pourrait bien donner des idées aux défenseurs de la vie privée ailleurs sur le continent.",
         "groupe_media": {
-          "nom": "Groupe Le Monde",
-          "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-          "type_proprietaire": "milliardaire",
-          "orientation": "centre-droit"
+          "nom": "Next (ex-Next INpact)",
+          "proprietaire": "Équipe fondatrice",
+          "type_proprietaire": "independant",
+          "orientation": "centre"
         }
       }
     ],
-    "analyse_coherence": "La couverture médiatique montre un consensus sur l'objectif stratégique des États-Unis : maintenir une avance technologique en IA. Cependant, une divergence apparaît sur les conséquences collatérales. Alors que la presse américaine et internationale (Le Monde) se concentre sur le duel Washington-Pékin, la presse française (La Croix) introduit une nuance économique cruciale sur la dépendance de l'Europe vis-à-vis des décisions américaines. Parallèlement, Courrier International offre un contrepoint indispensable en relayant la perception chinoise, qui oscille entre défi et mise en garde diplomatique.",
+    "analyse_coherence": "La couverture médiatique de cette interdiction montre une rare unanimité sur le caractère problématique du produit de Meta. TechCrunch adopte un ton particulièrement sévère en relayant le terme de 'pervert glasses', soulignant un rejet technologique inhabituel pour une source tech. The Guardian et The Verge se rejoignent sur l'aspect juridique, mettant en avant que le design même de l'appareil empêche le respect du RGPD (impossibilité d'opt-out). Next note judicieusement que si la décision est provisoire (référé), elle crée un précédent majeur en Europe. Les sources divergent peu sur les faits, mais le ton varie entre la célébration d'une victoire citoyenne (Guardian) et l'alerte sur un échec de conception de produit (Verge). Meta, de son côté, tente de minimiser en parlant d'une 'évaluation incorrecte', mais la multiplicité des sources souligne que l'argument de la protection de la vie privée a pris le pas sur celui de l'innovation.",
     "biais_detectes": [
-      "Biais de souveraineté : l'Europe est présentée comme une victime potentielle des décisions américaines.",
-      "Biais de menace : la Chine est systématiquement décrite comme un adversaire à freiner."
+      "Utilisation de termes chargés émotionnellement ('pervert glasses') dans la presse tech anglo-saxonne.",
+      "Focalisation quasi exclusive sur les risques, occultant les potentiels usages d'accessibilité (ex: aide pour malvoyants)."
     ],
-    "ce_quil_faut_retenir": "Le matériel (hardware) est devenu l'arme de régulation principale de l'IA, transformant les semi-conducteurs en levier de politique étrangère."
+    "ce_quil_faut_retenir": "La justice européenne semble tracer une ligne rouge : un objet technologique ne peut pas être commercialisé s'il rend impossible l'exercice du droit d'opposition des citoyens dans l'espace public."
   },
   "dernier_decryptage_slug": null,
   "meta": {
-    "nb_articles_ia": 182,
-    "nb_topics_ia": 70,
+    "nb_articles_ia": 130,
+    "nb_topics_ia": 46,
     "modele": "gemini/gemini-3-flash-preview",
     "version_pipeline": "5.0.0"
   }
