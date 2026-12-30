@@ -1,52 +1,66 @@
 {
-  "date": "2026-12-29",
-  "genere_a": "2026-12-29T05:35:09.894Z",
+  "date": "2026-12-30",
+  "genere_a": "2026-12-30T05:35:02.088Z",
   "sujets_actifs": [
     {
-      "titre": "Frappes américaines sur Cuba et réunion d'urgence du Conseil de sécurité de l'ONU",
-      "slug": "frappes-americaines-cuba-onu-urgence",
+      "titre": "Isolement diplomatique des États-Unis à l'ONU après les frappes sur Cuba",
+      "slug": "frappes-usa-cuba-onu-isolement",
       "rubrique": "international",
       "tldr": [
-        "Donald Trump confirme des frappes de précision sur le port de La Havane.",
-        "Le Conseil de sécurité de l'ONU se réunit en urgence ce mardi après-midi.",
-        "Cuba rompt ses relations diplomatiques avec Washington et dénonce une agression impériale."
+        "Condamnation quasi unanime du Conseil de sécurité de l'ONU contre les frappes américaines.",
+        "Donald Trump évoque des « discussions extrêmement bonnes » menées par Marco Rubio avec La Havane.",
+        "Le Canada et des alliés latino-américains de droite marquent leur distance avec Washington."
       ],
-      "resume": "Le président américain Donald Trump a annoncé avoir ordonné des frappes aériennes sur des installations militaires dans le port de La Havane, affirmant neutraliser un programme de drones menaçant les États-Unis (BBC News, NYT World). En réponse, le président cubain Miguel Díaz-Canel a immédiatement rompu les liens diplomatiques avec Washington, qualifiant l'acte d'agression injustifiée (Al Jazeera). Alors que la Russie, la Chine et l'Iran condamnent fermement l'attaque, les alliés européens (Londres expriment une prudence marquée, appelant au respect du droit international sans condamner explicitement l'action américaine (Le Monde. Une réunion d'urgence du Conseil de sécurité de l'ONU est convoquée pour ce mardi afin d'évaluer les risques d'escalade dans la région.",
-      "contexte_historique": "Cette intervention marque la rupture la plus violente depuis la crise des missiles de 1962. Elle intervient après des décennies d'embargo américain (loi Helms-Burton de 1996) et une brève période de dégel sous l'administration Obama en 2014 (Le Monde).",
+      "resume": "À la suite des frappes aériennes américaines sur le port de La Havane, le Conseil de sécurité de l'ONU s'est réuni en urgence, révélant un isolement marqué des États-Unis. Si Mike Waltz a justifié l'action par la présence supposée d'armements offensifs iraniens, la Chine, la Russie et même des alliés traditionnels européens ont dénoncé une violation du droit international. En Floride, Donald Trump a tempéré l'escalade en affirmant que son secrétaire d'État, Marco Rubio, négociait quotidiennement les conditions de Washington avec les autorités cubaines. Le Canada, par la voix de Mark Carney, privilégie la désescalade pour préserver ses intérêts commerciaux, tandis que Kim Jong-un utilise l'événement pour justifier le renforcement de son arsenal nucléaire.",
+      "contexte_historique": "L'administration Trump invoque une version modernisée de la doctrine Monroe (1823) pour justifier son interventionnisme dans l'hémisphère Sud. Cette crise rappelle la crise des missiles de 1962, bien que les experts soulignent que les capacités militaires actuelles de Cuba sont largement dégradées par des décennies d'embargo et des pénuries de carburant (NYT World).",
       "implications": [
-        "Risque de déstabilisation régionale majeure dans les Caraïbes et flux migratoires accrus vers la Floride.",
-        "Tensions accrues au sein du Conseil de sécurité de l'ONU entre les États-Unis et le bloc sino-russe."
+        "Risque de légitimation d'interventions militaires par d'autres puissances (Russie, Chine) au nom de la sécurité nationale.",
+        "Instabilité accrue des marchés pétroliers suite aux menaces croisées impliquant l'Iran et Cuba."
       ],
       "chronologie": [
         {
+          "date": "2026-12-30",
+          "texte": "Réunion d'urgence du Conseil de sécurité de l'ONU à New York.",
+          "source": "France 24 FR"
+        },
+        {
+          "date": "2026-12-30",
+          "texte": "Donald Trump affirme que des négociations sont en cours avec Cuba via Marco Rubio.",
+          "source": "Le Figaro"
+        },
+        {
           "date": "2026-12-29",
-          "texte": "Le Conseil de sécurité de l'ONU annonce une réunion d'urgence à New York.",
-          "source": "RFI"
-        },
-        {
-          "date": "2026-12-28",
-          "texte": "Donald Trump confirme les frappes sur La Havane lors d'une conférence de presse.",
-          "source": "BBC News"
-        },
-        {
-          "date": "2026-12-28",
-          "texte": "Cuba annonce la rupture totale de ses relations diplomatiques avec les États-Unis.",
-          "source": "Al Jazeera"
+          "texte": "Le Canada appelle officiellement à la désescalade.",
+          "source": "France 24 FR"
         },
         {
           "date": "2026-12-25",
-          "texte": "Premières menaces d'intervention militaire formulées par Donald Trump.",
-          "source": "BFM TV"
+          "texte": "Frappes américaines initiales sur des installations portuaires à La Havane.",
+          "source": "Le Monde"
         }
       ],
       "couvertures": [
         {
-          "source": "NYT World",
+          "source": "Courrier international",
           "type": "etranger",
-          "angle": "Analyse de la validité des preuves concernant la menace des drones cubains.",
+          "angle": "Focus sur l'isolement diplomatique inédit de Washington face à ses alliés européens.",
           "ton": "critique",
-          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-          "citation_cle": "Certains experts ont mis en doute la capacité technique de l'armée cubaine à menacer le territoire américain.",
+          "url": "https://www.courrierinternational.com/article/geopolitique-les-etats-unis-isoles-a-l-onu-apres-leur-attaque-contre-cuba_298818",
+          "citation_cle": "La quasi-totalité des pays siégeant au Conseil de sécurité de l’ONU ont condamné mardi les frappes.",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        },
+        {
+          "source": "NYT World",
+          "type": "mainstream",
+          "angle": "Analyse de la 'Doctrine Donroe' et des contradictions de la politique étrangère de Trump.",
+          "ton": "neutre",
+          "url": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
+          "citation_cle": "Le désir du président de se lier à Poutine et Xi Jinping crée une politique étrangère à bascule.",
           "groupe_media": {
             "nom": "The New York Times Company",
             "proprietaire": "Famille Ochs-Sulzberger",
@@ -55,43 +69,107 @@
           }
         },
         {
-          "source": "L'Humanité",
+          "source": "France 24 FR",
           "type": "mainstream",
-          "angle": "Focus sur les condamnations politiques de la gauche française et l'illégalité internationale.",
-          "ton": "engage",
-          "url": "https://www.humanite.fr/environnement/assurances/136-milliards-de-dollars-et-dinnombrables-vies-le-cout-des-dix-pires-catastrophes-climatiques-de-2026",
-          "citation_cle": "Une invasion violente et destructrice se prépare.",
-          "groupe_media": {
-            "nom": "L'Humanité",
-            "proprietaire": "Société des lecteurs et salariés",
-            "type_proprietaire": "cooperative",
-            "orientation": "gauche"
-          }
-        },
-        {
-          "source": "BFM TV",
-          "type": "mainstream",
-          "angle": "LFI, PCF...les prises de parole se multiplient pour dénoncer les frappes américaines à Cuba",
+          "angle": "En direct : les États-Unis en pourparlers avec Cuba après les frappes, affirme Donald Trump",
           "ton": "factuel",
-          "url": "https://www.bfmtv.com/international/video-lfi-pcf-les-prises-de-parole-se-multiplient-pour-denoncer-les-frappes-americaines-a-cuba_VN-202612290036.html",
-          "citation_cle": "Le candidat insoumis à l'élection présidentielle a accusé samedi 26 décembre les États-Unis de préparer une \"invasion vi",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261230-en-direct-marco-rubio-mene-discussions-extremement-bonnes-avec-cuba-assure-donald-trump-frappes",
+          "citation_cle": "À l'occasion d'un dîner en Floride avec des dirigeants alliés d'Amérique latine, Donald Trump a assuré que le chef de la",
           "groupe_media": {
-            "nom": "CMA CGM",
-            "proprietaire": "Rodolphe Saadé",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
+            "nom": "France Médias Monde",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
           }
         }
       ],
       "ce_quon_ne_sait_pas": [
-        "L'ampleur réelle des dommages collatéraux civils dans le port de La Havane.",
-        "La position exacte du vice-président J.D. Vance, absent des dernières communications officielles."
+        "La nature exacte des armements iraniens prétendument livrés à Cuba.",
+        "Le contenu réel des 'conditions' dictées par Marco Rubio à La Havane."
       ],
       "sources": [
         {
-          "nom": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-          "type": "institutionnel",
+          "nom": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/en-direct-frappes-americaines-a-cuba-l-ile-communiste-sous-la-menace-de-nouvelles-attaques-20261229",
+          "type": "mainstream",
+          "groupe_media": null
+        },
+        {
+          "nom": "France 24 FR",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-r%C3%A9union-d-urgence-au-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-sur-cuba",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "France Médias Monde",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "Courrier international",
+          "url": "https://www.courrierinternational.com/article/geopolitique-les-etats-unis-isoles-a-l-onu-apres-leur-attaque-contre-cuba_298818",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        },
+        {
+          "nom": "NYT World",
+          "url": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "The New York Times Company",
+            "proprietaire": "Famille Ochs-Sulzberger",
+            "type_proprietaire": "famille",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "premiere_apparition": "2026-12-25"
+    },
+    {
+      "titre": "Cyberattaque contre Google : vol du code source de l'IA Gemini 4",
+      "slug": "google-gemini-4-hack-code-source",
+      "rubrique": "ia",
+      "tldr": [
+        "Le code source de Gemini 4 aurait été dérobé lors d'une intrusion le jour de Noël.",
+        "Google confirme une brèche dans un environnement de test.",
+        "Cette attaque s'inscrit dans une vague massive ciblant les leaders de l'IA (Meta, Anthropic)."
+      ],
+      "resume": "Google a admis qu'une intrusion informatique majeure a permis l'exfiltration de données sensibles issues de ses environnements de développement, incluant potentiellement le code source de Gemini 4. L'attaque, survenue durant la période de Noël, est liée à une recrudescence mondiale de cyberoffensives visant les infrastructures d'intelligence artificielle. Parallèlement, d'autres acteurs comme Meta et Anthropic sont critiqués pour leurs projets 'Vellum' et 'Panama', consistant à acquérir et détruire des millions de livres physiques pour entraîner leurs modèles sans enfreindre les droits d'auteur numériques (Ouest-France). La Corée du Nord est également pointée du doigt par Séoul pour le vol record de 7 milliards de dollars en cryptomonnaies en 2026 pour financer ses programmes technologiques.",
+      "contexte_historique": "Le vol de propriété intellectuelle dans la tech est une constante (ex: fuite du code de Windows en 2004), mais l'enjeu actuel porte sur la souveraineté de l'IA générative, considérée comme une technologie duale (civile et militaire).",
+      "implications": [
+        "Risque de clonage des modèles d'IA par des puissances étrangères ou des concurrents.",
+        "Augmentation des attaques par ingénierie sociale facilitées par l'accès aux mécanismes internes des modèles."
+      ],
+      "chronologie": [
+        {
+          "date": "2026-12-30",
+          "texte": "Google confirme le vol de code source dans un environnement de test.",
+          "source": "BBC News"
+        },
+        {
+          "date": "2026-12-30",
+          "texte": "Séoul accuse Pyongyang du vol de 7 milliards de dollars en cryptos.",
+          "source": "Le Monde"
+        },
+        {
+          "date": "2026-12-25",
+          "texte": "Détection de l'intrusion initiale chez Google.",
+          "source": "BBC News"
+        }
+      ],
+      "couvertures": [
+        {
+          "source": "BBC News",
+          "type": "mainstream",
+          "angle": "Focus sur la vulnérabilité des infrastructures d'IA face aux attaques étatiques.",
+          "ton": "alarmiste",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "citation_cle": "La brèche s'ajoute à une vague de cyberattaques liées à l'essor des nouveaux systèmes d'IA.",
           "groupe_media": {
             "nom": "BBC",
             "proprietaire": "État britannique",
@@ -100,19 +178,48 @@
           }
         },
         {
-          "nom": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
+          "source": "Le Monde",
           "type": "mainstream",
+          "angle": "Lien entre le piratage de Binance et les capacités de cyber-guerre de la Corée du Nord.",
+          "ton": "factuel",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html",
+          "citation_cle": "Le FBI accuse Pyongyang d’avoir agressivement ciblé des personnes travaillant dans le Web3.",
           "groupe_media": {
-            "nom": "Al Jazeera Media Network",
-            "proprietaire": "État du Qatar",
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        },
+        {
+          "source": "20 Minutes",
+          "type": "mainstream",
+          "angle": "Google : Le géant de la tech victime d’une cyberattaque visant les secrets de fabrication de son IA",
+          "ton": "factuel",
+          "url": "https://www.20minutes.fr/high-tech/4272657-20261230-google-geant-tech-victime-cyberattaque-visant-secrets-fabrication-ia?at_medium=display&at_campaign=149",
+          "citation_cle": "Google a été victime d’une cyberattaque à Noël a révélé l’entreprise ce mardi. Un pirate a dérobé une partie du code de ",
+          "groupe_media": null
+        }
+      ],
+      "ce_quon_ne_sait_pas": [
+        "L'étendue réelle de la corruption du code source de Gemini 4.",
+        "L'identité précise du groupe de hackers (étatique ou criminel indépendant)."
+      ],
+      "sources": [
+        {
+          "nom": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "BBC",
+            "proprietaire": "État britannique",
             "type_proprietaire": "etat",
-            "orientation": "variable"
+            "orientation": "centre"
           }
         },
         {
           "nom": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/29/frappes-americaines-a-cuba-en-europe-des-reactions-prudentes-a-moscou-et-pekin-des-condamnations-non-denuees-d-arriere-pensees_6826187_3210.html",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html",
           "type": "mainstream",
           "groupe_media": {
             "nom": "Groupe Le Monde",
@@ -122,9 +229,72 @@
           }
         },
         {
-          "nom": "RFI",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-frappes-am%C3%A9ricaines-sur-cuba-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-tiendra-une-r%C3%A9union-d-urgence",
+          "nom": "Ouest-France",
+          "url": "https://www.ouest-france.fr/sport/biathlon/biathlon-a-quelle-heure-et-sur-quelle-chaine-tv-suivre-le-world-team-challenge-2026-a-gelsenkirchen-08f13338-0399-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
           "type": "mainstream",
+          "groupe_media": null
+        }
+      ],
+      "premiere_apparition": "2026-12-30"
+    },
+    {
+      "titre": "Assassinat de Joseph Menconi à Cannes : une figure du milieu corse abattue",
+      "slug": "assassinat-joseph-menconi-cannes",
+      "rubrique": "societe",
+      "tldr": [
+        "Joseph Menconi, proche de la Brise de Mer, tué par balles en plein centre-ville de Cannes.",
+        "Le passager du véhicule, Johann Carta, est grièvement blessé.",
+        "Un suspect a été interpellé peu après les faits."
+      ],
+      "resume": "Joseph Menconi, 61 ans, figure historique du grand banditisme corse et célèbre pour ses évasions spectaculaires, a été abattu mardi après-midi alors qu'il circulait en voiture à Cannes. Neuf tirs ont été recensés par les enquêteurs. Son passager, Johann Carta, lui aussi connu des services de police et lié au milieu du football corse, a été hospitalisé dans un état critique. Un suspect a été rapidement interpellé par les forces de l'ordre. Ce règlement de comptes en plein jour dans une zone touristique ravive les tensions autour de l'influence des clans corses sur la Côte d'Azur.",
+      "contexte_historique": "Menconi était surnommé le 'roi de l'évasion' après s'être échappé deux fois de la prison de Borgo (1998 et 2003). Son nom reste indissociable de la bande de 'La Brise de Mer', organisation criminelle dominante en Corse depuis les années 80 (Le Monde).",
+      "implications": [
+        "Risque de vendetta et de nouveaux règlements de comptes entre clans rivaux en Corse et sur le continent.",
+        "Renforcement de la surveillance policière sur les personnalités liées au milieu insulaire sur la Côte d'Azur."
+      ],
+      "chronologie": [
+        {
+          "date": "2026-12-30",
+          "texte": "Confirmation de l'identité des victimes et interpellation d'un suspect.",
+          "source": "Le Figaro"
+        },
+        {
+          "date": "2026-12-29",
+          "texte": "Fusillade à 17h00 en plein centre-ville de Cannes.",
+          "source": "Le Monde"
+        }
+      ],
+      "couvertures": [
+        {
+          "source": "Le Figaro",
+          "type": "mainstream",
+          "angle": "Récit détaillé de l'attaque et profil des victimes.",
+          "ton": "factuel",
+          "url": "https://www.lefigaro.fr/nice/la-figure-du-grand-banditisme-corse-joseph-menconi-abattu-a-cannes-20261229",
+          "citation_cle": "La figure du grand banditisme corse a été tuée sur le coup au volant de son véhicule.",
+          "groupe_media": null
+        },
+        {
+          "source": "Le Monde",
+          "type": "mainstream",
+          "angle": "Analyse de la trajectoire criminelle de Menconi et ses liens avec la Brise de mer.",
+          "ton": "neutre",
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/jose-menconi-figure-du-banditisme-et-roi-de-l-evasion-abattu-dans-le-centre-de-cannes-un-suspect-interpelle_6826483_3382.html",
+          "citation_cle": "Le sexagénaire à l’abondante chevelure poivre et sel a été tué par balles.",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        },
+        {
+          "source": "France 24 FR",
+          "type": "mainstream",
+          "angle": "Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes",
+          "ton": "factuel",
+          "url": "https://www.france24.com/fr/france/20261229-joseph-menconi-figure-du-grand-banditisme-corse-assassin%C3%A9-%C3%A0-cannes",
+          "citation_cle": "Joseph Menconi, figure du grand banditisme corse, a été abattu mardi au volant de sa voiture à Cannes dans un règlement ",
           "groupe_media": {
             "nom": "France Médias Monde",
             "proprietaire": "État français",
@@ -133,135 +303,71 @@
           }
         }
       ],
-      "premiere_apparition": "2026-12-25"
-    },
-    {
-      "titre": "Budget 2027 : Fin du cumul APL et avantage fiscal pour 173 000 étudiants",
-      "slug": "budget-2027-etudiants-apl-fiscalite",
-      "rubrique": "economie",
-      "tldr": [
-        "Les étudiants devront choisir entre leurs APL et le rattachement au foyer fiscal parental.",
-        "La mesure cible les familles gagnant plus de 30 000 euros par part.",
-        "Économie attendue de 60 millions d'euros pour l'État."
-      ],
-      "resume": "Dans le cadre du budget 2027, le gouvernement français impose un arbitrage inédit aux étudiants : conserver les Aides Personnalisées au Logement (APL) ou permettre à leurs parents de bénéficier d'une demi-part fiscale supplémentaire (franceinfo). Cette mesure, qui entrera en vigueur à la rentrée 2027, concerne environ 173 000 foyers dont le revenu par part est supérieur à 30 000 euros. Le gouvernement justifie cette décision par un besoin de réduction des dépenses publiques, estimant le gain à 60 millions d'euros, tandis que les syndicats étudiants dénoncent une précarisation accrue des classes moyennes.",
-      "contexte_historique": "Cette réforme fait écho à la baisse de 5 euros des APL en 2017, qui avait déclenché une vive polémique au début du premier quinquennat d'Emmanuel Macron (Alternatives Économiques).",
-      "implications": [
-        "Baisse du pouvoir d'achat pour les familles de la classe moyenne supérieure.",
-        "Potentielle augmentation du non-recours aux aides pour simplifier les déclarations fiscales."
-      ],
-      "chronologie": [
-        {
-          "date": "2026-12-29",
-          "texte": "Publication des détails techniques sur le choix APL/avantage fiscal.",
-          "source": "franceinfo"
-        },
-        {
-          "date": "2026-12-28",
-          "texte": "Adoption définitive du volet social du budget 2027.",
-          "source": "Ouest-France"
-        }
-      ],
-      "couvertures": [
-        {
-          "source": "franceinfo",
-          "type": "mainstream",
-          "angle": "Analyse chiffrée de l'impact sur les foyers étudiants.",
-          "ton": "factuel",
-          "url": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html#xtor=RSS-3-[lestitres]",
-          "citation_cle": "Un arbitrage obligatoire pour 173 000 étudiants dès la rentrée 2027.",
-          "groupe_media": {
-            "nom": "France Télévisions",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
-        },
-        {
-          "source": "Alternatives Économiques",
-          "type": "mainstream",
-          "angle": "Bilan critique du plein-emploi et des coupes budgétaires de fin de mandat.",
-          "ton": "critique",
-          "url": "https://www.alternatives-economiques.fr/atteindre-le-plein-emploi-le-pari-perdu-du-deuxieme-quinquennat-macron_29-12-2026",
-          "citation_cle": "L'objectif de plein-emploi est hors de portée à quatre mois de l'élection.",
-          "groupe_media": {
-            "nom": "Alternatives Économiques",
-            "proprietaire": "SCOP (coopérative de salariés)",
-            "type_proprietaire": "cooperative",
-            "orientation": "centre-gauche"
-          }
-        }
-      ],
       "ce_quon_ne_sait_pas": [
-        "Les modalités précises de déclaration pour les parents divorcés en garde partagée.",
-        "L'impact réel sur la mobilité géographique des étudiants issus des classes moyennes."
+        "Le mobile exact de l'assassinat (conflit de territoire ou vengeance ancienne).",
+        "Le rôle exact du suspect interpellé dans l'organisation de l'attaque."
       ],
       "sources": [
         {
-          "nom": "franceinfo",
-          "url": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html#xtor=RSS-3-[lestitres]",
-          "type": "institutionnel",
-          "groupe_media": {
-            "nom": "France Télévisions",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
+          "nom": "Le Figaro",
+          "url": "https://www.lefigaro.fr/nice/la-figure-du-grand-banditisme-corse-joseph-menconi-abattu-a-cannes-20261229",
+          "type": "mainstream",
+          "groupe_media": null
         },
         {
-          "nom": "Alternatives Économiques",
-          "url": "https://www.alternatives-economiques.fr/atteindre-le-plein-emploi-le-pari-perdu-du-deuxieme-quinquennat-macron_29-12-2026",
+          "nom": "Le Monde",
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/jose-menconi-figure-du-banditisme-et-roi-de-l-evasion-abattu-dans-le-centre-de-cannes-un-suspect-interpelle_6826483_3382.html",
           "type": "mainstream",
           "groupe_media": {
-            "nom": "Alternatives Économiques",
-            "proprietaire": "SCOP (coopérative de salariés)",
-            "type_proprietaire": "cooperative",
-            "orientation": "centre-gauche"
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
           }
         }
       ],
-      "premiere_apparition": "2026-12-28"
+      "premiere_apparition": "2026-12-29"
     }
   ],
   "sujets_refroidis": [
     {
-      "titre": "Inculpation de Megaspeed à Singapour",
-      "slug": "inculpation-megaspeed-singapour-puces-nvidia",
-      "rubrique": "tech",
-      "resume": "L'enquête sur le détournement de puces Nvidia vers la Chine suit son cours judiciaire à Singapour. Le sujet se stabilise en attente des premières audiences de 2027.",
+      "titre": "Budget 2027 : Fin du cumul APL et avantage fiscal",
+      "slug": "budget-2027-apl-etudiants",
+      "rubrique": "economie",
+      "resume": "Le débat budgétaire se cristallise désormais sur les modalités d'application pour la rentrée 2027, alors que les syndicats étudiants préparent des mobilisations pour janvier.",
       "chronologie": [
         {
-          "date": "2026-12-24",
-          "texte": "Inculpation officielle des dirigeants de Megaspeed.",
-          "source": "The Register"
+          "date": "2026-12-29",
+          "texte": "Annonce des détails techniques sur la fin du cumul APL.",
+          "source": "franceinfo"
         }
       ],
       "couvertures": [
         {
-          "source": "The Register",
-          "type": "investigation",
-          "angle": "Violation des contrôles à l'exportation américains.",
-          "ton": "factuel",
-          "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
-          "citation_cle": "Un réseau complexe de revente de GPU sous surveillance."
+          "source": "Alternatives Économiques",
+          "type": "mainstream",
+          "angle": "Analyse de l'impact sur le pouvoir d'achat des classes moyennes.",
+          "ton": "critique",
+          "url": "https://www.alternatives-economiques.fr/des-idees-a-foison-pour-regonfler-les-salaires_30-12-2026",
+          "citation_cle": "Le logement reste la pierre angulaire du sentiment de relégation."
         }
       ],
       "ce_quon_ne_sait_pas": [
-        "L'implication directe ou indirecte d'autres distributeurs asiatiques."
+        "Le montant exact des économies générées pour l'État en 2027."
       ],
       "sources": [
         {
-          "nom": "The Register",
-          "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
-          "type": "independant"
+          "nom": "Alternatives Économiques",
+          "url": "https://www.alternatives-economiques.fr/des-idees-a-foison-pour-regonfler-les-salaires_30-12-2026",
+          "type": "mainstream"
         }
       ],
-      "derniere_mise_a_jour": "2026-12-29",
-      "statut": "En attente de procédure judiciaire."
+      "derniere_mise_a_jour": "2026-12-30",
+      "statut": "Sujet en attente des premières mobilisations sociales de janvier."
     }
   ],
   "meta": {
-    "nb_articles_analyses": 589,
+    "nb_articles_analyses": 603,
     "modele": "gemini/gemini-3-flash-preview",
     "version_pipeline": "3.0.0"
   }

@@ -1,16 +1,22 @@
 {
-  "date": "2026-12-29",
-  "genere_a": "2026-12-29T05:34:50.461Z",
+  "date": "2026-12-30",
+  "genere_a": "2026-12-30T05:34:38.241Z",
   "faits_ia": [
     {
-      "titre": "Piratage de l'assistant Vibe de Mistral AI : des données utilisateurs compromises",
-      "sous_section": "societe",
-      "resume": "La licorne française Mistral AI a révélé avoir subi une intrusion informatique début novembre 2024 touchant son assistant Vibe. Des attaquants ont pu accéder à des sandboxes contenant du code, des documents et des identifiants clients, bien que l'entreprise ne puisse confirmer précisément la nature des fichiers copiés (Numerama). L'alerte a été envoyée aux utilisateurs concernés le 24 décembre, soit plus de 50 jours après l'incident (Next).",
-      "pourquoi_ca_compte": "Cet incident souligne la vulnérabilité des environnements d'exécution de code (sandboxes) utilisés par les IA et pose la question de la transparence des entreprises européennes sur la sécurité des données sensibles confiées aux assistants.",
+      "titre": "Cyberattaque majeure contre Google : vol du code source de Gemini 4",
+      "sous_section": "annonces",
+      "resume": "Google a révélé avoir subi une intrusion informatique les 24 et 25 décembre 2026 dans un environnement de test cloud. Un pirate a réussi à dérober des copies du code source de Gemini 4 Hydrogen et Gemini 4 Carbon, les modèles d'intelligence artificielle les plus avancés du groupe. L'entreprise précise que les données des utilisateurs ne sont pas compromises, mais a classé l'incident comme « important » auprès des autorités boursières.",
+      "pourquoi_ca_compte": "Le vol du code source d'une IA de pointe pose des risques majeurs de sécurité nationale et de souveraineté numérique, permettant potentiellement à des acteurs tiers de découvrir des vulnérabilités ou de cloner des technologies propriétaires.",
       "sources": [
         {
+          "nom": "20 Minutes",
+          "url": "https://www.20minutes.fr/high-tech/4272657-20261230-google-geant-tech-victime-cyberattaque-visant-secrets-fabrication-ia",
+          "type": "mainstream",
+          "groupe_media": null
+        },
+        {
           "nom": "Numerama",
-          "url": "https://www.numerama.com/cyberguerre/2408713-cinquante-jours-plus-tard-mistral-ai-previent-des-utilisateurs-de-son-assistant-ia-vibe-quun-intrus-a-pu-acceder-a-leurs-fichiers-sans-savoir-dire-lesquels-ont-ete-copies.html",
+          "url": "https://www.numerama.com/cyberguerre/2409759-piratage-chez-google-lentreprise-annonce-setre-fait-voler-du-code-de-gemini-4-carbon-son-modele-dia-le-plus-puissant.html",
           "type": "mainstream",
           "groupe_media": {
             "nom": "Humanoid",
@@ -20,141 +26,8 @@
           }
         },
         {
-          "nom": "Next",
-          "url": "https://next.ink/brief-article/mistral-ai-a-ete-brievement-pirate-des-sandboxes-vibe-touchees/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "MATCH Act : Donald Trump laisse passer une loi restreignant les puces vers la Chine",
-      "sous_section": "regulation",
-      "resume": "Le président Donald Trump a refusé de signer formellement le MATCH Act, une législation durcissant les contrôles à l'exportation de puces IA avancées vers la Chine, tout en choisissant de ne pas y opposer son veto (The Verge). Ce texte entrera donc en vigueur automatiquement, malgré les critiques du président qui le juge potentiellement dangereux pour l'industrie américaine (Next).",
-      "pourquoi_ca_compte": "C'est un tournant majeur dans la guerre technologique sino-américaine : la régulation s'impose même face aux réticences de l'exécutif, limitant de fait le développement des capacités IA de la Chine.",
-      "sources": [
-        {
-          "nom": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Vox Media",
-            "proprietaire": "Vox Media Inc.",
-            "type_proprietaire": "independant",
-            "orientation": "centre-gauche"
-          }
-        },
-        {
-          "nom": "Next",
-          "url": "https://next.ink/275665/match-act-donald-trump-dit-non-a-une-loi-quil-va-laisser-passer/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Anthropic accusé de collecter des données système via Claude",
-      "sous_section": "societe",
-      "resume": "Une opération de rétro-ingénierie menée par un développeur a révélé qu'Anthropic avait intégré un module dans son assistant Claude capable de récupérer des données de configuration système (Next). L'entreprise aurait utilisé ces informations pour lutter contre le spam et les abus, mais la découverte soulève des inquiétudes sur l'étendue de la télémétrie non documentée.",
-      "pourquoi_ca_compte": "Pour les citoyens, cela rappelle que les interfaces d'IA ne sont pas de simples fenêtres de discussion mais des logiciels pouvant auditer l'environnement informatique de l'utilisateur.",
-      "sources": [
-        {
-          "nom": "Next",
-          "url": "https://next.ink/275768/anthropic-collectait-des-donnees-de-configuration-de-certains-ordinateurs-via-claude/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Contrebande de puces Nvidia : Megaspeed poursuivie à Singapour",
-      "sous_section": "business",
-      "resume": "La société singapourienne Megaspeed International a été inculpée pour infractions financières, soupçonnée d'avoir orchestré un réseau de détournement de puces Nvidia vers la Chine (Courrier international). Elle aurait collaboré avec d'autres entités pour contourner les restrictions américaines sur les technologies critiques (France 24 FR).",
-      "pourquoi_ca_compte": "Cela démontre l'existence d'un marché noir mondial pour le matériel nécessaire à l'IA, où des entreprises agissent comme des intermédiaires clandestins pour les puissances étatiques.",
-      "sources": [
-        {
-          "nom": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/tech-contrebande-de-puces-nvidia-l-entreprise-megaspeed-poursuivie-a-singapour_298391",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        },
-        {
-          "nom": "France 24 FR",
-          "url": "https://www.france24.com/fr/asie-pacifique/20261228-trafic-de-puces-nvidia-l-entreprise-megaspeed-inculp%C3%A9e-d-infractions-financi%C3%A8res-%C3%A0-singapour",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "France Médias Monde",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Cyberattaque contre Springer Nature : la science hors-ligne depuis 4 jours",
-      "sous_section": "recherche",
-      "resume": "L'un des plus grands éditeurs scientifiques au monde, Springer Nature (incluant la revue Nature), subit une cyberattaque majeure depuis le 24 décembre (The Verge). Les outils d'édition, de relecture par les pairs et l'accès aux articles sont totalement paralysés (Next).",
-      "pourquoi_ca_compte": "Le blocage de l'accès au savoir scientifique mondial freine la recherche et met en lumière la fragilité des infrastructures de diffusion de la connaissance.",
-      "sources": [
-        {
-          "nom": "The Verge",
-          "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Vox Media",
-            "proprietaire": "Vox Media Inc.",
-            "type_proprietaire": "independant",
-            "orientation": "centre-gauche"
-          }
-        },
-        {
-          "nom": "Next",
-          "url": "https://next.ink/275699/lediteur-scientifique-springer-nature-inaccessible-depuis-4-jours-apres-un-incident-cyber/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Paralysie du site amendes.gouv.fr suite à une suspicion d'attaque",
-      "sous_section": "regulation",
-      "resume": "Le portail officiel de télépaiement des contraventions est suspendu depuis quatre jours en raison d'un incident de cybersécurité chez un prestataire (Next). En conséquence, un délai de tolérance a été instauré par la DGFiP pour éviter de pénaliser les citoyens ne pouvant s'acquitter de leurs amendes dans les temps (franceinfo).",
-      "pourquoi_ca_compte": "C'est une illustration concrète de l'impact des cyberattaques sur les services publics essentiels et les droits financiers des citoyens.",
-      "sources": [
-        {
           "nom": "franceinfo",
-          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/avec-la-suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-un-delai-de-tolerance-sera-mis-en-place-pour-le-paiement-des-amendes-en-ligne_8347574.html#xtor=RSS-3-[lestitres]",
+          "url": "https://www.franceinfo.fr/internet/google/google-annonce-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia_8349113.html#xtor=RSS-3-[lestitres]",
           "type": "mainstream",
           "groupe_media": {
             "nom": "France Télévisions",
@@ -165,7 +38,7 @@
         },
         {
           "nom": "Next",
-          "url": "https://next.ink/275689/amendes-gouv-fr-toujours-suspendu-quatre-jours-apres-une-suspicion-dattaque/",
+          "url": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/",
           "type": "investigation",
           "groupe_media": {
             "nom": "Next (ex-Next INpact)",
@@ -173,19 +46,73 @@
             "type_proprietaire": "independant",
             "orientation": "centre"
           }
+        },
+        {
+          "nom": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "BBC",
+            "proprietaire": "État britannique",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "The Register",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "The Register",
+            "proprietaire": "Situation Publishing",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
         }
       ],
-      "lien": null
+      "lien": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/"
     },
     {
-      "titre": "Fuite historique : le code source de Windows 3.1 publié sur Internet",
-      "sous_section": "annonces",
-      "resume": "Le code source de Windows 3.1, sorti en 1992, a été publié sur Archive.org suite à la découverte d'un vieux CD d'IBM (Numerama). Le code contient de nombreux commentaires et blagues de développeurs de l'époque, offrant un regard inédit sur la construction des premiers systèmes d'exploitation grand public (Next).",
-      "pourquoi_ca_compte": "Bien que techniquement obsolète, cette fuite est un trésor pour l'histoire de l'informatique et la préservation du patrimoine numérique.",
+      "titre": "Le Congrès américain convoque les patrons de l'IA pour février 2027",
+      "sous_section": "regulation",
+      "resume": "Les dirigeants des plus grandes entreprises d'IA, dont Mark Zuckerberg (Meta), Sam Altman , Elon Musk , Dario Amodei et Sundar Pichai , sont convoqués le 9 février devant le Congrès américain. L'audition portera sur l'établissement de règles fédérales pour encadrer le développement et le déploiement de l'intelligence artificielle.",
+      "pourquoi_ca_compte": "Cette audition marque une étape cruciale dans la régulation mondiale de l'IA, alors que les législateurs cherchent à équilibrer innovation technologique et protection des citoyens.",
+      "sources": [
+        {
+          "nom": "La Croix",
+          "url": "https://www.la-croix.com/international/regulation-de-l-ia-cinq-patrons-de-la-tech-convoques-au-congres-americain-20261229",
+          "type": "mainstream",
+          "groupe_media": null
+        },
+        {
+          "nom": "Sud-Ouest",
+          "url": "https://www.sudouest.fr/sciences-et-technologie/intelligence-artificielle/regulation-de-l-intelligence-artificielle-les-grands-patrons-de-la-tech-convoques-devant-le-congres-americain-le-9-fevrier-32058631.php",
+          "type": "mainstream",
+          "groupe_media": null
+        },
+        {
+          "nom": "RFI",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-les-grands-patrons-de-l-ia-auditionn%C3%A9s-par-le-congr%C3%A8s-am%C3%A9ricain-le-9-f%C3%A9vrier",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "France Médias Monde",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-les-grands-patrons-de-l-ia-auditionn%C3%A9s-par-le-congr%C3%A8s-am%C3%A9ricain-le-9-f%C3%A9vrier"
+    },
+    {
+      "titre": "Sony utilise désormais les données PlayStation pour entraîner ses IA",
+      "sous_section": "societe",
+      "resume": "Sony a mis à jour sa charte de confidentialité pour autoriser l'utilisation des données personnelles des joueurs PlayStation à des fins d'entraînement de modèles d'IA. L'annonce, faite discrètement durant la période de Noël, ne propose actuellement aucun mécanisme clair d'opposition (opt-out) pour les utilisateurs concernés.",
+      "pourquoi_ca_compte": "Cela soulève des questions éthiques sur le consentement et la monétisation des données de divertissement privé pour alimenter des systèmes commerciaux sans contrepartie pour l'utilisateur.",
       "sources": [
         {
           "nom": "Numerama",
-          "url": "https://www.numerama.com/cyberguerre/2408941-deniche-sur-un-vieux-cd-lie-a-ibm-un-anonyme-a-publie-le-code-source-de-windows-3-1-34-ans-apres-sa-sortie.html",
+          "url": "https://www.numerama.com/tech/2409837-playstation-sautorise-a-entrainer-des-ia-avec-vos-donnees-comment-vous-y-opposer.html",
           "type": "mainstream",
           "groupe_media": {
             "nom": "Humanoid",
@@ -196,7 +123,7 @@
         },
         {
           "nom": "Next",
-          "url": "https://next.ink/brief-article/le-code-source-de-windows-3-1-truffe-de-blagues-de-dev-de-1992-a-fuite-sur-archive-org/",
+          "url": "https://next.ink/275863/les-donnees-des-joueurs-playstation-pourront-servir-a-entrainer-lia-de-sony/",
           "type": "investigation",
           "groupe_media": {
             "nom": "Next (ex-Next INpact)",
@@ -206,43 +133,136 @@
           }
         }
       ],
-      "lien": null
+      "lien": "https://www.numerama.com/tech/2409837-playstation-sautorise-a-entrainer-des-ia-avec-vos-donnees-comment-vous-y-opposer.html"
     },
     {
-      "titre": "Bercy victime d'un vol de données sur le service du cadastre",
-      "sous_section": "societe",
-      "resume": "Le ministère de l'Économie a confirmé une intrusion sur cadastre.gouv.fr, entraînant le vol de données personnelles de propriétaires immobiliers (Le Monde). Le service est interrompu depuis le 24 décembre pour analyse (20 Minutes).",
-      "pourquoi_ca_compte": "Cette attaque touche à la vie privée des citoyens et à la sécurité de leurs informations patrimoniales détenues par l'État.",
+      "titre": "Soupçons de délits d'initiés sur Polymarket liés à l'attaque de Cuba",
+      "sous_section": "regulation",
+      "resume": "Des dizaines de comptes ont été créés sur la plateforme de prédiction Polymarket quelques heures seulement avant les frappes américaines sur Cuba. Ces utilisateurs ont parié sur l'imminence d'une action militaire, générant des gains suspects et déclenchant des appels à enquêter sur d'éventuelles fuites d'informations gouvernementales.",
+      "pourquoi_ca_compte": "L'utilisation de marchés de prédiction basés sur l'IA et la blockchain pour monétiser des secrets d'État menace l'intégrité des processus démocratiques et militaires.",
       "sources": [
         {
-          "nom": "Le Monde",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html",
-          "type": "mainstream",
+          "nom": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+          "type": "etranger",
           "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
+            "nom": "Scott Trust",
+            "proprietaire": "Scott Trust Limited",
+            "type_proprietaire": "fondation",
+            "orientation": "centre-gauche"
           }
         },
         {
-          "nom": "20 Minutes",
-          "url": "https://www.20minutes.fr/high-tech/4272483-20261228-cyberattaque-bercy-annonce-vol-donnees-service-consultation-plan-cadastral?at_medium=display&at_campaign=149",
+          "nom": "Next",
+          "url": "https://next.ink/275938/attaque-de-cuba-par-les-etats-unis-des-soupcons-de-paris-dinities-sur-polymarket/",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": "https://next.ink/275938/attaque-de-cuba-par-les-etats-unis-des-soupcons-de-paris-dinities-sur-polymarket/"
+    },
+    {
+      "titre": "Le responsable IA de Meta suscite la polémique sur l'avenir du travail",
+      "sous_section": "societe",
+      "resume": "Alexandr Wang, responsable de l'IA chez Meta, a tenu des propos controversés lors d'un événement privé, qualifiant les humains de « stupides » par comparaison avec les futures IA et prédisant une société où l'humain ne travaillerait plus du tout. Ces déclarations contrastent avec le discours public plus modéré de l'entreprise.",
+      "pourquoi_ca_compte": "Ces propos révèlent une vision technocratique radicale chez les leaders de la tech, pouvant influencer les politiques d'automatisation et l'acceptabilité sociale de l'IA.",
+      "sources": [
+        {
+          "nom": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Yahoo (AOL / Oath)",
+            "proprietaire": "Apollo Global Management",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Vox Media",
+            "proprietaire": "Vox Media Inc.",
+            "type_proprietaire": "independant",
+            "orientation": "centre-gauche"
+          }
+        }
+      ],
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+    },
+    {
+      "titre": "Rétrospective 2026 : Google dresse le bilan de 60 lancements IA",
+      "sous_section": "annonces",
+      "resume": "Google a publié une rétrospective de l'année 2026, mettant en avant 60 innovations majeures dont Gemini 4, Gemini Omni et l'intégration profonde de l'IA dans le Pixel 11. Le groupe souligne une accélération sans précédent du cycle de production technologique.",
+      "pourquoi_ca_compte": "Cette cadence illustre la course effrénée à l'innovation qui impose aux citoyens et aux régulateurs un rythme d'adaptation quasi-insoutenable.",
+      "sources": [
+        {
+          "nom": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+          "type": "institutionnel",
+          "groupe_media": {
+            "nom": "Alphabet (Google)",
+            "proprietaire": "Larry Page & Sergey Brin",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+          "type": "institutionnel",
+          "groupe_media": {
+            "nom": "Alphabet (Google)",
+            "proprietaire": "Larry Page & Sergey Brin",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+    },
+    {
+      "titre": "Cyberattaque chez Canal+ : des données d'abonnés compromises",
+      "sous_section": "business",
+      "resume": "Un prestataire de Canal+, Isoskèle (filiale de La Poste), a été victime d'un incident de sécurité. Les noms, adresses et numéros de téléphone des abonnés ont pu être consultés. Canal+ précise toutefois que les mots de passe et données bancaires sont en sécurité.",
+      "pourquoi_ca_compte": "Cet incident rappelle la vulnérabilité des grandes entreprises via leurs sous-traitants, un maillon faible classique de la cybersécurité.",
+      "sources": [
+        {
+          "nom": "Le Figaro",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-les-donnees-personnelles-des-abonnes-de-canal-compromises-apres-un-incident-de-securite-visant-un-prestataire-de-la-chaine-20261229",
           "type": "mainstream",
           "groupe_media": null
+        },
+        {
+          "nom": "Numerama",
+          "url": "https://www.numerama.com/cyberguerre/2409831-mauvaise-nouvelle-pour-les-abonnes-canal-leurs-donnees-ont-pu-fuiter-voici-ce-que-lon-sait.html",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "Humanoid",
+            "proprietaire": "Humanoid (indépendant)",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
         }
       ],
-      "lien": null
+      "lien": "https://www.numerama.com/cyberguerre/2409831-mauvaise-nouvelle-pour-les-abonnes-canal-leurs-donnees-ont-pu-fuiter-voici-ce-que-lon-sait.html"
     },
     {
-      "titre": "Disrupt Startup Battlefield : sélection des pépites cybersécurité et e-commerce",
+      "titre": "Logistique et RH : les startups marquantes du Disrupt Battlefield 2026",
       "sous_section": "business",
-      "resume": "TechCrunch a publié la liste des startups sélectionnées pour son prestigieux concours Battlefield 200, mettant en avant 20 entreprises innovantes en cybersécurité et régulation, ainsi que 16 startups spécialisées dans l'e-commerce et le divertissement (TechCrunch).",
-      "pourquoi_ca_compte": "Ces sélections dessinent les futures tendances de l'économie numérique et les solutions qui pourraient transformer nos modes de consommation et de protection des données.",
+      "resume": "Le concours Startup Battlefield de TechCrunch a distingué 49 entreprises innovantes dans les secteurs de la logistique, de l'industrie et des ressources humaines. Ces startups misent massivement sur l'automatisation pour transformer les processus de recrutement et de chaîne d'approvisionnement.",
+      "pourquoi_ca_compte": "Ces investissements préfigurent la prochaine vague de transformation numérique dans les secteurs traditionnels de l'économie réelle.",
       "sources": [
         {
           "nom": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+          "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
           "type": "etranger",
           "groupe_media": {
             "nom": "Yahoo (AOL / Oath)",
@@ -253,7 +273,7 @@
         },
         {
           "nom": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+          "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
           "type": "etranger",
           "groupe_media": {
             "nom": "Yahoo (AOL / Oath)",
@@ -263,54 +283,65 @@
           }
         }
       ],
-      "lien": null
+      "lien": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/"
     },
     {
-      "titre": "Bilan IA 2026 : une année de bouleversements et de controverses",
-      "sous_section": "annonces",
-      "resume": "L'année 2026 se conclut sur un constat de tensions croissantes entre prouesses techniques et scandales éthiques (BFM Business). Les experts soulignent une accélération de l'intégration de l'IA dans les outils de travail, mais aussi une multiplication des cyberattaques sophistiquées.",
-      "pourquoi_ca_compte": "Ce bilan permet aux citoyens de prendre du recul sur la vitesse d'adoption d'une technologie qui redéfinit l'économie et la démocratie.",
+      "titre": "Volkswagen prépare l'ID. Up, citadine électrique à 20 000 euros",
+      "sous_section": "recherche",
+      "resume": "Des prototypes de la future Volkswagen ID. Up ont été aperçus sans camouflage. Cette citadine électrique, prévue pour 2027, vise un prix d'entrée de 20 000 euros, s'appuyant sur des avancées en ingénierie logicielle pour réduire les coûts de production.",
+      "pourquoi_ca_compte": "L'accessibilité financière des véhicules électriques est un levier majeur pour la transition écologique et l'inclusion des ménages modestes.",
       "sources": [
         {
-          "nom": "BFM Business",
-          "url": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-ia-ce-qu-il-faut-retenir-de-l-annee-2026_VN-202612280289.html",
+          "nom": "Numerama",
+          "url": "https://www.numerama.com/vroom/2409555-lid-up-apercue-sans-camouflage-voici-a-quoi-ressemble-la-prochaine-citadine-a-20-000-euros-de-volkswagen.html",
           "type": "mainstream",
           "groupe_media": {
-            "nom": "CMA CGM",
-            "proprietaire": "Rodolphe Saadé",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
+            "nom": "Humanoid",
+            "proprietaire": "Humanoid (indépendant)",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "Numerama",
+          "url": "https://www.numerama.com/vroom/2409391-la-up-revient-chez-volkswagen-nous-poursuivons-cette-histoire-a-succes.html",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "Humanoid",
+            "proprietaire": "Humanoid (indépendant)",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
           }
         }
       ],
-      "lien": null
+      "lien": "https://www.numerama.com/vroom/2409555-lid-up-apercue-sans-camouflage-voici-a-quoi-ressemble-la-prochaine-citadine-a-20-000-euros-de-volkswagen.html"
     }
   ],
   "regard_croise_ia": {
-    "sujet": "La régulation des puces IA et les tensions USA-Chine-Taïwan",
-    "contexte": "Le MATCH Act, visant à restreindre l'accès de la Chine aux puces IA, entre en vigueur alors que Donald Trump multiplie les déclarations ambiguës sur le statut de Taïwan.",
+    "sujet": "Le piratage historique de Google et le vol du code de Gemini 4",
+    "contexte": "Google a annoncé une intrusion majeure survenue à Noël 2026, ciblant ses modèles d'IA les plus avancés. C'est l'un des premiers vols massifs de propriété intellectuelle dans le domaine de l'IA générative de haut niveau.",
     "couvertures": [
       {
-        "source": "The Verge",
-        "type": "etranger",
-        "angle": "Politique intérieure américaine et processus législatif",
+        "source": "Numerama",
+        "type": "mainstream",
+        "angle": "Technique et cybersécurité",
         "ton": "factuel",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-        "citation_cle": "Trump writes that the new legislation is 'dangerous' but will allow it to become law.",
+        "url": "https://www.numerama.com/cyberguerre/2409759-piratage-chez-google-lentreprise-annonce-setre-fait-voler-du-code-de-gemini-4-carbon-son-modele-dia-le-plus-puissant.html",
+        "citation_cle": "Un attaquant est entré dans un environnement de test de Google en exploitant une faille liée à l'identifiant d'un employé.",
         "groupe_media": {
-          "nom": "Vox Media",
-          "proprietaire": "Vox Media Inc.",
+          "nom": "Humanoid",
+          "proprietaire": "Humanoid (indépendant)",
           "type_proprietaire": "independant",
-          "orientation": "centre-gauche"
+          "orientation": "centre"
         }
       },
       {
         "source": "Next",
         "type": "investigation",
-        "angle": "Impact sur l'industrie technologique",
+        "angle": "Alerte et transparence",
         "ton": "neutre",
-        "url": "https://next.ink/275665/match-act-donald-trump-dit-non-a-une-loi-quil-va-laisser-passer/",
-        "citation_cle": "Au grand dam des industriels, le président ne s'opposera pas à son entrée en vigueur.",
+        "url": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/",
+        "citation_cle": "Google a annoncé ce mardi avoir subi une intrusion dans un environnement de test cloud.",
         "groupe_media": {
           "nom": "Next (ex-Next INpact)",
           "proprietaire": "Équipe fondatrice",
@@ -319,31 +350,31 @@
         }
       },
       {
-        "source": "NYT World",
+        "source": "The Register",
         "type": "etranger",
-        "angle": "Géopolitique et souveraineté de Taïwan",
+        "angle": "Judiciaire et sécuritaire",
         "ton": "critique",
-        "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
-        "citation_cle": "Trump’s Remarks on Taiwan Hint at Major Policy Change... reinforcing the Chinese Communist Party’s claims.",
+        "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+        "citation_cle": "The FBI is reportedly on the case.",
         "groupe_media": {
-          "nom": "The New York Times Company",
-          "proprietaire": "Famille Ochs-Sulzberger",
-          "type_proprietaire": "famille",
+          "nom": "The Register",
+          "proprietaire": "Situation Publishing",
+          "type_proprietaire": "independant",
           "orientation": "centre"
         }
       }
     ],
-    "analyse_coherence": "La couverture médiatique révèle une dissonance entre la politique de régulation technique (le MATCH Act) et la rhétorique diplomatique. Alors que The Verge et Next se concentrent sur l'aspect législatif et industriel des restrictions d'exportation de puces IA, le New York Times souligne le risque géopolitique majeur : les déclarations de Donald Trump suggérant que Taïwan fait partie de la Chine. Cette incohérence est frappante car Taïwan est le premier producteur mondial des puces que les États-Unis tentent de réguler. Les sources s'accordent sur le fait que Trump se trouve dans une position paradoxale : il valide une loi de 'faucon' contre la Chine tout en affaiblissant la position diplomatique de l'allié taïwanais indispensable à la chaîne de valeur de l'IA.",
+    "analyse_coherence": "L'ensemble de la presse s'accorde sur la gravité de l'incident et sur la méthode employée (compromission d'identifiants). Cependant, on note une différence de focus : la presse française (Numerama, Next) insiste sur l'aspect technique et la protection des données clients, tandis que la presse anglo-saxonne (The Register, BBC) met davantage l'accent sur l'implication des autorités fédérales (FBI) et la dimension criminelle internationale. Google communique de manière très contrôlée, assurant que les données utilisateurs sont sauves, un point repris sans critique majeure par la plupart des sources, faute d'éléments contradictoires immédiats.",
     "biais_detectes": [
-      "Focalisation occidentale sur la sécurité nationale",
-      "Sous-estimation de l'impact sur l'industrie taïwanaise dans les sources purement tech"
+      "Dépendance excessive au communiqué officiel de Google",
+      "Minimisation potentielle de l'impact à long terme du vol de code"
     ],
-    "ce_quil_faut_retenir": "L'IA est devenue l'épicentre d'une guerre froide technologique où les lois sur l'exportation de puces pèsent autant, sinon plus, que les alliances militaires traditionnelles."
+    "ce_quil_faut_retenir": "Le vol de code source d'une IA souveraine n'est plus une hypothèse mais une réalité. La sécurité des 'coffres-forts' numériques des géants de la tech est remise en question."
   },
   "dernier_decryptage_slug": null,
   "meta": {
-    "nb_articles_ia": 145,
-    "nb_topics_ia": 55,
+    "nb_articles_ia": 164,
+    "nb_topics_ia": 62,
     "modele": "gemini/gemini-3-flash-preview",
     "version_pipeline": "5.0.0"
   }
