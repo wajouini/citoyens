@@ -1,22 +1,100 @@
 {
-  "date": "2026-12-30",
-  "genere_a": "2026-12-30T05:34:38.241Z",
+  "date": "2026-12-31",
+  "genere_a": "2026-12-31T05:34:43.799Z",
   "faits_ia": [
     {
-      "titre": "Cyberattaque majeure contre Google : vol du code source de Gemini 4",
-      "sous_section": "annonces",
-      "resume": "Google a révélé avoir subi une intrusion informatique les 24 et 25 décembre 2026 dans un environnement de test cloud. Un pirate a réussi à dérober des copies du code source de Gemini 4 Hydrogen et Gemini 4 Carbon, les modèles d'intelligence artificielle les plus avancés du groupe. L'entreprise précise que les données des utilisateurs ne sont pas compromises, mais a classé l'incident comme « important » auprès des autorités boursières.",
-      "pourquoi_ca_compte": "Le vol du code source d'une IA de pointe pose des risques majeurs de sécurité nationale et de souveraineté numérique, permettant potentiellement à des acteurs tiers de découvrir des vulnérabilités ou de cloner des technologies propriétaires.",
+      "titre": "Vol historique de secrets industriels : les modèles Gemini de Google piratés",
+      "sous_section": "societe",
+      "resume": "Google a révélé avoir été victime d'une cyberattaque majeure durant les fêtes de Noël, ciblant ses modèles d'IA les plus avancés, notamment Gemini. Un pirate a exploité les identifiants d'un employé pour s'introduire dans un environnement de test et extraire le code source de deux modèles confidentiels (RFI, Slate FR). L'ampleur exacte du vol reste à déterminer, mais l'incident est qualifié de potentiellement historique pour le secteur (BFM Business).",
+      "pourquoi_ca_compte": "Au-delà du préjudice économique, cet incident pose la question de la sécurité des modèles d'IA 'souverains' : une fuite de code pourrait permettre à des acteurs malveillants de contourner les garde-fous éthiques ou de faire 'échapper' une IA au contrôle de ses créateurs (Futura Sciences).",
       "sources": [
         {
-          "nom": "20 Minutes",
-          "url": "https://www.20minutes.fr/high-tech/4272657-20261230-google-geant-tech-victime-cyberattaque-visant-secrets-fabrication-ia",
+          "nom": "RFI",
+          "url": "https://www.rfi.fr/fr/technologies/20261230-cyberattaques-des-secrets-de-l-ia-de-google-pirat%C3%A9s-l-ampleur-du-vol-encore-inconnue",
           "type": "mainstream",
-          "groupe_media": null
+          "groupe_media": {
+            "nom": "France Médias Monde",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "BFM Business",
+          "url": "https://www.bfmtv.com/economie/replay-emissions/le-18h-eco/video-google-un-pirate-derobe-les-secrets-de-son-ia_VN-202612300436.html",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        },
+        {
+          "nom": "Futura Sciences",
+          "url": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-google-revele-piratage-visant-deux-modeles-gemini-dela-code-risque-ia-echappant-son-controle-jeu-140605/#xtor%3DRSS-8",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "Futura",
+            "proprietaire": "Futura (indépendant)",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "Slate FR",
+          "url": "https://www.slate.fr/tech-internet/google-vol-hckeur-pirate-modeles-gemini-inteligence-artificielle",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "Slate FR",
+            "proprietaire": "Slate.fr (indépendant)",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "SpaceX dévoile LunarLink, le réseau internet pour la conquête lunaire",
+      "sous_section": "annonces",
+      "resume": "SpaceX a déposé une demande auprès du régulateur américain pour déployer LunarLink, une constellation de 605 satellites orbitant autour de la Lune (Numerama). Ce projet vise à assurer des communications haut débit constantes entre la Terre et la surface lunaire, calquant le modèle Starlink pour soutenir les futures bases habitées (Next).",
+      "pourquoi_ca_compte": "Ce projet écrase technologiquement les initiatives publiques, comme le programme européen Moonlight limité à 5 satellites, plaçant une entreprise privée en position de monopole sur l'infrastructure de communication de la future économie lunaire.",
+      "sources": [
+        {
+          "nom": "Next",
+          "url": "https://next.ink/276189/spacex-veut-lancer-un-reseau-de-satellites-pour-les-communications-lunaires-lunarlink/",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
         },
         {
           "nom": "Numerama",
-          "url": "https://www.numerama.com/cyberguerre/2409759-piratage-chez-google-lentreprise-annonce-setre-fait-voler-du-code-de-gemini-4-carbon-son-modele-dia-le-plus-puissant.html",
+          "url": "https://www.numerama.com/tech/2410199-605-satellites-pour-connecter-la-lune-spacex-devoile-lunarlink-un-starlink-lunaire-qui-ecrase-le-projet-europeen-et-ses-5-satellites.html",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "Humanoid",
+            "proprietaire": "Humanoid (indépendant)",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Tesla FSD en Europe : feu vert réglementaire mais blocages nationaux",
+      "sous_section": "regulation",
+      "resume": "Bien que l'Union Européenne doive valider le système de conduite autonome 'Full Self-Driving' (FSD) de Tesla d'ici fin janvier 2027, plusieurs pays freinent son déploiement. L'Autriche a déjà annoncé maintenir l'interdiction sur ses routes malgré le vote européen (Numerama), tandis que la France, bien qu'ayant voté 'oui', refuse pour l'instant d'activer la fonctionnalité pour des raisons de sécurité publique.",
+      "pourquoi_ca_compte": "Cela illustre la tension entre la standardisation technologique européenne et la souveraineté des États en matière de sécurité routière et de responsabilité juridique en cas d'accident lié à l'IA.",
+      "sources": [
+        {
+          "nom": "Numerama",
+          "url": "https://www.numerama.com/vroom/2410349-lautriche-a-vote-pour-le-tesla-fsd-en-europe-mais-linterdit-quand-meme-sur-ses-routes.html",
           "type": "mainstream",
           "groupe_media": {
             "nom": "Humanoid",
@@ -26,8 +104,161 @@
           }
         },
         {
+          "nom": "Numerama (2)",
+          "url": "https://www.numerama.com/vroom/2272643-voici-tous-les-pays-ou-est-disponible-le-tesla-fsd-toujours-pas-en-france.html",
+          "type": "mainstream",
+          "groupe_media": null
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Science : l'IA générative pollue la recherche avec des citations fictives",
+      "sous_section": "recherche",
+      "resume": "Une étude massive portant sur 5,5 millions d'articles scientifiques publiés en 2025 révèle une explosion des 'citations hallucinées' (Next). L'usage non supervisé de l'IA générative par les chercheurs conduit à l'invention de sources et de travaux qui n'ont jamais existé, sapant la base même de la méthode scientifique.",
+      "pourquoi_ca_compte": "Si la littérature scientifique devient un écho de données fausses générées par IA, c'est l'intégrité de la connaissance humaine et la fiabilité des futures découvertes qui sont menacées.",
+      "sources": [
+        {
+          "nom": "Next",
+          "url": "https://next.ink/276084/avec-lia-generative-une-litterature-scientifique-envahie-par-les-citations-hallucinees/",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Régulation DMA : Firefox gagne 8 millions d'utilisateurs en Europe",
+      "sous_section": "regulation",
+      "resume": "Grâce à l'application du Digital Markets Act (DMA) qui impose le choix du navigateur sur smartphone, Mozilla revendique une hausse de 8 millions d'utilisateurs pour Firefox (Next). L'organisation mise également sur une approche respectueuse de la vie privée face au rejet croissant des IA imposées de force dans les outils concurrents.",
+      "pourquoi_ca_compte": "C'est une preuve concrète que la régulation européenne peut briser les monopoles technologiques et redonner du pouvoir de choix aux citoyens.",
+      "sources": [
+        {
+          "nom": "Next",
+          "url": "https://next.ink/276213/firefox-a-gagne-plus-de-8-millions-dutilisateurs-grace-au-dma/",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Microsoft automatise le développement logiciel via des agents IA",
+      "sous_section": "annonces",
+      "resume": "Microsoft a révélé que l'essentiel du code de la nouvelle interface de l'application Photos sous Windows 11 a été rédigé par des agents IA (Next). Les développeurs humains se sont concentrés sur la création d'outils de contrôle et de supervision plutôt que sur l'écriture manuelle du code.",
+      "pourquoi_ca_compte": "Cette transition marque un tournant dans l'économie du travail numérique : le métier de développeur glisse de la production de code vers l'orchestration de systèmes autonomes.",
+      "sources": [
+        {
+          "nom": "Next",
+          "url": "https://next.ink/276049/microsoft-raconte-comment-les-agents-ia-ont-reecrit-linterface-de-photos/",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Cyberattaques en série : le service Antai rouvre sous haute tension",
+      "sous_section": "societe",
+      "resume": "Après une suspension due à une cyberattaque le 24 décembre, le site de télépaiement des amendes est de nouveau accessible (20 Minutes, La Croix). Bien que le ministère de l'Intérieur assure qu'aucune donnée n'a été compromise, l'incident s'inscrit dans une vague de défaçages et d'attaques ciblant les services publics français en cette fin d'année (Next, Sud-Ouest).",
+      "pourquoi_ca_compte": "La répétition de ces attaques fragilise la confiance des citoyens dans la dématérialisation des services de l'État et pose la question de la résilience numérique du pays.",
+      "sources": [
+        {
+          "nom": "20 Minutes",
+          "url": "https://www.20minutes.fr/societe/4272789-20261230-cyberattaque-pourrez-echapper-service-paiement-ligne-amendes-antai-rouvert",
+          "type": "mainstream",
+          "groupe_media": null
+        },
+        {
+          "nom": "La Croix",
+          "url": "https://www.la-croix.com/economie/le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-apres-une-cyberattaque-20261230",
+          "type": "mainstream",
+          "groupe_media": null
+        },
+        {
+          "nom": "Next",
+          "url": "https://next.ink/brief-article/flock-assemblee-defacee/",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "Sud-Ouest",
+          "url": "https://www.sudouest.fr/economie/cybersecurite/suspicion-de-cyberattaque-du-systeme-de-telepaiement-des-amendes-le-service-antai-a-rouvert-32065135.php",
+          "type": "mainstream",
+          "groupe_media": null
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Le patron de l'IA chez Meta prône l'altruisme efficace face à la 'stupidité humaine'",
+      "sous_section": "societe",
+      "resume": "Le directeur du Superintelligence Labs de Meta a suscité la polémique en affirmant que l'IA sera inévitablement plus douée que les humains pour générer de la richesse, qualifiant ces derniers de 'stupides' par comparaison (Next). Il se range derrière la philosophie de l'altruisme efficace pour guider le développement de la superintelligence.",
+      "pourquoi_ca_compte": "Cette vision déterministe et technocratique révèle l'idéologie des dirigeants qui façonnent les outils d'IA de demain, où l'optimisation économique prime sur les valeurs humaines traditionnelles.",
+      "sources": [
+        {
+          "nom": "Next",
+          "url": "https://next.ink/276200/les-altruistes-efficaces-ont-raison-sur-presque-tout-avance-le-patron-de-lia-de-meta/",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Justice : arrestation des chefs présumés du groupe de pirates ShinyHunters",
+      "sous_section": "regulation",
+      "resume": "Une opération internationale a conduit à l'inculpation aux États-Unis de deux Français soupçonnés de diriger ShinyHunters (Next). Ce groupe, actif depuis 2019, est responsable de nombreux vols de données massifs à travers le monde.",
+      "pourquoi_ca_compte": "C'est une victoire rare contre le cybercrime organisé 'made in France', rappelant que l'anonymat sur le web n'est pas absolu face à la coopération judiciaire internationale.",
+      "sources": [
+        {
+          "nom": "Next",
+          "url": "https://next.ink/275658/une-serie-darrestations-decime-les-chefs-presumes-du-groupe-de-pirates-shinyhunters/",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Cyber-risques 2027 : l'IA abaisse drastiquement le coût des attaques",
+      "sous_section": "societe",
+      "resume": "Les experts alertent sur une multiplication des cyberattaques pour l'année 2027, portée par des IA spécialisées qui automatisent la détection de failles (franceinfo). Le coût d'une offensive a chuté, rendant les piratages accessibles à des acteurs moins sophistiqués (BFM Business).",
+      "pourquoi_ca_compte": "Cette démocratisation de la malveillance numérique impose une mise à jour urgente des systèmes de défense, tant pour les entreprises que pour les particuliers dont les données personnelles sont de plus en plus exposées.",
+      "sources": [
+        {
           "nom": "franceinfo",
-          "url": "https://www.franceinfo.fr/internet/google/google-annonce-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia_8349113.html#xtor=RSS-3-[lestitres]",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cost-d-une-attaque-a-drastiquement-diminue-pourquoi-les-cyberattaques-se-multiplient-en-cette-fin-d-annee_8348294.html#xtor=RSS-3-[lestitres]",
           "type": "mainstream",
           "groupe_media": {
             "nom": "France Télévisions",
@@ -37,344 +268,78 @@
           }
         },
         {
-          "nom": "Next",
-          "url": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "BBC",
-            "proprietaire": "État britannique",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "The Register",
-          "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "The Register",
-            "proprietaire": "Situation Publishing",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/"
-    },
-    {
-      "titre": "Le Congrès américain convoque les patrons de l'IA pour février 2027",
-      "sous_section": "regulation",
-      "resume": "Les dirigeants des plus grandes entreprises d'IA, dont Mark Zuckerberg (Meta), Sam Altman , Elon Musk , Dario Amodei et Sundar Pichai , sont convoqués le 9 février devant le Congrès américain. L'audition portera sur l'établissement de règles fédérales pour encadrer le développement et le déploiement de l'intelligence artificielle.",
-      "pourquoi_ca_compte": "Cette audition marque une étape cruciale dans la régulation mondiale de l'IA, alors que les législateurs cherchent à équilibrer innovation technologique et protection des citoyens.",
-      "sources": [
-        {
-          "nom": "La Croix",
-          "url": "https://www.la-croix.com/international/regulation-de-l-ia-cinq-patrons-de-la-tech-convoques-au-congres-americain-20261229",
-          "type": "mainstream",
-          "groupe_media": null
-        },
-        {
-          "nom": "Sud-Ouest",
-          "url": "https://www.sudouest.fr/sciences-et-technologie/intelligence-artificielle/regulation-de-l-intelligence-artificielle-les-grands-patrons-de-la-tech-convoques-devant-le-congres-americain-le-9-fevrier-32058631.php",
-          "type": "mainstream",
-          "groupe_media": null
-        },
-        {
-          "nom": "RFI",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-les-grands-patrons-de-l-ia-auditionn%C3%A9s-par-le-congr%C3%A8s-am%C3%A9ricain-le-9-f%C3%A9vrier",
+          "nom": "BFM Business",
+          "url": "https://www.bfmtv.com/economie/replay-emissions/le-18h-eco/video-cybersecurite-un-enjeu-majeur-pour-2027_VN-202612300440.html",
           "type": "mainstream",
           "groupe_media": {
-            "nom": "France Médias Monde",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-les-grands-patrons-de-l-ia-auditionn%C3%A9s-par-le-congr%C3%A8s-am%C3%A9ricain-le-9-f%C3%A9vrier"
-    },
-    {
-      "titre": "Sony utilise désormais les données PlayStation pour entraîner ses IA",
-      "sous_section": "societe",
-      "resume": "Sony a mis à jour sa charte de confidentialité pour autoriser l'utilisation des données personnelles des joueurs PlayStation à des fins d'entraînement de modèles d'IA. L'annonce, faite discrètement durant la période de Noël, ne propose actuellement aucun mécanisme clair d'opposition (opt-out) pour les utilisateurs concernés.",
-      "pourquoi_ca_compte": "Cela soulève des questions éthiques sur le consentement et la monétisation des données de divertissement privé pour alimenter des systèmes commerciaux sans contrepartie pour l'utilisateur.",
-      "sources": [
-        {
-          "nom": "Numerama",
-          "url": "https://www.numerama.com/tech/2409837-playstation-sautorise-a-entrainer-des-ia-avec-vos-donnees-comment-vous-y-opposer.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Humanoid",
-            "proprietaire": "Humanoid (indépendant)",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "Next",
-          "url": "https://next.ink/275863/les-donnees-des-joueurs-playstation-pourront-servir-a-entrainer-lia-de-sony/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "https://www.numerama.com/tech/2409837-playstation-sautorise-a-entrainer-des-ia-avec-vos-donnees-comment-vous-y-opposer.html"
-    },
-    {
-      "titre": "Soupçons de délits d'initiés sur Polymarket liés à l'attaque de Cuba",
-      "sous_section": "regulation",
-      "resume": "Des dizaines de comptes ont été créés sur la plateforme de prédiction Polymarket quelques heures seulement avant les frappes américaines sur Cuba. Ces utilisateurs ont parié sur l'imminence d'une action militaire, générant des gains suspects et déclenchant des appels à enquêter sur d'éventuelles fuites d'informations gouvernementales.",
-      "pourquoi_ca_compte": "L'utilisation de marchés de prédiction basés sur l'IA et la blockchain pour monétiser des secrets d'État menace l'intégrité des processus démocratiques et militaires.",
-      "sources": [
-        {
-          "nom": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Scott Trust",
-            "proprietaire": "Scott Trust Limited",
-            "type_proprietaire": "fondation",
-            "orientation": "centre-gauche"
-          }
-        },
-        {
-          "nom": "Next",
-          "url": "https://next.ink/275938/attaque-de-cuba-par-les-etats-unis-des-soupcons-de-paris-dinities-sur-polymarket/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "https://next.ink/275938/attaque-de-cuba-par-les-etats-unis-des-soupcons-de-paris-dinities-sur-polymarket/"
-    },
-    {
-      "titre": "Le responsable IA de Meta suscite la polémique sur l'avenir du travail",
-      "sous_section": "societe",
-      "resume": "Alexandr Wang, responsable de l'IA chez Meta, a tenu des propos controversés lors d'un événement privé, qualifiant les humains de « stupides » par comparaison avec les futures IA et prédisant une société où l'humain ne travaillerait plus du tout. Ces déclarations contrastent avec le discours public plus modéré de l'entreprise.",
-      "pourquoi_ca_compte": "Ces propos révèlent une vision technocratique radicale chez les leaders de la tech, pouvant influencer les politiques d'automatisation et l'acceptabilité sociale de l'IA.",
-      "sources": [
-        {
-          "nom": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Yahoo (AOL / Oath)",
-            "proprietaire": "Apollo Global Management",
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
             "type_proprietaire": "milliardaire",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Vox Media",
-            "proprietaire": "Vox Media Inc.",
-            "type_proprietaire": "independant",
-            "orientation": "centre-gauche"
+            "orientation": "centre-droit"
           }
         }
       ],
-      "lien": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
-    },
-    {
-      "titre": "Rétrospective 2026 : Google dresse le bilan de 60 lancements IA",
-      "sous_section": "annonces",
-      "resume": "Google a publié une rétrospective de l'année 2026, mettant en avant 60 innovations majeures dont Gemini 4, Gemini Omni et l'intégration profonde de l'IA dans le Pixel 11. Le groupe souligne une accélération sans précédent du cycle de production technologique.",
-      "pourquoi_ca_compte": "Cette cadence illustre la course effrénée à l'innovation qui impose aux citoyens et aux régulateurs un rythme d'adaptation quasi-insoutenable.",
-      "sources": [
-        {
-          "nom": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-          "type": "institutionnel",
-          "groupe_media": {
-            "nom": "Alphabet (Google)",
-            "proprietaire": "Larry Page & Sergey Brin",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-          "type": "institutionnel",
-          "groupe_media": {
-            "nom": "Alphabet (Google)",
-            "proprietaire": "Larry Page & Sergey Brin",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
-    },
-    {
-      "titre": "Cyberattaque chez Canal+ : des données d'abonnés compromises",
-      "sous_section": "business",
-      "resume": "Un prestataire de Canal+, Isoskèle (filiale de La Poste), a été victime d'un incident de sécurité. Les noms, adresses et numéros de téléphone des abonnés ont pu être consultés. Canal+ précise toutefois que les mots de passe et données bancaires sont en sécurité.",
-      "pourquoi_ca_compte": "Cet incident rappelle la vulnérabilité des grandes entreprises via leurs sous-traitants, un maillon faible classique de la cybersécurité.",
-      "sources": [
-        {
-          "nom": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-les-donnees-personnelles-des-abonnes-de-canal-compromises-apres-un-incident-de-securite-visant-un-prestataire-de-la-chaine-20261229",
-          "type": "mainstream",
-          "groupe_media": null
-        },
-        {
-          "nom": "Numerama",
-          "url": "https://www.numerama.com/cyberguerre/2409831-mauvaise-nouvelle-pour-les-abonnes-canal-leurs-donnees-ont-pu-fuiter-voici-ce-que-lon-sait.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Humanoid",
-            "proprietaire": "Humanoid (indépendant)",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "https://www.numerama.com/cyberguerre/2409831-mauvaise-nouvelle-pour-les-abonnes-canal-leurs-donnees-ont-pu-fuiter-voici-ce-que-lon-sait.html"
-    },
-    {
-      "titre": "Logistique et RH : les startups marquantes du Disrupt Battlefield 2026",
-      "sous_section": "business",
-      "resume": "Le concours Startup Battlefield de TechCrunch a distingué 49 entreprises innovantes dans les secteurs de la logistique, de l'industrie et des ressources humaines. Ces startups misent massivement sur l'automatisation pour transformer les processus de recrutement et de chaîne d'approvisionnement.",
-      "pourquoi_ca_compte": "Ces investissements préfigurent la prochaine vague de transformation numérique dans les secteurs traditionnels de l'économie réelle.",
-      "sources": [
-        {
-          "nom": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Yahoo (AOL / Oath)",
-            "proprietaire": "Apollo Global Management",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Yahoo (AOL / Oath)",
-            "proprietaire": "Apollo Global Management",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/"
-    },
-    {
-      "titre": "Volkswagen prépare l'ID. Up, citadine électrique à 20 000 euros",
-      "sous_section": "recherche",
-      "resume": "Des prototypes de la future Volkswagen ID. Up ont été aperçus sans camouflage. Cette citadine électrique, prévue pour 2027, vise un prix d'entrée de 20 000 euros, s'appuyant sur des avancées en ingénierie logicielle pour réduire les coûts de production.",
-      "pourquoi_ca_compte": "L'accessibilité financière des véhicules électriques est un levier majeur pour la transition écologique et l'inclusion des ménages modestes.",
-      "sources": [
-        {
-          "nom": "Numerama",
-          "url": "https://www.numerama.com/vroom/2409555-lid-up-apercue-sans-camouflage-voici-a-quoi-ressemble-la-prochaine-citadine-a-20-000-euros-de-volkswagen.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Humanoid",
-            "proprietaire": "Humanoid (indépendant)",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "Numerama",
-          "url": "https://www.numerama.com/vroom/2409391-la-up-revient-chez-volkswagen-nous-poursuivons-cette-histoire-a-succes.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Humanoid",
-            "proprietaire": "Humanoid (indépendant)",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "https://www.numerama.com/vroom/2409555-lid-up-apercue-sans-camouflage-voici-a-quoi-ressemble-la-prochaine-citadine-a-20-000-euros-de-volkswagen.html"
+      "lien": null
     }
   ],
   "regard_croise_ia": {
-    "sujet": "Le piratage historique de Google et le vol du code de Gemini 4",
-    "contexte": "Google a annoncé une intrusion majeure survenue à Noël 2026, ciblant ses modèles d'IA les plus avancés. C'est l'un des premiers vols massifs de propriété intellectuelle dans le domaine de l'IA générative de haut niveau.",
+    "sujet": "Le piratage des secrets de fabrication de l'IA Gemini de Google",
+    "contexte": "Pendant la période de Noël 2026, un pirate s'est introduit dans un environnement de test de Google, dérobant le code source de deux modèles de la famille Gemini.",
     "couvertures": [
       {
-        "source": "Numerama",
-        "type": "mainstream",
-        "angle": "Technique et cybersécurité",
+        "source": "RFI",
+        "type": "institutionnel",
+        "angle": "Impact industriel et souveraineté technique.",
         "ton": "factuel",
-        "url": "https://www.numerama.com/cyberguerre/2409759-piratage-chez-google-lentreprise-annonce-setre-fait-voler-du-code-de-gemini-4-carbon-son-modele-dia-le-plus-puissant.html",
-        "citation_cle": "Un attaquant est entré dans un environnement de test de Google en exploitant une faille liée à l'identifiant d'un employé.",
+        "url": "https://www.rfi.fr/fr/technologies/20261230-cyberattaques-des-secrets-de-l-ia-de-google-pirat%C3%A9s-l-ampleur-du-vol-encore-inconnue",
+        "citation_cle": "Même les géants de l'intelligence artificielle n'échappent donc pas aux piratages informatiques.",
         "groupe_media": {
-          "nom": "Humanoid",
-          "proprietaire": "Humanoid (indépendant)",
+          "nom": "France Médias Monde",
+          "proprietaire": "État français",
+          "type_proprietaire": "etat",
+          "orientation": "centre"
+        }
+      },
+      {
+        "source": "Futura Sciences",
+        "type": "mainstream",
+        "angle": "Risque existentiel et perte de contrôle de l'IA.",
+        "ton": "alarmiste",
+        "url": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-google-revele-piratage-visant-deux-modeles-gemini-dela-code-risque-ia-echappant-son-controle-jeu-140605/#xtor%3DRSS-8",
+        "citation_cle": "Au-delà du vol lui-même, cet incident soulève le risque d’une IA échappant à son contrôle.",
+        "groupe_media": {
+          "nom": "Futura",
+          "proprietaire": "Futura (indépendant)",
           "type_proprietaire": "independant",
           "orientation": "centre"
         }
       },
       {
-        "source": "Next",
-        "type": "investigation",
-        "angle": "Alerte et transparence",
+        "source": "Slate FR",
+        "type": "mainstream",
+        "angle": "Faille humaine et mode opératoire technique.",
         "ton": "neutre",
-        "url": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/",
-        "citation_cle": "Google a annoncé ce mardi avoir subi une intrusion dans un environnement de test cloud.",
+        "url": "https://www.slate.fr/tech-internet/google-vol-hckeur-pirate-modeles-gemini-inteligence-artificielle",
+        "citation_cle": "Un hacker a exploité une faille dans les identifiants d'un employé pour accéder à un environnement de test.",
         "groupe_media": {
-          "nom": "Next (ex-Next INpact)",
-          "proprietaire": "Équipe fondatrice",
-          "type_proprietaire": "independant",
-          "orientation": "centre"
-        }
-      },
-      {
-        "source": "The Register",
-        "type": "etranger",
-        "angle": "Judiciaire et sécuritaire",
-        "ton": "critique",
-        "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
-        "citation_cle": "The FBI is reportedly on the case.",
-        "groupe_media": {
-          "nom": "The Register",
-          "proprietaire": "Situation Publishing",
+          "nom": "Slate FR",
+          "proprietaire": "Slate.fr (indépendant)",
           "type_proprietaire": "independant",
           "orientation": "centre"
         }
       }
     ],
-    "analyse_coherence": "L'ensemble de la presse s'accorde sur la gravité de l'incident et sur la méthode employée (compromission d'identifiants). Cependant, on note une différence de focus : la presse française (Numerama, Next) insiste sur l'aspect technique et la protection des données clients, tandis que la presse anglo-saxonne (The Register, BBC) met davantage l'accent sur l'implication des autorités fédérales (FBI) et la dimension criminelle internationale. Google communique de manière très contrôlée, assurant que les données utilisateurs sont sauves, un point repris sans critique majeure par la plupart des sources, faute d'éléments contradictoires immédiats.",
+    "analyse_coherence": "La couverture médiatique de cet incident révèle une divergence d'interprétation sur la gravité du fait. Alors que RFI et Slate se concentrent sur les faits techniques (vol d'identifiants, secrets industriels), Futura Sciences adopte un angle beaucoup plus prospectif et inquiétant, liant ce vol à la sécurité globale de l'humanité face à une IA qui pourrait être 'libérée' de ses contraintes de sécurité par des tiers. BFM Business souligne l'aspect historique du vol, suggérant un tournant dans l'espionnage industriel. La cohérence réside dans le constat d'une vulnérabilité paradoxale : les entreprises qui créent les outils de sécurité les plus avancés restent vulnérables à de simples erreurs humaines (identifiants d'employés).",
     "biais_detectes": [
-      "Dépendance excessive au communiqué officiel de Google",
-      "Minimisation potentielle de l'impact à long terme du vol de code"
+      "Sensationnalisme sécuritaire (Futura Sciences)",
+      "Focus exclusif sur la perte économique (BFM Business)"
     ],
-    "ce_quil_faut_retenir": "Le vol de code source d'une IA souveraine n'est plus une hypothèse mais une réalité. La sécurité des 'coffres-forts' numériques des géants de la tech est remise en question."
+    "ce_quil_faut_retenir": "Le vol du code de Gemini prouve que la sécurité de l'IA ne dépend pas seulement de ses algorithmes, mais de la solidité des infrastructures humaines qui l'entourent. C'est un avertissement pour la protection des données citoyennes gérées par ces mêmes géants."
   },
   "dernier_decryptage_slug": null,
   "meta": {
-    "nb_articles_ia": 164,
-    "nb_topics_ia": 62,
+    "nb_articles_ia": 141,
+    "nb_topics_ia": 56,
     "modele": "gemini/gemini-3-flash-preview",
     "version_pipeline": "5.0.0"
   }

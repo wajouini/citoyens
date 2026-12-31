@@ -1,50 +1,55 @@
 {
   "sujet_du_jour": {
-    "titre": "Cyberattaque contre Google : le code source de Gemini 4 dérobé",
-    "rubrique": "tech",
-    "pourquoi_important": "Le vol du code source des modèles d'IA les plus avancés de Google pose un risque majeur de propriété intellectuelle et de sécurité pour l'infrastructure mondiale de l'IA.",
+    "titre": "Budgets 2027 : Le Conseil constitutionnel valide l'essentiel mais retoque la « taxe lapin »",
+    "rubrique": "economie",
+    "pourquoi_important": "Cette décision sécurise la trajectoire budgétaire de l'État pour l'année à venir tout en censurant une mesure symbolique de pénalisation des patients.",
     "faits": [
-      "Intrusion détectée les 24 et 25 décembre 2026 dans un environnement cloud de test isolé via l'identifiant compromis d'un employé.",
-      "L'attaquant a copié le code source des modèles Gemini 4 Hydrogen et Gemini 4 Carbon, ce dernier étant le plus puissant de la gamme.",
-      "Alphabet a officiellement déclaré l'incident comme « important » auprès de la SEC , tout en niant tout accès aux données clients ou d'entraînement.",
-      "Google affirme avoir bloqué l'accès et collabore avec les forces de l'ordre pour identifier l'auteur de l'intrusion."
+      "Le Conseil a validé le Projet de loi de finances (PLF) et le budget de la Sécurité sociale le 30 décembre 2026.",
+      "La « taxe lapin », qui prévoyait de sanctionner financièrement les rendez-vous médicaux non honorés, est intégralement censurée car jugée insuffisamment encadrée par le législateur.",
+      "Les mesures controversées sur le durcissement de la fiscalité des indemnités de licenciement et de rupture conventionnelle ont été jugées conformes.",
+      "Cette validation intervient après l'adoption définitive des textes par le Parlement le 18 décembre 2026."
     ],
-    "contexte": "Cette attaque survient alors que la course à la suprématie en IA générative est à son comble. Bien que Google minimise l'impact en affirmant que ces modèles étaient déjà « largement disponibles », le vol du code source permettrait à des concurrents ou des acteurs étatiques de rétro-ingénierer les secrets de fabrication de Gemini 4. L'incident souligne la vulnérabilité des infrastructures cloud, même chez les géants de la cybersécurité.",
+    "contexte": "Malgré les saisines de la gauche qui espérait un rejet plus large, les Sages ont sanctuarisé l'architecture financière du gouvernement pour 2027. La censure de la taxe lapin est un camouflet pour l'exécutif qui y voyait un levier pour libérer du temps médical. Ces décisions (n° 2026-918 DC et 2026-919 DC) ouvrent la voie à une promulgation immédiate avant le 1er janvier.",
     "sources": [
       {
-        "nom": "Alphabet Inc. (SEC)",
-        "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001652044/b2782fc9-ba6b-4171-a9a1-c5914fc0ba97.html",
+        "nom": "Sénat",
+        "url": "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
         "type": "institutionnel",
-        "groupe_media": null
-      },
-      {
-        "nom": "Next",
-        "url": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/",
-        "type": "investigation",
         "groupe_media": {
-          "nom": "Next (ex-Next INpact)",
-          "proprietaire": "Équipe fondatrice",
-          "type_proprietaire": "independant",
-          "orientation": "centre"
+          "nom": "Institutions françaises",
+          "proprietaire": "État français",
+          "type_proprietaire": "etat",
+          "orientation": "variable"
         }
       },
       {
-        "nom": "Numerama",
-        "url": "https://www.numerama.com/cyberguerre/2409759-piratage-chez-google-lentreprise-annonce-setre-fait-voler-du-code-de-gemini-4-carbon-son-modele-dia-le-plus-puissant.html",
+        "nom": "BFM Business",
+        "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/le-conseil-constitutionnel-valide-l-essentiel-des-budgets-de-l-etat-et-de-la-securite-sociale_AN-202612300467.html",
         "type": "mainstream",
         "groupe_media": {
-          "nom": "Humanoid",
-          "proprietaire": "Humanoid (indépendant)",
-          "type_proprietaire": "independant",
-          "orientation": "centre"
+          "nom": "CMA CGM",
+          "proprietaire": "Rodolphe Saadé",
+          "type_proprietaire": "milliardaire",
+          "orientation": "centre-droit"
         }
       },
       {
-        "nom": "franceinfo",
-        "url": "https://www.franceinfo.fr/internet/google/google-annonce-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia_8349113.html#xtor=RSS-3-[lestitres]",
+        "nom": "Libération",
+        "url": "https://www.liberation.fr/societe/sante/budget-de-la-secu-le-conseil-constitutionnel-valide-lessentiel-du-texte-mais-retoque-la-taxe-lapin-20261230_LT4LTC2RMBAL5NC6UQ43JQC3VQ/",
         "type": "mainstream",
         "groupe_media": {
-          "nom": "France Télévisions",
+          "nom": "Libération",
+          "proprietaire": "Fonds de dotation",
+          "type_proprietaire": "fondation",
+          "orientation": "centre-gauche"
+        }
+      },
+      {
+        "nom": "RFI",
+        "url": "https://www.rfi.fr/fr/france/20261230-france-le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027",
+        "type": "mainstream",
+        "groupe_media": {
+          "nom": "France Médias Monde",
           "proprietaire": "État français",
           "type_proprietaire": "etat",
           "orientation": "centre"
@@ -57,71 +62,80 @@
     {
       "titre": "Assassinat de Joseph Menconi à Cannes",
       "rubrique": "societe",
-      "resume": "Joseph « José » Menconi, figure historique du grand banditisme corse, a été abattu au volant de sa voiture en plein centre de Cannes. Un suspect a été rapidement interpellé grâce à la vidéosurveillance, tandis que le passager du véhicule a été blessé (France 24, Le Figaro, Sud-Ouest).",
+      "resume": "Joseph « José » Menconi, figure du grand banditisme corse, a été abattu en plein centre-ville de Cannes le 29 décembre. Un suspect a été interpellé et l'enquête, initialement ouverte pour assassinat, a été reprise par la JIRS de Marseille en raison de la dimension de criminalité organisée (Le Monde, France 24, Mediapart).",
       "sources": [
         {
-          "nom": "France 24 FR",
-          "url": "https://www.france24.com/fr/france/20261229-joseph-menconi-figure-du-grand-banditisme-corse-assassin%C3%A9-%C3%A0-cannes",
+          "nom": "Le Monde",
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/jose-menconi-figure-du-banditisme-et-roi-de-l-evasion-abattu-dans-le-centre-de-cannes-un-suspect-interpelle_6826483_3382.html",
           "type": "mainstream",
           "groupe_media": {
-            "nom": "France Médias Monde",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
           }
         },
         {
-          "nom": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/evasions-meurtre-d-un-legionnaire-braquages-joseph-menconi-la-fin-d-une-insondable-figure-du-grand-banditisme-corse-20261229",
-          "type": "mainstream",
-          "groupe_media": null
+          "nom": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/france/301226/joseph-menconi-figure-du-grand-banditisme-corse-assassine-cannes",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Mediapart",
+            "proprietaire": "Fonds pour une presse libre",
+            "type_proprietaire": "fondation",
+            "orientation": "gauche"
+          }
         },
         {
           "nom": "France 24 FR",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-r%C3%A9union-d-urgence-au-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-sur-cuba",
-          "type": "mainstream"
-        },
-        {
-          "nom": "Sud-Ouest",
-          "url": "https://www.sudouest.fr/international/arabie-saoudite-la-raffinerie-de-petrole-de-jazan-attaquee-32061496.php",
+          "url": "https://www.france24.com/fr/moyen-orient/20261231-donald-trump-envisage-nouvelle-salve-frappes-sur-iran-selon-plusieurs-medias-axios-reunion",
           "type": "mainstream"
         }
       ],
       "lien": null
     },
     {
-      "titre": "Cyberattaque massive contre le cadastre",
-      "rubrique": "tech",
-      "resume": "Une faille de sécurité majeure a permis le vol potentiel de 35 millions d'identifiants de propriétaires physiques. Le fisc alerte sur une recrudescence probable des tentatives d'escroquerie ciblées suite à cette fuite revendiquée par le groupe FrenchBreaches (20 Minutes, Le Figaro, franceinfo).",
-      "sources": [],
-      "lien": null
-    },
-    {
-      "titre": "Le président du BHV jugé pour travail dissimulé",
-      "rubrique": "economie",
-      "resume": "Deux jours après la fermeture du célèbre magasin, le parquet annonce que Karl-Stéphane Cottendin sera jugé en septembre 2027. Il est soupçonné d'avoir eu recours à des travailleurs non déclarés via des plateformes de 'jobbing' lors du déménagement de l'enseigne (L'Humanité, BFM Business).",
+      "titre": "Didier Lallement nommé expert à la commission des émeutes",
+      "rubrique": "politique",
+      "resume": "L'ancien préfet de police de Paris, dont la gestion des « gilets jaunes » fait l'objet d'informations judiciaires, siégera pour 3 ans à la commission de qualification des émeutes. Cette nomination suscite l'indignation de la gauche qui y voit une provocation au regard des accusations de violences d'État (L'Humanité, Le Monde, Libération).",
       "sources": [
         {
           "nom": "L'Humanité",
-          "url": "https://www.humanite.fr/societe/contrat-de-travail/le-president-du-bhv-juge-le-20-septembre-cette-fois-pour-travail-dissimule",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "L'Humanité",
-            "proprietaire": "Société des lecteurs et salariés",
-            "type_proprietaire": "cooperative",
-            "orientation": "gauche"
-          }
+          "url": "https://www.humanite.fr/culture-et-savoir/israel/jeremie-dans-la-boue-de-dror-burstein-une-fable-critique-disrael-aux-allures-de-recit-biblique",
+          "type": "mainstream"
         },
         {
-          "nom": "BFM Business",
-          "url": "https://www.bfmtv.com/economie/entreprises/le-president-du-bhv-sera-juge-pour-travail-dissimule-le-20-septembre_AD-202612290346.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "CMA CGM",
-            "proprietaire": "Rodolphe Saadé",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
+          "nom": "Le Monde",
+          "url": "https://www.lemonde.fr/planete/article/2026/12/31/en-2026-l-ocean-a-connu-des-temperatures-record-en-intensite-et-en-duree-le-stress-thermique-s-est-accumule-tout-au-long-de-l-annee_6826849_3244.html",
+          "type": "mainstream"
+        },
+        {
+          "nom": "Libération",
+          "url": "https://www.liberation.fr/economie/social/suspension-des-allocations-chomage-aux-fraudeurs-un-risque-de-mise-sous-pression-des-personnes-en-recherche-demploi-20261230_3DULTRARWBA2NABXDQV3LP4VXQ/",
+          "type": "mainstream"
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Feu vert pour le remboursement du Rasonque",
+      "rubrique": "science",
+      "resume": "La Haute Autorité de Santé (HAS) s'est prononcée en faveur du remboursement de ce traitement contre le cancer du pancréas. Bien que non curatif, le médicament permet de freiner la maladie et pourrait être disponible dès janvier 2027 (franceinfo, La Croix, L'Humanité).",
+      "sources": [
+        {
+          "nom": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html#xtor=RSS-3-[lestitres]",
+          "type": "mainstream"
+        },
+        {
+          "nom": "La Croix",
+          "url": "https://www.la-croix.com/a-vif/lisons-regardons-elisons-20261230",
+          "type": "mainstream"
+        },
+        {
+          "nom": "L'Humanité",
+          "url": "https://www.humanite.fr/culture-et-savoir/israel/jeremie-dans-la-boue-de-dror-burstein-une-fable-critique-disrael-aux-allures-de-recit-biblique",
+          "type": "mainstream"
         }
       ],
       "lien": null
@@ -129,59 +143,55 @@
   ],
   "monde": [
     {
-      "titre": "Congo : Grâce présidentielle pour deux opposants majeurs",
-      "pays": "Congo-Brazzaville",
-      "resume": "Jean-Marie Michel Mokoko et André Okombi Salissa, condamnés à 20 ans de prison après l'élection de 2016, ont été libérés après une grâce de Denis Sassou Nguesso. Cette décision est vue comme un geste d'apaisement politique (RFI, Le Monde, France 24).",
+      "titre": "Niger : Expulsion imminente de la minorité arabe Mahamid",
+      "pays": "Niger",
+      "resume": "Des dizaines de milliers de nomades Mahamid fuient le pays avant l'échéance du 31 décembre fixée par la junte. Les autorités les accusent de soutenir les groupes jihadistes, une mesure jugée illégale par les organisations de défense des droits humains (The Guardian, France 24).",
       "sources": [
         {
-          "nom": "RFI",
-          "url": "https://www.rfi.fr/fr/afrique/20261229-congo-brazzaville-les-opposants-jean-marie-michel-mokoko-et-andr%C3%A9-okombi-salissa-lib%C3%A9r%C3%A9s-de-prison",
-          "type": "mainstream",
+          "nom": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+          "type": "etranger",
           "groupe_media": {
-            "nom": "France Médias Monde",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
+            "nom": "Scott Trust",
+            "proprietaire": "Scott Trust Limited",
+            "type_proprietaire": "fondation",
+            "orientation": "centre-gauche"
           }
         },
         {
-          "nom": "Le Monde",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html",
-          "type": "mainstream"
-        },
-        {
-          "nom": "France 24 FR",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-r%C3%A9union-d-urgence-au-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-sur-cuba",
-          "type": "mainstream"
+          "nom": "France 24",
+          "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261230-les-mahamid-expuls%C3%A9s-fuient-le-niger-alors-que-les-fronti%C3%A8res-se-ferment-et-que-l-%C3%A9ch%C3%A9ance-approche",
+          "type": "mainstream",
+          "groupe_media": null
         }
       ],
       "lien": null
     },
     {
-      "titre": "Attaques croisées au Yémen",
-      "pays": "Yémen",
-      "resume": "Les Houthis revendiquent des frappes sur des sites énergétiques saoudiens, tandis que la coalition menée par Riyad intensifie ses raids sur le port de Mokha. Les bilans humains s'alourdissent dans la zone côtière de la mer Rouge (Al Jazeera, NYT World).",
+      "titre": "Trump bannit les voitures chinoises jusqu'en 2042",
+      "pays": "États-Unis",
+      "resume": "Le président américain a signé une législation interdisant l'importation et la vente de véhicules chinois pour des motifs de sécurité nationale et de protection de l'emploi. Le texte vise également les logiciels et composants liés à la Russie et à l'Iran (BBC, The Guardian).",
       "sources": [
         {
-          "nom": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+          "nom": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
           "type": "etranger",
           "groupe_media": {
-            "nom": "Al Jazeera Media Network",
-            "proprietaire": "État du Qatar",
+            "nom": "BBC",
+            "proprietaire": "État britannique",
             "type_proprietaire": "etat",
-            "orientation": "variable"
+            "orientation": "centre"
           }
         },
         {
-          "nom": "NYT World",
-          "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
+          "nom": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
           "type": "etranger",
           "groupe_media": {
-            "nom": "The New York Times Company",
-            "proprietaire": "Famille Ochs-Sulzberger",
-            "type_proprietaire": "famille",
-            "orientation": "centre"
+            "nom": "Scott Trust",
+            "proprietaire": "Scott Trust Limited",
+            "type_proprietaire": "fondation",
+            "orientation": "centre-gauche"
           }
         }
       ],
@@ -189,159 +199,187 @@
     }
   ],
   "regard_croise": {
-    "sujet": "Débat sur le déclassement et le déclin de la France",
-    "rubrique": "societe",
-    "contexte": "La France fait face à un sentiment croissant de relégation sociale, alimenté par la crise du logement et une perte d'influence perçue.",
+    "sujet": "Légalité des interventions militaires américaines sous l'administration Trump",
+    "rubrique": "international",
+    "contexte": "Donald Trump a justifié le bombardement du port de La Havane à Cuba en invoquant une menace de drones iraniens visant sa résidence de Mar-a-Lago.",
     "couvertures": [
       {
-        "source": "Le Monde",
-        "type": "mainstream",
-        "angle": "Le logement comme facteur principal du sentiment de relégation.",
-        "ton": "factuel",
-        "url": "https://www.lemonde.fr/societe/article/2026/12/30/la-france-a-l-heure-du-declassement-le-logement-pierre-angulaire-du-sentiment-de-relegation_6826485_3224.html",
-        "citation_cle": "Il n’a jamais été aussi compliqué d’accéder à la propriété en France.",
-        "auteur": "Service Société",
-        "proprietaire_contexte": "Xavier Niel / Daniel Kretinsky (milliardaires)",
-        "orientation_source": "centre-droit",
-        "groupe_media": {
-          "nom": "Groupe Le Monde",
-          "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-          "type_proprietaire": "milliardaire",
-          "orientation": "centre-droit"
-        }
+        "source": "Les Décodeurs (Le Monde)",
+        "type": "fact-check",
+        "angle": "Analyse juridique stricte des conditions de l'action militaire.",
+        "ton": "neutre",
+        "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/28/dans-quelles-conditions-les-etats-unis-ont-ils-le-droit-de-mener-une-action-militaire-contre-un-autre-pays_6826079_4355770.html",
+        "citation_cle": "La légalité d’une telle action militaire a aussitôt été questionnée. Que disent les textes ?",
+        "auteur": "Rédaction Les Décodeurs",
+        "proprietaire_contexte": "Xavier Niel / Daniel Kretinsky",
+        "orientation_source": "Centre-droit",
+        "groupe_media": null
       },
       {
-        "source": "Les Décodeurs",
-        "type": "fact-check",
-        "angle": "Historicisation de la notion de déclin français depuis la Révolution.",
-        "ton": "neutre",
-        "url": "https://www.lemonde.fr/politique/article/2026/12/28/la-france-a-l-heure-du-declassement-le-declin-francais-une-notion-aussi-vieille-que-la-revolution-francaise_6826065_823448.html",
-        "citation_cle": "Le sentiment d’un déclassement du pays des droits de l’homme est une notion aussi vieille que la Révolution française.",
-        "auteur": "Les Décodeurs",
-        "proprietaire_contexte": "Groupe Le Monde",
-        "orientation_source": "fact-checking",
+        "source": "RFI",
+        "type": "mainstream",
+        "angle": "Mise en perspective historique des justifications américaines (Irak, Iran).",
+        "ton": "critique",
+        "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-irak-iran-et-cuba-comment-les-%C3%A9tats-unis-ont-justifi%C3%A9-des-guerres-et-op%C3%A9rations-contest%C3%A9es",
+        "citation_cle": "Les accusations de Washington sont soumises à caution, car les États-Unis ont, par le passé, déjà justifié des guerres contestées.",
+        "auteur": "RFI",
+        "proprietaire_contexte": "État français",
+        "orientation_source": "Centre",
         "groupe_media": {
-          "nom": "Groupe Le Monde",
-          "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-          "type_proprietaire": "milliardaire",
-          "orientation": "centre-droit"
+          "nom": "France Médias Monde",
+          "proprietaire": "État français",
+          "type_proprietaire": "etat",
+          "orientation": "centre"
         }
       }
     ],
-    "analyse_coherence": "Le traitement du 'déclassement' par le groupe Le Monde illustre une tension éditoriale intéressante. D'un côté, le pôle investigation/société documente une réalité matérielle brutale : l'impossibilité croissante pour les classes moyennes et populaires d'accéder à la propriété, pierre angulaire de la stabilité sociale en France. De l'autre, le pôle 'Décodeurs' tend à relativiser ce sentiment en le présentant comme une constante historique, un trait culturel français presque immuable depuis 1789. Cette mise en perspective historique, bien que factuellement juste, peut être perçue comme une forme de neutralisation politique du malaise actuel : si le déclin est 'éternel', alors les politiques publiques actuelles ne sont pas plus responsables qu'auparavant. On note l'absence de sources de gauche (comme Mediapart ou L'Humanité) dans ce corpus spécifique, qui auraient probablement mis davantage l'accent sur la redistribution des richesses plutôt que sur la psychologie nationale.",
+    "analyse_coherence": "L'analyse des couvertures révèle une divergence profonde entre le traitement factuel-juridique et l'analyse géopolitique. Les Décodeurs (Le Monde) se concentrent sur le cadre légal formel, sans questionner la véracité des renseignements fournis par l'administration Trump. À l'inverse, RFI adopte une posture plus sceptique en rappelant les précédents historiques de manipulations de renseignements (comme en Irak en 2003). On observe ici un double standard fréquent : alors que les actions de puissances rivales (sont d'emblée qualifiées d'agressions, les interventions américaines sont analysées sous le prisme de leur 'justification' sécuritaire, même quand les preuves (drones iraniens à Cuba sont jugées 'soumises à caution'. Le silence des médias mainstream sur la violation flagrante de la souveraineté cubaine, préférant débattre de la 'menace' sur Mar-a-Lago, illustre un alignement sur le récit sécuritaire de Washington au détriment du droit international universel.",
     "biais_detectes": [
-      "Relativisme historique",
-      "Focus sur la propriété privée comme unique marqueur de statut"
+      "Biais de légitimation par la sécurité nationale",
+      "Omission du droit à la souveraineté des pays tiers",
+      "Dépendance aux sources de renseignement étatiques"
     ],
-    "ce_quil_faut_retenir": "Le déclassement est à la fois une réalité économique tangible (logement) et un récit politique récurrent utilisé pour mobiliser ou relativiser les crises."
+    "ce_quil_faut_retenir": "La légalité internationale d'une frappe préventive reste conditionnée à une menace imminente prouvée, cadre que les États-Unis peinent à respecter historiquement."
   },
   "regard_etranger": [
     {
-      "source": "France 24 EN",
-      "pays": "France/International",
-      "titre": "Comment le mouvement de la jeunesse française a déclenché des protestations à travers l'Europe",
-      "titre_original": "In pictures: How France's youth movement sparked protests across Europe",
-      "angle": "La jeunesse française est vue comme l'étincelle d'une mobilisation européenne contre le coût de la vie.",
-      "url": "https://www.france24.com/en/france/20261229-in-pictures-how-france-youth-movement-sparked-protests-across-europe",
+      "source": "The Guardian",
+      "pays": "Royaume-Uni",
+      "titre": "Gucci en pleine crise après les propos de son patron sur ses clients",
+      "titre_original": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+      "angle": "Le média britannique souligne l'impact boursier désastreux pour le groupe français Kering après la fuite d'une vidéo interne.",
+      "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
       "groupe_media": {
-        "nom": "France Médias Monde",
-        "proprietaire": "État français",
-        "type_proprietaire": "etat",
-        "orientation": "centre"
+        "nom": "Scott Trust",
+        "proprietaire": "Scott Trust Limited",
+        "type_proprietaire": "fondation",
+        "orientation": "centre-gauche"
       }
     },
     {
-      "source": "RFI",
-      "pays": "Canada/Cuba",
-      "titre": "Le Canada, victime collatérale des frappes américaines sur Cuba",
-      "angle": "Ottawa est pris en étau entre ses intérêts économiques à Cuba et ses négociations douanières avec Washington.",
-      "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-pourquoi-le-canada-est-l-autre-victime-des-frappes-am%C3%A9ricaines-sur-cuba",
+      "source": "BBC News",
+      "pays": "Royaume-Uni",
+      "titre": "Dune sort en Chine malgré la polémique Dalai Lama",
+      "titre_original": "New Dune film to be released in China despite cancellation of premiere",
+      "angle": "La BBC met en lumière les tensions culturelles entre la production cinématographique occidentale et la censure chinoise.",
+      "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo",
       "groupe_media": {
-        "nom": "France Médias Monde",
-        "proprietaire": "État français",
+        "nom": "BBC",
+        "proprietaire": "État britannique",
         "type_proprietaire": "etat",
         "orientation": "centre"
       }
     }
   ],
   "chiffre_du_jour": {
-    "valeur": "5 735",
-    "contexte": "Nombre de migrants décédés en tentant de rejoindre l'Espagne en 2026, soit une mort toutes les 90 minutes.",
-    "source": "Caminando Fronteras / L'Humanité",
-    "source_url": "https://www.humanite.fr/monde/droits-humains/un-deces-toutes-les-heures-et-demie-5-735-migrants-sont-morts-en-tentant-de-rejoindre-lespagne-en-2026"
+    "valeur": "20 175",
+    "contexte": "Nombre de civils ukrainiens tués ou blessés en 2026, soit une hausse de 63% par rapport à 2025 selon l'ONU.",
+    "source": "BFM TV / ONU",
+    "source_url": "https://www.bfmtv.com"
   },
   "a_surveiller": [
     {
       "date": "2027-01-01",
-      "evenement": "Entrée en vigueur du thermostat obligatoire dans les logements neufs et hausse du prix du gaz.",
+      "evenement": "Entrée en vigueur des budgets 2027 de l'État et de la Sécurité sociale",
       "type": "echeance_economique",
-      "lien": "https://www.franceinfo.fr/economie/pouvoir-achat/thermostat-obligatoire-dans-les-logements-neufs-hausse-du-prix-du-gaz-revalorisation-des-pensions-de-retraite-ce-qui-change-en-janvier_8338436.html"
+      "lien": null
     },
     {
-      "date": "2027-01-04",
-      "evenement": "Réunion des grévistes d'OVHcloud à Gravelines pour décider de la suite du mouvement.",
-      "type": "manifestation",
-      "lien": "https://next.ink/275993/au-20e-jour-de-greve-chez-ovh-de-maigres-avancees-et-des-discussions-au-point-mort/"
-    },
-    {
-      "date": "2027-01-29",
-      "evenement": "Délibéré du procès de Keziah Nuissier, militant anti-chlordécone.",
-      "type": "audition",
-      "lien": "https://pressejudiciaire.fr/evenement/13h30-proces-du-militant-anti-chlordecone-keziah-nuissier-pour-violences-tribunal-correctionnel-paris/"
+      "date": "2027-01-01",
+      "evenement": "Prise de fonction de Didier Lallement à la commission de qualification des émeutes",
+      "type": "autre",
+      "lien": null
     }
   ],
   "signal_faible": [
     {
-      "titre": "Grève chez OVH : le conflit s'enlise à Gravelines",
-      "rubrique": "economie",
-      "resume": "Au 20e jour de grève, les techniciens du datacenter de Gravelines réclament toujours 200€ d'augmentation et de meilleurs recrutements. La direction a rompu les négociations le 24 décembre.",
+      "titre": "Féminicides : l'indifférence de l'exécutif pointée du doigt",
+      "rubrique": "societe",
+      "resume": "L'année 2026 se termine avec un bilan alarmant. L'enquête de Mediapart sur le meurtre de Christine Hamel révèle des défaillances judiciaires majeures (non-respect de contrôle judiciaire) ignorées par le discours officiel.",
       "sources": [
         {
-          "nom": "Next",
-          "url": "https://next.ink/275993/au-20e-jour-de-greve-chez-ovh-de-maigres-avancees-et-des-discussions-au-point-mort/",
+          "nom": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/france/301226/feminicides-l-indifference-mortifere-de-la-macronie",
           "type": "investigation"
         }
       ],
-      "pourquoi_signal": "Sujet quasi absent des médias mainstream malgré les risques sur la souveraineté numérique et la maintenance des infrastructures cloud françaises."
+      "pourquoi_signal": "Le sujet est traité comme un fait divers isolé par les médias dominants, alors qu'il révèle une faillite structurelle de la 'Grande Cause' du quinquennat."
+    },
+    {
+      "titre": "Crise ostréicole majeure dans l'étang de Thau",
+      "rubrique": "economie",
+      "resume": "Une prolifération massive de la microalgue toxique Alexandrium a entraîné l'interdiction totale de vente des huîtres. Les mesures ont atteint 972 000 cellules/L, bien au-delà des seuils d'alerte.",
+      "sources": [
+        {
+          "nom": "Reporterre",
+          "url": "https://reporterre.net/Une-crise-d-une-rare-violence-les-huitres-de-l-Etang-de-Thau-interdites-a-la-recolte-et-a",
+          "type": "investigation"
+        }
+      ],
+      "pourquoi_signal": "Cette crise environnementale illustre la dégradation accélérée de la qualité de l'eau, un sujet souvent relégué derrière les enjeux purement commerciaux des fêtes."
     }
   ],
   "alerte_editoriale": [
     {
-      "titre": "Soupçons de délit d'initié sur Polymarket avant les frappes sur Cuba",
-      "rubrique": "international",
-      "resume": "61 comptes créés juste avant l'attaque ont misé 17 000 $ sur une frappe américaine contre Cuba, empochant des gains massifs après l'annonce de Donald Trump.",
+      "titre": "Indemnisation historique pour les victimes des essais nucléaires",
+      "rubrique": "societe",
+      "resume": "Le Conseil constitutionnel a validé la présomption irréfragable d'exposition pour les victimes des essais au Sahara et en Polynésie, malgré l'opposition du gouvernement.",
       "axes_concernes": [
-        "imperialisme",
-        "justice_sociale"
+        "droit_international",
+        "justice_sociale",
+        "colonialisme"
       ],
-      "analyse": "Ce cas pose une question démocratique majeure : la financiarisation des décisions militaires. Si des acteurs peuvent parier sur des frappes de missiles, cela crée une incitation financière à la guerre et au vol d'informations de sécurité nationale. C'est l'aboutissement dangereux d'un capitalisme de prédiction sans cadre éthique.",
+      "analyse": "Cette décision est une victoire majeure pour la justice décoloniale. En validant la présomption irréfragable, les Sages reconnaissent enfin la responsabilité structurelle de l'État français dans les conséquences sanitaires de sa puissance nucléaire, mettant fin à des décennies de parcours du combattant pour les victimes polynésiennes et algériennes.",
       "sources": [
         {
-          "nom": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
-          "type": "etranger"
+          "nom": "franceinfo",
+          "url": "https://www.franceinfo.fr/societe/armee-securite-defense/nucleaire-militaire/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_8350448.html",
+          "type": "mainstream"
         },
         {
-          "nom": "Next",
-          "url": "https://next.ink/275938/attaque-de-cuba-par-les-etats-unis-des-soupcons-de-paris-dinities-sur-polymarket/",
-          "type": "investigation"
+          "nom": "BFM TV",
+          "url": "https://www.bfmtv.com/societe/indemnisation-des-victimes-des-essais-nucleaires-francais-l-essentiel-de-la-loi-valide-par-le-conseil-constitutionnel_AD-202612300545.html",
+          "type": "mainstream"
+        }
+      ]
+    },
+    {
+      "titre": "Blocus financier de la Somalie par les États-Unis",
+      "rubrique": "international",
+      "resume": "Donald Trump a signé un décret interdisant les transferts d'argent vers la Somalie, officiellement pour lutter contre le terrorisme d'Al-Shabaab.",
+      "axes_concernes": [
+        "justice_sociale",
+        "droit_international"
+      ],
+      "analyse": "Cette mesure s'apparente à une punition collective. En bloquant les transferts de la diaspora, vitaux pour l'économie somalienne, Washington risque de provoquer une catastrophe humanitaire majeure. C'est une application brutale du double standard où la 'sécurité' américaine justifie l'asphyxie financière de populations civiles entières.",
+      "sources": [
+        {
+          "nom": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/donald-trump-signe-un-decret-interdisant-les-transferts-d-argent-des-etats-unis-vers-la-somalie-20261231",
+          "type": "mainstream"
+        },
+        {
+          "nom": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-donald-trump-veut-interdire-les-transferts-d-argent-vers-la-somalie",
+          "type": "mainstream"
         }
       ]
     }
   ],
-  "date": "2026-12-30",
-  "genere_a": "2026-12-30T05:34:21.495Z",
+  "date": "2026-12-31",
+  "genere_a": "2026-12-31T05:34:20.932Z",
   "meta": {
-    "nb_articles_analyses": 603,
-    "nb_topics": 187,
+    "nb_articles_analyses": 593,
+    "nb_topics": 181,
     "nb_topics_selectionnes": 16,
-    "nb_articles_dans_selection": 43,
-    "sources_francaises": 430,
-    "sources_etrangeres": 173,
+    "nb_articles_dans_selection": 40,
+    "sources_francaises": 422,
+    "sources_etrangeres": 171,
     "rubriques_couvertes": [
-      "tech",
-      "societe",
       "economie",
+      "societe",
+      "politique",
+      "science",
       "international"
     ],
     "modele": "openai/gpt-5.2+web-search (rédaction: gemini/gemini-3-flash-preview)",
