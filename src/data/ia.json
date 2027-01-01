@@ -1,27 +1,53 @@
 {
-  "date": "2026-12-31",
-  "genere_a": "2026-12-31T05:34:43.799Z",
+  "date": "2027-01-01",
+  "genere_a": "2027-01-01T05:34:22.660Z",
   "faits_ia": [
     {
-      "titre": "Vol historique de secrets industriels : les modèles Gemini de Google piratés",
+      "titre": "SpaceX et Tesla accusés d'avoir pillé l'IA Claude pour entraîner Grok",
       "sous_section": "societe",
-      "resume": "Google a révélé avoir été victime d'une cyberattaque majeure durant les fêtes de Noël, ciblant ses modèles d'IA les plus avancés, notamment Gemini. Un pirate a exploité les identifiants d'un employé pour s'introduire dans un environnement de test et extraire le code source de deux modèles confidentiels (RFI, Slate FR). L'ampleur exacte du vol reste à déterminer, mais l'incident est qualifié de potentiellement historique pour le secteur (BFM Business).",
-      "pourquoi_ca_compte": "Au-delà du préjudice économique, cet incident pose la question de la sécurité des modèles d'IA 'souverains' : une fuite de code pourrait permettre à des acteurs malveillants de contourner les garde-fous éthiques ou de faire 'échapper' une IA au contrôle de ses créateurs (Futura Sciences).",
+      "resume": "Des ingénieurs de SpaceX auraient utilisé clandestinement les réponses de Claude pendant plus d'un an pour améliorer Grok, l'IA d'Elon Musk. Suite à ces révélations, SpaceX et Tesla ont brutalement coupé l'accès à Claude pour leurs employés.",
+      "pourquoi_ca_compte": "Ce cas illustre le 'vol de modèle' entre géants de la tech, posant des questions cruciales sur la propriété intellectuelle des données générées par IA et l'éthique de la concurrence.",
       "sources": [
         {
-          "nom": "RFI",
-          "url": "https://www.rfi.fr/fr/technologies/20261230-cyberattaques-des-secrets-de-l-ia-de-google-pirat%C3%A9s-l-ampleur-du-vol-encore-inconnue",
+          "nom": "Numerama",
+          "url": "https://www.numerama.com/tech/2410987-des-demi-verites-et-de-purs-mensonges-elon-musk-sen-prend-au-new-york-times-qui-accuse-spacex-davoir-copie-claude.html",
           "type": "mainstream",
           "groupe_media": {
-            "nom": "France Médias Monde",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
+            "nom": "Humanoid",
+            "proprietaire": "Humanoid (indépendant)",
+            "type_proprietaire": "independant",
             "orientation": "centre"
           }
         },
         {
+          "nom": "Next",
+          "url": "https://next.ink/276350/grok-aurait-beaucoup-appris-de-claude-a-linsu-danthropic/",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": "https://next.ink/276350/grok-aurait-beaucoup-appris-de-claude-a-linsu-danthropic/"
+    },
+    {
+      "titre": "Feu vert pour Starcloud : 88 000 centres de données IA en orbite",
+      "sous_section": "annonces",
+      "resume": "Le régulateur américain (FCC) a autorisé Starcloud à déployer une constellation massive de 88 000 satellites dédiés au calcul IA spatial. Ce projet vise à délocaliser les infrastructures énergivores hors de la surface terrestre.",
+      "pourquoi_ca_compte": "Cette décision marque une escalade dans la pollution orbitale et pose la question de la souveraineté des données circulant hors de toute juridiction terrestre nationale.",
+      "sources": [
+        {
+          "nom": "La Croix",
+          "url": "https://www.la-croix.com/economie/apres-spacex-starcloud-egalement-autorise-a-lancer-des-centres-de-donnees-dans-l-espace-20261231",
+          "type": "mainstream",
+          "groupe_media": null
+        },
+        {
           "nom": "BFM Business",
-          "url": "https://www.bfmtv.com/economie/replay-emissions/le-18h-eco/video-google-un-pirate-derobe-les-secrets-de-son-ia_VN-202612300436.html",
+          "url": "https://www.bfmtv.com/economie/entreprises/elle-veut-envoyer-88-000-satellites-dans-l-espace-after-space-x-l-entreprise-starcloud-est-autorisee-a-lancer-des-centres-de-donnees-pour-l-ia-en-orbite_AD-202612310430.html",
           "type": "mainstream",
           "groupe_media": {
             "nom": "CMA CGM",
@@ -29,41 +55,19 @@
             "type_proprietaire": "milliardaire",
             "orientation": "centre-droit"
           }
-        },
-        {
-          "nom": "Futura Sciences",
-          "url": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-google-revele-piratage-visant-deux-modeles-gemini-dela-code-risque-ia-echappant-son-controle-jeu-140605/#xtor%3DRSS-8",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Futura",
-            "proprietaire": "Futura (indépendant)",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "Slate FR",
-          "url": "https://www.slate.fr/tech-internet/google-vol-hckeur-pirate-modeles-gemini-inteligence-artificielle",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Slate FR",
-            "proprietaire": "Slate.fr (indépendant)",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
         }
       ],
-      "lien": null
+      "lien": "https://www.bfmtv.com/economie/entreprises/elle-veut-envoyer-88-000-satellites-dans-l-espace-after-space-x-l-entreprise-starcloud-est-autorisee-a-lancer-des-centres-de-donnees-pour-l-ia-en-orbite_AD-202612310430.html"
     },
     {
-      "titre": "SpaceX dévoile LunarLink, le réseau internet pour la conquête lunaire",
-      "sous_section": "annonces",
-      "resume": "SpaceX a déposé une demande auprès du régulateur américain pour déployer LunarLink, une constellation de 605 satellites orbitant autour de la Lune (Numerama). Ce projet vise à assurer des communications haut débit constantes entre la Terre et la surface lunaire, calquant le modèle Starlink pour soutenir les futures bases habitées (Next).",
-      "pourquoi_ca_compte": "Ce projet écrase technologiquement les initiatives publiques, comme le programme européen Moonlight limité à 5 satellites, plaçant une entreprise privée en position de monopole sur l'infrastructure de communication de la future économie lunaire.",
+      "titre": "Anthropic visé par une tentative de piratage d'envergure",
+      "sous_section": "business",
+      "resume": "Après Mistral et Google, Anthropic a été la cible d'une intrusion visant à dérober ses secrets industriels. Cette série d'attaques souligne la valeur stratégique et militaire croissante des poids lourds de l'IA générative.",
+      "pourquoi_ca_compte": "La sécurité des modèles d'IA devient un enjeu de sécurité nationale ; une fuite de 'poids' de modèles pourrait permettre à des acteurs malveillants de contourner les barrières de sécurité.",
       "sources": [
         {
           "nom": "Next",
-          "url": "https://next.ink/276189/spacex-veut-lancer-un-reseau-de-satellites-pour-les-communications-lunaires-lunarlink/",
+          "url": "https://next.ink/brief-article/apres-mistral-et-google-anthropic-dans-le-viseur-des-pirates/",
           "type": "investigation",
           "groupe_media": {
             "nom": "Next (ex-Next INpact)",
@@ -71,56 +75,85 @@
             "type_proprietaire": "independant",
             "orientation": "centre"
           }
-        },
+        }
+      ],
+      "lien": "https://next.ink/brief-article/apres-mistral-et-google-anthropic-dans-le-viseur-des-pirates/"
+    },
+    {
+      "titre": "Corée du Sud : droit de raccrocher face aux agents conversationnels IA",
+      "sous_section": "regulation",
+      "resume": "Une nouvelle réglementation en Corée du Sud impose aux IA de s'identifier lors d'appels aux centres de services. Les employés humains obtiennent le droit de couper court à la conversation si l'IA devient répétitive ou déplacée.",
+      "pourquoi_ca_compte": "C'est une avancée majeure pour le droit du travail, protégeant la santé mentale des salariés face au harcèlement automatisé et aux interactions déshumanisées.",
+      "sources": [
         {
-          "nom": "Numerama",
-          "url": "https://www.numerama.com/tech/2410199-605-satellites-pour-connecter-la-lune-spacex-devoile-lunarlink-un-starlink-lunaire-qui-ecrase-le-projet-europeen-et-ses-5-satellites.html",
-          "type": "mainstream",
+          "nom": "Next",
+          "url": "https://next.ink/276406/en-coree-les-employes-des-centres-dappel-pourront-raccrocher-au-nez-des-agents-ia/",
+          "type": "investigation",
           "groupe_media": {
-            "nom": "Humanoid",
-            "proprietaire": "Humanoid (indépendant)",
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
             "type_proprietaire": "independant",
             "orientation": "centre"
           }
         }
       ],
-      "lien": null
+      "lien": "https://next.ink/276406/en-coree-les-employes-des-centres-dappel-pourront-raccrocher-au-nez-des-agents-ia/"
     },
     {
-      "titre": "Tesla FSD en Europe : feu vert réglementaire mais blocages nationaux",
-      "sous_section": "regulation",
-      "resume": "Bien que l'Union Européenne doive valider le système de conduite autonome 'Full Self-Driving' (FSD) de Tesla d'ici fin janvier 2027, plusieurs pays freinent son déploiement. L'Autriche a déjà annoncé maintenir l'interdiction sur ses routes malgré le vote européen (Numerama), tandis que la France, bien qu'ayant voté 'oui', refuse pour l'instant d'activer la fonctionnalité pour des raisons de sécurité publique.",
-      "pourquoi_ca_compte": "Cela illustre la tension entre la standardisation technologique européenne et la souveraineté des États en matière de sécurité routière et de responsabilité juridique en cas d'accident lié à l'IA.",
+      "titre": "Déclin massif des 'artistes' IA sur Spotify",
+      "sous_section": "societe",
+      "resume": "En six mois, les créations musicales générées par IA ont perdu des millions d'auditeurs. Spotify a également ajusté ses algorithmes pour réduire la visibilité de ces contenus souvent jugés génériques par les utilisateurs.",
+      "pourquoi_ca_compte": "Ce recul suggère une lassitude du public face au contenu synthétique et offre un répit aux créateurs humains dont les revenus étaient dilués par cette production de masse.",
       "sources": [
         {
-          "nom": "Numerama",
-          "url": "https://www.numerama.com/vroom/2410349-lautriche-a-vote-pour-le-tesla-fsd-en-europe-mais-linterdit-quand-meme-sur-ses-routes.html",
-          "type": "mainstream",
+          "nom": "Next",
+          "url": "https://next.ink/276471/sur-spotify-les-artistes-ia-ont-perdu-des-millions-dauditeurs/",
+          "type": "investigation",
           "groupe_media": {
-            "nom": "Humanoid",
-            "proprietaire": "Humanoid (indépendant)",
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
             "type_proprietaire": "independant",
             "orientation": "centre"
           }
-        },
+        }
+      ],
+      "lien": "https://next.ink/276471/sur-spotify-les-artistes-ia-ont-perdu-des-millions-dauditeurs/"
+    },
+    {
+      "titre": "Alerte sur les peluches connectées à l'IA pour enfants",
+      "sous_section": "societe",
+      "resume": "Un collectif de chercheurs met en garde contre les nouveaux jouets dopés à l'IA. Ces compagnons, capables de dialoguer de manière fluide, pourraient altérer le développement cognitif et la socialisation des tout-petits.",
+      "pourquoi_ca_compte": "L'impact psychologique à long terme de l'attachement émotionnel à une machine chez l'enfant reste inconnu, posant un défi éthique majeur pour les régulateurs.",
+      "sources": [
         {
-          "nom": "Numerama (2)",
-          "url": "https://www.numerama.com/vroom/2272643-voici-tous-les-pays-ou-est-disponible-le-tesla-fsd-toujours-pas-en-france.html",
+          "nom": "Reporterre",
+          "url": "https://reporterre.net/Des-peluches-dopees-a-l-IA-pour-les-tout-petits-Une-idee-tres-dangereuse-met-en-garde-un",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Reporterre",
+            "proprietaire": "Association La Pile",
+            "type_proprietaire": "independant",
+            "orientation": "gauche"
+          }
+        }
+      ],
+      "lien": "https://reporterre.net/Des-peluches-dopees-a-l-IA-pour-les-tout-petits-Une-idee-tres-dangereuse-met-en-garde-un"
+    },
+    {
+      "titre": "Snapchat bride ses fonctionnalités pour les mineurs américains",
+      "sous_section": "regulation",
+      "resume": "Sous la pression judiciaire, Snap a accepté de modifier son application pour les adolescents aux États-Unis. Les messages seront moins éphémères et un système de 'couvre-feu' numérique sera instauré.",
+      "pourquoi_ca_compte": "C'est une victoire pour la sécurité en ligne des mineurs, créant un précédent qui pourrait forcer d'autres plateformes à abandonner leurs designs addictifs.",
+      "sources": [
+        {
+          "nom": "La Croix",
+          "url": "https://www.la-croix.com/societe/reseaux-sociaux-des-etats-unis-a-la-grece-la-protection-des-mineurs-s-intensifie-20261231",
           "type": "mainstream",
           "groupe_media": null
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Science : l'IA générative pollue la recherche avec des citations fictives",
-      "sous_section": "recherche",
-      "resume": "Une étude massive portant sur 5,5 millions d'articles scientifiques publiés en 2025 révèle une explosion des 'citations hallucinées' (Next). L'usage non supervisé de l'IA générative par les chercheurs conduit à l'invention de sources et de travaux qui n'ont jamais existé, sapant la base même de la méthode scientifique.",
-      "pourquoi_ca_compte": "Si la littérature scientifique devient un écho de données fausses générées par IA, c'est l'intégrité de la connaissance humaine et la fiabilité des futures découvertes qui sont menacées.",
-      "sources": [
+        },
         {
           "nom": "Next",
-          "url": "https://next.ink/276084/avec-lia-generative-une-litterature-scientifique-envahie-par-les-citations-hallucinees/",
+          "url": "https://next.ink/276308/aux-etats-unis-snap-va-revoir-en-profondeur-snapchat-pour-echapper-aux-proces/",
           "type": "investigation",
           "groupe_media": {
             "nom": "Next (ex-Next INpact)",
@@ -130,17 +163,17 @@
           }
         }
       ],
-      "lien": null
+      "lien": "https://next.ink/276308/aux-etats-unis-snap-va-revoir-en-profondeur-snapchat-pour-echapper-aux-proces/"
     },
     {
-      "titre": "Régulation DMA : Firefox gagne 8 millions d'utilisateurs en Europe",
+      "titre": "Les États-Unis bannissent les paris sur la mort et la guerre",
       "sous_section": "regulation",
-      "resume": "Grâce à l'application du Digital Markets Act (DMA) qui impose le choix du navigateur sur smartphone, Mozilla revendique une hausse de 8 millions d'utilisateurs pour Firefox (Next). L'organisation mise également sur une approche respectueuse de la vie privée face au rejet croissant des IA imposées de force dans les outils concurrents.",
-      "pourquoi_ca_compte": "C'est une preuve concrète que la régulation européenne peut briser les monopoles technologiques et redonner du pouvoir de choix aux citoyens.",
+      "resume": "Une nouvelle loi interdit aux marchés prédictifs américains de proposer des paris sur des événements tragiques comme le terrorisme ou le décès de personnalités. Des plateformes comme Kalshi s'adaptent déjà.",
+      "pourquoi_ca_compte": "Cette mesure vise à empêcher la marchandisation de la violence et à éviter que des intérêts financiers ne bénéficient de la déstabilisation géopolitique.",
       "sources": [
         {
           "nom": "Next",
-          "url": "https://next.ink/276213/firefox-a-gagne-plus-de-8-millions-dutilisateurs-grace-au-dma/",
+          "url": "https://next.ink/276487/les-etats-unis-interdisent-les-paris-sur-la-guerre-et-la-mort/",
           "type": "investigation",
           "groupe_media": {
             "nom": "Next (ex-Next INpact)",
@@ -150,195 +183,98 @@
           }
         }
       ],
-      "lien": null
+      "lien": "https://next.ink/276487/les-etats-unis-interdisent-les-paris-sur-la-guerre-et-la-mort/"
     },
     {
-      "titre": "Microsoft automatise le développement logiciel via des agents IA",
-      "sous_section": "annonces",
-      "resume": "Microsoft a révélé que l'essentiel du code de la nouvelle interface de l'application Photos sous Windows 11 a été rédigé par des agents IA (Next). Les développeurs humains se sont concentrés sur la création d'outils de contrôle et de supervision plutôt que sur l'écriture manuelle du code.",
-      "pourquoi_ca_compte": "Cette transition marque un tournant dans l'économie du travail numérique : le métier de développeur glisse de la production de code vers l'orchestration de systèmes autonomes.",
-      "sources": [
-        {
-          "nom": "Next",
-          "url": "https://next.ink/276049/microsoft-raconte-comment-les-agents-ia-ont-reecrit-linterface-de-photos/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Cyberattaques en série : le service Antai rouvre sous haute tension",
+      "titre": "Piratage massif de Parcoursup et de l'ANTS",
       "sous_section": "societe",
-      "resume": "Après une suspension due à une cyberattaque le 24 décembre, le site de télépaiement des amendes est de nouveau accessible (20 Minutes, La Croix). Bien que le ministère de l'Intérieur assure qu'aucune donnée n'a été compromise, l'incident s'inscrit dans une vague de défaçages et d'attaques ciblant les services publics français en cette fin d'année (Next, Sud-Ouest).",
-      "pourquoi_ca_compte": "La répétition de ces attaques fragilise la confiance des citoyens dans la dématérialisation des services de l'État et pose la question de la résilience numérique du pays.",
+      "resume": "En cette fin d'année, les plateformes administratives françaises Parcoursup et l'ANTS ont subi des fuites de données majeures. Plus de 300 Mo de données sensibles ont été publiés en ligne par des cyberattaquants.",
+      "pourquoi_ca_compte": "La vulnérabilité des infrastructures d'État expose des millions de citoyens au vol d'identité, soulignant l'urgence d'un renforcement de la cybersécurité publique.",
+      "sources": [
+        {
+          "nom": "Next",
+          "url": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/",
+          "type": "investigation",
+          "groupe_media": {
+            "nom": "Next (ex-Next INpact)",
+            "proprietaire": "Équipe fondatrice",
+            "type_proprietaire": "independant",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/"
+    },
+    {
+      "titre": "Trump signe l'interdiction des véhicules chinois pour 15 ans",
+      "sous_section": "business",
+      "resume": "Le président américain a ratifié une loi interdisant la vente de véhicules chinois aux USA jusqu'en 2042. Cette décision fait suite à l'affaire Nvidia et vise à protéger l'industrie nationale des technologies de transport autonomes.",
+      "pourquoi_ca_compte": "Cette rupture technologique mondiale va accélérer la fragmentation de l'IA embarquée et des standards de mobilité entre l'Occident et l'Asie.",
       "sources": [
         {
           "nom": "20 Minutes",
-          "url": "https://www.20minutes.fr/societe/4272789-20261230-cyberattaque-pourrez-echapper-service-paiement-ligne-amendes-antai-rouvert",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4272969-20261231-etats-unis-trump-signe-loi-interdisant-vente-voitures-chinoises-pendant-15-ans",
           "type": "mainstream",
           "groupe_media": null
         },
         {
-          "nom": "La Croix",
-          "url": "https://www.la-croix.com/economie/le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-apres-une-cyberattaque-20261230",
-          "type": "mainstream",
-          "groupe_media": null
-        },
-        {
-          "nom": "Next",
-          "url": "https://next.ink/brief-article/flock-assemblee-defacee/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "Sud-Ouest",
-          "url": "https://www.sudouest.fr/economie/cybersecurite/suspicion-de-cyberattaque-du-systeme-de-telepaiement-des-amendes-le-service-antai-a-rouvert-32065135.php",
-          "type": "mainstream",
-          "groupe_media": null
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Le patron de l'IA chez Meta prône l'altruisme efficace face à la 'stupidité humaine'",
-      "sous_section": "societe",
-      "resume": "Le directeur du Superintelligence Labs de Meta a suscité la polémique en affirmant que l'IA sera inévitablement plus douée que les humains pour générer de la richesse, qualifiant ces derniers de 'stupides' par comparaison (Next). Il se range derrière la philosophie de l'altruisme efficace pour guider le développement de la superintelligence.",
-      "pourquoi_ca_compte": "Cette vision déterministe et technocratique révèle l'idéologie des dirigeants qui façonnent les outils d'IA de demain, où l'optimisation économique prime sur les valeurs humaines traditionnelles.",
-      "sources": [
-        {
-          "nom": "Next",
-          "url": "https://next.ink/276200/les-altruistes-efficaces-ont-raison-sur-presque-tout-avance-le-patron-de-lia-de-meta/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Justice : arrestation des chefs présumés du groupe de pirates ShinyHunters",
-      "sous_section": "regulation",
-      "resume": "Une opération internationale a conduit à l'inculpation aux États-Unis de deux Français soupçonnés de diriger ShinyHunters (Next). Ce groupe, actif depuis 2019, est responsable de nombreux vols de données massifs à travers le monde.",
-      "pourquoi_ca_compte": "C'est une victoire rare contre le cybercrime organisé 'made in France', rappelant que l'anonymat sur le web n'est pas absolu face à la coopération judiciaire internationale.",
-      "sources": [
-        {
-          "nom": "Next",
-          "url": "https://next.ink/275658/une-serie-darrestations-decime-les-chefs-presumes-du-groupe-de-pirates-shinyhunters/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Cyber-risques 2027 : l'IA abaisse drastiquement le coût des attaques",
-      "sous_section": "societe",
-      "resume": "Les experts alertent sur une multiplication des cyberattaques pour l'année 2027, portée par des IA spécialisées qui automatisent la détection de failles (franceinfo). Le coût d'une offensive a chuté, rendant les piratages accessibles à des acteurs moins sophistiqués (BFM Business).",
-      "pourquoi_ca_compte": "Cette démocratisation de la malveillance numérique impose une mise à jour urgente des systèmes de défense, tant pour les entreprises que pour les particuliers dont les données personnelles sont de plus en plus exposées.",
-      "sources": [
-        {
-          "nom": "franceinfo",
-          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cost-d-une-attaque-a-drastiquement-diminue-pourquoi-les-cyberattaques-se-multiplient-en-cette-fin-d-annee_8348294.html#xtor=RSS-3-[lestitres]",
+          "nom": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html",
           "type": "mainstream",
           "groupe_media": {
-            "nom": "France Télévisions",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "BFM Business",
-          "url": "https://www.bfmtv.com/economie/replay-emissions/le-18h-eco/video-cybersecurite-un-enjeu-majeur-pour-2027_VN-202612300440.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "CMA CGM",
-            "proprietaire": "Rodolphe Saadé",
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
             "type_proprietaire": "milliardaire",
             "orientation": "centre-droit"
           }
         }
       ],
-      "lien": null
+      "lien": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html"
     }
   ],
   "regard_croise_ia": {
-    "sujet": "Le piratage des secrets de fabrication de l'IA Gemini de Google",
-    "contexte": "Pendant la période de Noël 2026, un pirate s'est introduit dans un environnement de test de Google, dérobant le code source de deux modèles de la famille Gemini.",
+    "sujet": "L'espionnage industriel entre SpaceX (Grok) et Anthropic (Claude)",
+    "contexte": "Le New York Times a révélé que des ingénieurs d'Elon Musk auraient utilisé les données de Claude pour entraîner l'IA Grok. Cette affaire a provoqué une réaction violente de Musk et la suspension immédiate des accès à l'outil concurrent au sein de ses entreprises.",
     "couvertures": [
       {
-        "source": "RFI",
-        "type": "institutionnel",
-        "angle": "Impact industriel et souveraineté technique.",
+        "source": "Numerama",
+        "type": "Mainstream",
+        "angle": "Focus sur la réaction d'Elon Musk et ses attaques contre le New York Times.",
         "ton": "factuel",
-        "url": "https://www.rfi.fr/fr/technologies/20261230-cyberattaques-des-secrets-de-l-ia-de-google-pirat%C3%A9s-l-ampleur-du-vol-encore-inconnue",
-        "citation_cle": "Même les géants de l'intelligence artificielle n'échappent donc pas aux piratages informatiques.",
+        "url": "https://www.numerama.com/tech/2410987-des-demi-verites-et-de-purs-mensonges-elon-musk-sen-prend-au-new-york-times-qui-accuse-spacex-davoir-copie-claude.html",
+        "citation_cle": "Elon Musk a violemment attaqué le journal sur X mais ne nie pas que des données issues de Claude ont été utilisées.",
         "groupe_media": {
-          "nom": "France Médias Monde",
-          "proprietaire": "État français",
-          "type_proprietaire": "etat",
-          "orientation": "centre"
-        }
-      },
-      {
-        "source": "Futura Sciences",
-        "type": "mainstream",
-        "angle": "Risque existentiel et perte de contrôle de l'IA.",
-        "ton": "alarmiste",
-        "url": "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-google-revele-piratage-visant-deux-modeles-gemini-dela-code-risque-ia-echappant-son-controle-jeu-140605/#xtor%3DRSS-8",
-        "citation_cle": "Au-delà du vol lui-même, cet incident soulève le risque d’une IA échappant à son contrôle.",
-        "groupe_media": {
-          "nom": "Futura",
-          "proprietaire": "Futura (indépendant)",
+          "nom": "Humanoid",
+          "proprietaire": "Humanoid (indépendant)",
           "type_proprietaire": "independant",
           "orientation": "centre"
         }
       },
       {
-        "source": "Slate FR",
-        "type": "mainstream",
-        "angle": "Faille humaine et mode opératoire technique.",
-        "ton": "neutre",
-        "url": "https://www.slate.fr/tech-internet/google-vol-hckeur-pirate-modeles-gemini-inteligence-artificielle",
-        "citation_cle": "Un hacker a exploité une faille dans les identifiants d'un employé pour accéder à un environnement de test.",
+        "source": "Next",
+        "type": "Investigation",
+        "angle": "Analyse technique de la méthode (distillation de modèles) et extension aux employés de Tesla.",
+        "ton": "critique",
+        "url": "https://next.ink/276350/grok-aurait-beaucoup-appris-de-claude-a-linsu-danthropic/",
+        "citation_cle": "Pris la main dans le sac à distiller les modèles d’Anthropic, SpaceX a fini par couper l’accès de Claude à ses ingénieurs.",
         "groupe_media": {
-          "nom": "Slate FR",
-          "proprietaire": "Slate.fr (indépendant)",
+          "nom": "Next (ex-Next INpact)",
+          "proprietaire": "Équipe fondatrice",
           "type_proprietaire": "independant",
           "orientation": "centre"
         }
       }
     ],
-    "analyse_coherence": "La couverture médiatique de cet incident révèle une divergence d'interprétation sur la gravité du fait. Alors que RFI et Slate se concentrent sur les faits techniques (vol d'identifiants, secrets industriels), Futura Sciences adopte un angle beaucoup plus prospectif et inquiétant, liant ce vol à la sécurité globale de l'humanité face à une IA qui pourrait être 'libérée' de ses contraintes de sécurité par des tiers. BFM Business souligne l'aspect historique du vol, suggérant un tournant dans l'espionnage industriel. La cohérence réside dans le constat d'une vulnérabilité paradoxale : les entreprises qui créent les outils de sécurité les plus avancés restent vulnérables à de simples erreurs humaines (identifiants d'employés).",
+    "analyse_coherence": "Les deux sources s'accordent sur le fait matériel : l'utilisation de Claude par les équipes de Musk pour entraîner Grok est avérée et a conduit à un bannissement interne de l'outil. Cependant, l'angle diverge sur la responsabilité. Numerama met en avant la rhétorique de Musk qui dénonce des 'demi-vérités' du NYT sans pour autant nier le fond, tandis que Next adopte un ton plus sévère, qualifiant l'acte de 'distillation' non autorisée. La couverture montre une certaine complaisance de la presse tech généraliste envers les coups d'éclat de Musk, là où la presse d'investigation souligne le paradoxe d'un leader prônant l'indépendance technologique tout en 'pillant' ses concurrents.",
     "biais_detectes": [
-      "Sensationnalisme sécuritaire (Futura Sciences)",
-      "Focus exclusif sur la perte économique (BFM Business)"
+      "Personnalisation de l'information autour de la figure d'Elon Musk.",
+      "Absence de commentaire direct d'Anthropic dans les sources citées."
     ],
-    "ce_quil_faut_retenir": "Le vol du code de Gemini prouve que la sécurité de l'IA ne dépend pas seulement de ses algorithmes, mais de la solidité des infrastructures humaines qui l'entourent. C'est un avertissement pour la protection des données citoyennes gérées par ces mêmes géants."
+    "ce_quil_faut_retenir": "L'entraînement des IA ne repose plus seulement sur le web ouvert, mais sur le 'vol' ou la 'distillation' de modèles concurrents plus performants, créant une zone grise juridique majeure pour 2027."
   },
   "dernier_decryptage_slug": null,
   "meta": {
-    "nb_articles_ia": 141,
+    "nb_articles_ia": 131,
     "nb_topics_ia": 56,
     "modele": "gemini/gemini-3-flash-preview",
     "version_pipeline": "5.0.0"

@@ -1,53 +1,129 @@
 {
-  "date": "2026-12-31",
-  "genere_a": "2026-12-31T05:35:07.719Z",
+  "date": "2027-01-01",
+  "genere_a": "2027-01-01T05:34:46.291Z",
   "sujets_actifs": [
     {
-      "titre": "Escalade militaire américaine contre Cuba et tensions à l'ONU",
-      "slug": "escalade-militaire-usa-cuba-onu",
+      "titre": "Escalade militaire et diplomatique américaine contre Cuba",
+      "slug": "escalade-militaire-diplomatique-usa-cuba",
       "rubrique": "international",
       "tldr": [
-        "Premières frappes américaines sur La Havane depuis 1961 (Le Figaro).",
-        "Le président cubain Miguel Díaz-Canel refuse toute reddition face à l'empire (The Guardian).",
-        "Washington suggère à ses ressortissants de quitter l'île immédiatement (Le Figaro)."
+        "Frappes militaires américaines sur La Havane suivies de menaces d'expulsion de la famille Castro.",
+        "Donald Trump réactive le Communist Control Act de 1954 pour cibler les soutiens du gouvernement cubain.",
+        "Réactions internationales vives : Kim Jong Un soutient Cuba, le Nigeria rappelle son ambassadeur."
       ],
-      "resume": "L'administration Trump a lancé une offensive militaire directe contre Cuba, marquant la première agression de ce type depuis l'échec de la baie des Cochons en 1961 (Le Figaro). Ces frappes, officiellement motivées par la volonté de provoquer un changement de régime, ont déclenché un tollé diplomatique à l'ONU où les États-Unis se retrouvent isolés face aux critiques de la Russie et de la Chine (Le Monde). Le président cubain a fustigé une attaque « ridicule » et affirmé que son pays ne céderait pas aux pressions impériales (The Guardian, BFM TV). Parallèlement, Washington a commencé à restreindre les mouvements financiers vers d'autres zones d'influence, illustrant une politique étrangère de plus en plus agressive (Le Figaro).",
-      "contexte_historique": "Les relations entre les deux pays sont régies par l'embargo commercial imposé par les États-Unis en 1962. Malgré une brève normalisation sous l'ère Obama en 2014, l'inscription de Cuba sur la liste des États soutenant le terrorisme par l'administration Trump en 2021 a gelé tout progrès diplomatique (Le Figaro, Le Monde).",
+      "resume": "Trois jours après avoir ordonné des frappes sur La Havane, Donald Trump intensifie la pression sur Cuba en affirmant s'attendre au départ prochain de la famille Castro. Parallèlement, la Maison Blanche a exhumé le 'Communist Control Act' de 1954, une loi de l'ère McCarthy, pour poursuivre les individus ou organisations liés au gouvernement cubain (Al Jazeera, Le Figaro). Cette offensive militaire et juridique provoque une fracture diplomatique majeure : alors que la Corée du Nord appelle Cuba à sauvegarder sa souveraineté, le Nigeria a rappelé son ambassadeur à l'ONU suite à des propos condamnant l'attaque américaine (Al Jazeera). En interne, l'aile gauche du Parti démocrate dénonce une intervention inconstitutionnelle.",
+      "contexte_historique": "Le Communist Control Act de 1954 avait été conçu pour criminaliser l'appartenance au Parti communiste aux États-Unis durant la Guerre froide. Les relations USA-Cuba, brièvement normalisées sous l'ère Obama en 2015, subissent ici leur plus grave crise depuis la baie des Cochons en 1961 (Le Figaro, Al Jazeera).",
       "implications": [
-        "Effondrement du secteur touristique cubain déjà fragile (BFM TV).",
-        "Risque de crise migratoire massive vers la Floride suite aux appels au départ des ressortissants (Le Figaro).",
-        "Affaiblissement durable du droit international face à l'action unilatérale américaine (Le Monde)."
+        "Risque de déstabilisation régionale majeure dans les Caraïbes et flux migratoires accrus.",
+        "Possible judiciarisation massive aux USA contre les groupes de solidarité avec Cuba."
       ],
       "chronologie": [
         {
-          "date": "2026-12-31",
-          "texte": "Miguel Díaz-Canel assure que Cuba ne s'agenouillera pas devant les États-Unis.",
-          "source": "The Guardian"
+          "date": "2027-01-01",
+          "texte": "Trump invoque la loi de 1954 et prédit la fin de l'ère Castro.",
+          "source": "Le Figaro"
         },
         {
-          "date": "2026-12-30",
-          "texte": "Les États-Unis suggèrent à leurs ressortissants d'envisager de quitter Cuba.",
-          "source": "Le Figaro"
+          "date": "2026-12-31",
+          "texte": "Le Nigeria rappelle son ambassadeur à l'ONU après ses critiques contre les USA.",
+          "source": "Al Jazeera"
         },
         {
           "date": "2026-12-29",
-          "texte": "Réunion d'urgence du Conseil de sécurité de l'ONU suite aux bombardements.",
+          "texte": "Réunion d'urgence de l'ONU suite aux frappes américaines sur La Havane.",
+          "source": "Citoyens.ai"
+        }
+      ],
+      "couvertures": [
+        {
+          "source": "Al Jazeera",
+          "type": "etranger",
+          "angle": "Focus sur les réactions du Sud global et la légalité internationale des frappes.",
+          "ton": "critique",
+          "url": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
+          "citation_cle": "Les critiques affirment que l'application de cette loi est 'inconstitutionnelle'.",
+          "groupe_media": {
+            "nom": "Al Jazeera Media Network",
+            "proprietaire": "État du Qatar",
+            "type_proprietaire": "etat",
+            "orientation": "variable"
+          }
+        },
+        {
+          "source": "Le Figaro",
+          "type": "mainstream",
+          "angle": "Analyse de la rhétorique de Trump sur la fin de l'influence de la famille Castro.",
+          "ton": "factuel",
+          "url": "https://www.lefigaro.fr/international/donald-trump-dit-s-attendre-a-ce-que-la-famille-castro-quitte-cuba-20270101",
+          "citation_cle": "Il n'a pas exclu une nouvelle intervention militaire.",
+          "groupe_media": null
+        }
+      ],
+      "ce_quon_ne_sait_pas": [
+        "Quelle sera la réponse militaire concrète de Cuba ou de ses alliés ?",
+        "L'administration Trump passera-t-elle des menaces verbales à une invasion terrestre ?"
+      ],
+      "sources": [
+        {
+          "nom": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Al Jazeera Media Network",
+            "proprietaire": "État du Qatar",
+            "type_proprietaire": "etat",
+            "orientation": "variable"
+          }
+        },
+        {
+          "nom": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/donald-trump-dit-s-attendre-a-ce-que-la-famille-castro-quitte-cuba-20270101",
+          "type": "mainstream",
+          "groupe_media": null
+        }
+      ],
+      "premiere_apparition": "2026-12-25"
+    },
+    {
+      "titre": "Série de cyberattaques contre l'État français et les géants de la tech",
+      "slug": "cyberattaques-services-publics-france-google",
+      "rubrique": "ia",
+      "tldr": [
+        "Réunion de crise gouvernementale prévue lundi face à des intrusions répétées dans les services publics.",
+        "Le parquet de Paris soupçonne un 'même acteur malveillant' derrière les attaques (Cadastre, Assemblée nationale).",
+        "Le hacker '0xRuby' revendique le piratage du site de Bourges et interpelle le ministre de l'Intérieur."
+      ],
+      "resume": "La France fait face à une offensive numérique sans précédent touchant ses infrastructures critiques. Après le vol du code source de Gemini 4 chez Google fin décembre, les services publics français (subissent des intrusions systématiques. Le parquet de Paris évoque la piste d'un acteur unique coordonné (RFI. En parallèle, un hacker utilisant le pseudonyme '0xRuby' a défiguré le site de la ville de Bourges pour adresser un message direct au ministre Laurent Nuñez (20 Minutes). Le gouvernement a annoncé l'interruption préventive de certains services numériques pour corriger les failles (Le Monde).",
+      "contexte_historique": "Cette vague fait suite au vol du code source de Gemini 4 le 30 décembre 2026, marquant une escalade dans la cyberguerre touchant à la fois la souveraineté étatique et le leadership technologique en IA (Citoyens.ai).",
+      "implications": [
+        "Risque massif de fuite de données personnelles des citoyens français.",
+        "Paralysie prolongée de services administratifs essentiels."
+      ],
+      "chronologie": [
+        {
+          "date": "2027-01-01",
+          "texte": "Annonce d'une réunion de crise gouvernementale pour lundi.",
           "source": "Le Monde"
         },
         {
-          "date": "2026-12-28",
-          "texte": "Premières frappes aériennes américaines signalées sur des infrastructures à La Havane.",
-          "source": "Le Figaro"
+          "date": "2027-01-01",
+          "texte": "Piratage du site de Bourges revendiqué par 0xRuby.",
+          "source": "20 Minutes"
+        },
+        {
+          "date": "2026-12-31",
+          "texte": "Le parquet de Paris lie les attaques contre l'État à un seul acteur.",
+          "source": "RFI"
         }
       ],
       "couvertures": [
         {
           "source": "Le Monde",
           "type": "mainstream",
-          "angle": "Analyse de l'effondrement de l'ordre international et de l'hypocrisie des grandes puissances à l'ONU.",
-          "ton": "critique",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/31/l-attaque-americaine-contre-cuba-est-une-parfaite-illustration-de-l-effondrement-de-l-ordre-international-et-de-l-hypocrisie-de-ses-acteurs_6826785_3232.html",
-          "citation_cle": "C’était la force contre le droit et c’était, pour les Nations unies, une défaite de plus.",
+          "angle": "Réponse administrative et interruption des services numériques.",
+          "ton": "factuel",
+          "url": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html",
+          "citation_cle": "L'exécutif a décidé d’interrompre certains services numériques le temps de corriger les failles.",
           "groupe_media": {
             "nom": "Groupe Le Monde",
             "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
@@ -56,29 +132,29 @@
           }
         },
         {
-          "source": "The Guardian",
-          "type": "etranger",
-          "angle": "Focus sur la résistance politique du régime cubain et les réactions des dirigeants mondiaux.",
+          "source": "RFI",
+          "type": "mainstream",
+          "angle": "Enquête judiciaire sur l'origine et la coordination des attaques.",
           "ton": "neutre",
-          "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-          "citation_cle": "Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US.",
+          "url": "https://www.rfi.fr/fr/france/20261231-france-un-m%C3%AAme-acteur-malveillant-soup%C3%A7onn%C3%A9-derri%C3%A8re-les-cyberattaques-contre-les-sites-des-services-publics",
+          "citation_cle": "Le parquet de Paris soupçonne un même acteur malveillant derrière les récentes cyberattaques.",
           "groupe_media": {
-            "nom": "Scott Trust",
-            "proprietaire": "Scott Trust Limited",
-            "type_proprietaire": "fondation",
-            "orientation": "centre-gauche"
+            "nom": "France Médias Monde",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
           }
         }
       ],
       "ce_quon_ne_sait_pas": [
-        "Quelle est l'étendue réelle des dégâts sur les infrastructures militaires cubaines ?",
-        "Y a-t-il une coordination secrète entre Washington et des groupes dissidents internes ?"
+        "L'identité et les motivations réelles de l'acteur '0xRuby'.",
+        "L'étendue réelle des données sensibles exfiltrées du cadastre et de l'Assemblée."
       ],
       "sources": [
         {
           "nom": "Le Monde",
-          "url": "https://www.lemonde.fr/idees/article/2026/12/31/l-attaque-americaine-contre-cuba-est-une-parfaite-illustration-de-l-effondrement-de-l-ordre-international-et-de-l-hypocrisie-de-ses-acteurs_6826785_3232.html",
-          "type": "journal",
+          "url": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html",
+          "type": "mainstream",
           "groupe_media": {
             "nom": "Groupe Le Monde",
             "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
@@ -87,212 +163,133 @@
           }
         },
         {
-          "nom": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-          "type": "journal",
-          "groupe_media": {
-            "nom": "Scott Trust",
-            "proprietaire": "Scott Trust Limited",
-            "type_proprietaire": "fondation",
-            "orientation": "centre-gauche"
-          }
-        },
-        {
-          "nom": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/en-direct-cuba-le-peuple-cubain-merite-de-pouvoir-determiner-qui-le-dirige-et-quelle-direction-son-pays-peut-prendre-affirme-marco-rubio-20261230",
-          "type": "journal",
-          "groupe_media": null
-        },
-        {
-          "nom": "BFM TV",
-          "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-blocus-frappes-americaines-le-secteur-touristique-en-crise-a-cuba_VN-202612310043.html",
-          "type": "TV",
-          "groupe_media": {
-            "nom": "CMA CGM",
-            "proprietaire": "Rodolphe Saadé",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        }
-      ],
-      "premiere_apparition": "2026-12-25"
-    },
-    {
-      "titre": "Menace imminente de nouvelles frappes américaines sur l'Iran",
-      "slug": "menace-frappes-usa-iran-hormuz",
-      "rubrique": "international",
-      "tldr": [
-        "Donald Trump réunit ses conseillers à Mar-a-Lago pour valider de nouvelles cibles (Le Figaro).",
-        "Plusieurs pétroliers ont pris feu après avoir heurté des mines dans le détroit d'Ormuz (Al Jazeera).",
-        "Le prix du pétrole repart à la hausse après une brève accalmie (Ouest-France)."
-      ],
-      "resume": "Le président américain Donald Trump envisage une nouvelle salve de frappes contre l'Iran, frustré par un conflit qui s'éternise depuis dix mois (The Guardian, 20 Minutes). Cette décision intervient alors que la tension dans le détroit d'Ormuz atteint un paroxysme avec l'explosion de plusieurs pétroliers ayant heurté des mines marines (Al Jazeera). Des sources médiatiques indiquent que Trump souhaite agir avant que les Démocrates ne prennent le contrôle du Congrès la semaine prochaine (The Guardian). En réponse, Téhéran a activé ses plans de défense d'urgence après l'élimination de plusieurs hauts responsables lors de précédentes attaques (NYT World).",
-      "contexte_historique": "Le conflit actuel s'inscrit dans une hostilité que Trump fait remonter à 51 ans, incluant la période précédant la révolution islamique de 1979 (The Guardian). La rupture de l'accord sur le nucléaire (JCPOA) en 2018 par les États-Unis reste le point de bascule majeur de cette décennie (NYT World).",
-      "implications": [
-        "Risque de blocage total du détroit d'Ormuz, par lequel transite 20% de la consommation mondiale de pétrole (Al Jazeera).",
-        "Escalade régionale impliquant les Houthistes visant des cibles en Arabie Saoudite (Ouest-France)."
-      ],
-      "chronologie": [
-        {
-          "date": "2026-12-31",
-          "texte": "Trump réunit son conseil de sécurité nationale à Mar-a-Lago.",
-          "source": "Le Figaro"
-        },
-        {
-          "date": "2026-12-31",
-          "texte": "De nouveaux pétroliers en feu dans le détroit d'Ormuz.",
-          "source": "Al Jazeera"
-        },
-        {
-          "date": "2026-12-30",
-          "texte": "Les Houthistes revendiquent des tirs vers Riyad en soutien à l'Iran.",
-          "source": "Ouest-France"
-        }
-      ],
-      "couvertures": [
-        {
-          "source": "The Guardian",
-          "type": "etranger",
-          "angle": "Analyse du calendrier politique de Trump avant le changement de majorité au Congrès.",
-          "ton": "neutre",
-          "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-          "citation_cle": "Trump administration said to be frustrated by 10-month conflict and may act before Democrats seize control.",
-          "groupe_media": {
-            "nom": "Scott Trust",
-            "proprietaire": "Scott Trust Limited",
-            "type_proprietaire": "fondation",
-            "orientation": "centre-gauche"
-          }
-        },
-        {
-          "source": "Al Jazeera",
-          "type": "etranger",
-          "angle": "Suivi en direct des incidents maritimes et des conséquences sur le trafic pétrolier.",
-          "ton": "alarmiste",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_brazilian-footballer-diogenes-dies-in-speedboat-311226?traffic_source=rss",
-          "citation_cle": "More tankers catch fire after hitting mines in the Strait of Hormuz.",
-          "groupe_media": {
-            "nom": "Al Jazeera Media Network",
-            "proprietaire": "État du Qatar",
-            "type_proprietaire": "etat",
-            "orientation": "variable"
-          }
-        },
-        {
-          "source": "BFM TV",
+          "nom": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261231-france-un-m%C3%AAme-acteur-malveillant-soup%C3%A7onn%C3%A9-derri%C3%A8re-les-cyberattaques-contre-les-sites-des-services-publics",
           "type": "mainstream",
-          "angle": "Blocus, frappes américaines... Le secteur touristique en crise à Cuba",
-          "ton": "factuel",
-          "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-blocus-frappes-americaines-le-secteur-touristique-en-crise-a-cuba_VN-202612310043.html",
-          "citation_cle": "Après plusieurs jours fermé, le ciel aérien a rouvert à Cuba. Malgré tout, les touristes ne devraient pas être de retour",
           "groupe_media": {
-            "nom": "CMA CGM",
-            "proprietaire": "Rodolphe Saadé",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        }
-      ],
-      "ce_quon_ne_sait_pas": [
-        "Quelles cibles spécifiques sont visées par la nouvelle salve de frappes ?",
-        "L'Iran dispose-t-il encore de capacités de riposte balistique après les pertes de son commandement ?"
-      ],
-      "sources": [
-        {
-          "nom": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/guerre-en-iran-donald-trump-reunit-ses-conseillers-a-mar-a-lago-et-envisage-de-nouvelles-frappes-20261231",
-          "type": "journal",
-          "groupe_media": null
-        },
-        {
-          "nom": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_brazilian-footballer-diogenes-dies-in-speedboat-311226?traffic_source=rss",
-          "type": "web",
-          "groupe_media": {
-            "nom": "Al Jazeera Media Network",
-            "proprietaire": "État du Qatar",
+            "nom": "France Médias Monde",
+            "proprietaire": "État français",
             "type_proprietaire": "etat",
-            "orientation": "variable"
+            "orientation": "centre"
           }
-        },
-        {
-          "nom": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-          "type": "journal",
-          "groupe_media": {
-            "nom": "Scott Trust",
-            "proprietaire": "Scott Trust Limited",
-            "type_proprietaire": "fondation",
-            "orientation": "centre-gauche"
-          }
-        },
-        {
-          "nom": "Ouest-France",
-          "url": "https://www.ouest-france.fr/monde/indonesie/seisme-de-magnitude-6-0-en-indonesie-au-large-de-java-pas-dalerte-au-tsunami-95ea166e-04d5-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "type": "journal",
-          "groupe_media": null
         },
         {
           "nom": "20 Minutes",
-          "url": "https://www.20minutes.fr/monde/etats-unis/4272843-20261231-guerre-moyen-orient-trump-envisage-nouvelle-salve-frappes-contre-iran?at_medium=display&at_campaign=149",
-          "type": "mainstream"
-        },
-        {
-          "nom": "NYT World",
-          "url": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
-          "type": "etranger"
+          "url": "https://www.20minutes.fr/diaporama/diaporama-4273000-images-feux-artifice-illuminations-monde-fete-beaute-2027?at_medium=display&at_campaign=149",
+          "type": "mainstream",
+          "groupe_media": null
         }
       ],
-      "premiere_apparition": "2026-02-15"
+      "premiere_apparition": "2026-12-30"
     },
     {
-      "titre": "Cyberattaques massives contre Google et les géants de l'IA",
-      "slug": "cyberattaque-google-gemini-anthropic",
-      "rubrique": "ia",
+      "titre": "Guerre commerciale : Trump déclenche une offensive tarifaire mondiale",
+      "slug": "trump-tarifs-douaniers-canada-cuivre",
+      "rubrique": "economie",
       "tldr": [
-        "Vol confirmé du code source de l'IA Gemini 4 chez Google (Le Figaro).",
-        "Anthropic affirme avoir résisté à une attaque similaire (Le Figaro).",
-        "Les services de renseignement soupçonnent une opération d'État étrangère."
+        "Hausse immédiate des taxes sur les voitures canadiennes à 35% et sur le cuivre raffiné à 15%.",
+        "Ottawa dénonce des mesures 'injustifiées' qui menacent l'industrie automobile nord-américaine.",
+        "L'Afrique du Sud et le Rwanda exclus de l'accord préférentiel AGOA dès ce 1er janvier."
       ],
-      "resume": "Le secteur de l'intelligence artificielle est en état d'alerte après la confirmation du vol du code source de Gemini 4, le modèle le plus avancé de Google (Le Figaro). Cette intrusion soulève des craintes majeures sur la sécurité de la propriété intellectuelle stratégique américaine. Dario Amodei, patron d'Anthropic, a révélé que son entreprise avait également été ciblée mais avait réussi à repousser l'assaut, tout en appelant à un renforcement drastique de la cybersécurité (Le Figaro). Le signal de buzz sur HackerNews concernant un bug de 26 ans dans 'glibc' permettant un accès root souligne la vulnérabilité persistante des infrastructures critiques.",
-      "contexte_historique": "Cette attaque rappelle l'opération 'Aurora' en 2009, où des pirates chinois avaient ciblé Google et d'autres entreprises technologiques. En 2026, l'IA est devenue un enjeu de souveraineté nationale comparable au nucléaire (Le Figaro).",
+      "resume": "Pour le Nouvel An, Donald Trump a activé une série de décrets protectionnistes bouleversant le commerce mondial. Les droits de douane sur les véhicules canadiens passent de 25% à 35%, le président accusant le Canada de 'piller' les USA depuis des années (Al Jazeera, BBC). Simultanément, une taxe de 15% sur le cuivre raffiné entre en vigueur, affolant les marchés des matières premières (RFI). En Afrique, le Rwanda et l'Afrique du Sud perdent leur accès privilégié au marché américain (AGOA), marquant un virage vers un isolationnisme agressif.",
+      "contexte_historique": "Le secteur automobile nord-américain est le deuxième plus important au monde après la Chine. Ces mesures rappellent les tensions de 2018 sur l'acier, mais avec une intensité doublée (BBC News).",
       "implications": [
-        "Risque de duplication ou de détournement des capacités de l'IA Gemini 4 par des acteurs malveillants (Le Figaro).",
-        "Durcissement probable de la réglementation sur la sécurité des données des entreprises d'IA (The Guardian)."
+        "Hausse probable du prix des véhicules aux États-Unis.",
+        "Risque de récession pour le secteur minier et automobile canadien."
       ],
       "chronologie": [
         {
+          "date": "2027-01-01",
+          "texte": "Entrée en vigueur des taxes sur le cuivre et exclusion du Rwanda/Afrique du Sud.",
+          "source": "RFI"
+        },
+        {
           "date": "2026-12-31",
-          "texte": "Anthropic confirme avoir été la cible d'une tentative d'intrusion échouée.",
-          "source": "Le Figaro"
+          "texte": "Signature du décret portant les taxes sur les autos canadiennes à 35%.",
+          "source": "The Guardian"
         },
         {
           "date": "2026-12-30",
-          "texte": "Google admet le vol d'une partie du code source de Gemini 4.",
-          "source": "Le Figaro"
+          "texte": "Annonce surprise des droits de douane sur le cuivre raffiné.",
+          "source": "RFI"
         }
       ],
       "couvertures": [
         {
-          "source": "Le Figaro",
+          "source": "RFI",
           "type": "mainstream",
-          "angle": "Focus sur la vulnérabilité des laboratoires d'IA et la réaction des dirigeants du secteur.",
+          "angle": "Impact sur les marchés des matières premières et les pays africains.",
+          "ton": "alarmiste",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270101-%C3%A9tats-unis-donald-trump-impose-des-droits-de-douane-de-15-sur-le-cuivre-raffin%C3%A9-et-affole-les-march%C3%A9s",
+          "citation_cle": "Trump affole les marchés avec une taxe de 15% sur le cuivre.",
+          "groupe_media": {
+            "nom": "France Médias Monde",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        },
+        {
+          "source": "BBC News",
+          "type": "etranger",
+          "angle": "Analyse de la rupture des chaînes d'approvisionnement intégrées avec le Canada.",
           "ton": "factuel",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/ia-anthropic-a-resiste-a-une-cyberattaque-affirme-son-patron-dario-amodei-apres-le-vol-de-code-chez-google-20261231",
-          "citation_cle": "Dario Amodei a toutefois reconnu la nécessité de renforcer sa sécurité informatique.",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "citation_cle": "Les experts disent que les taxes pourraient perturber le secteur automobile nord-américain.",
+          "groupe_media": {
+            "nom": "BBC",
+            "proprietaire": "État britannique",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        },
+        {
+          "source": "Ouest-France",
+          "type": "mainstream",
+          "angle": "Guerre au Moyen-Orient : Donald Trump met l’Iran en garde, les Houthistes posent des mines en mer Rouge… Les dernières infos",
+          "ton": "factuel",
+          "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-donald-trump-met-liran-en-garde-les-houthistes-posent-des-mines-en-mer-rouge-les-dernieres-infos-44949bd2-04d9-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "citation_cle": "Interrogé sur d’éventuelles nouvelles frappes contre l’Iran, Donald Trump a lancé qu’il n’y avait « rien d’imminent » et",
           "groupe_media": null
         }
       ],
       "ce_quon_ne_sait_pas": [
-        "Quelle quantité précise de données a été exfiltrée des serveurs de Google ?",
-        "L'attaque a-t-elle utilisé une faille de type zero-day inconnue jusqu'ici ?"
+        "Le Canada lancera-t-il des mesures de rétorsion sur les produits agricoles américains ?",
+        "L'industrie minière pourra-t-elle absorber le doublement prévu de la taxe sur le cuivre en 2028 ?"
       ],
       "sources": [
         {
-          "nom": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/ia-anthropic-a-resiste-a-une-cyberattaque-affirme-son-patron-dario-amodei-apres-le-vol-de-code-chez-google-20261231",
-          "type": "journal",
-          "groupe_media": null
+          "nom": "RFI",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270101-%C3%A9tats-unis-donald-trump-impose-des-droits-de-douane-de-15-sur-le-cuivre-raffin%C3%A9-et-affole-les-march%C3%A9s",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "France Médias Monde",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "BBC",
+            "proprietaire": "État britannique",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Al Jazeera Media Network",
+            "proprietaire": "État du Qatar",
+            "type_proprietaire": "etat",
+            "orientation": "variable"
+          }
         }
       ],
       "premiere_apparition": "2026-12-30"
@@ -300,48 +297,33 @@
   ],
   "sujets_refroidis": [
     {
-      "titre": "Assassinat de Joseph Menconi à Cannes",
-      "slug": "assassinat-joseph-menconi-cannes",
-      "rubrique": "societe",
-      "resume": "L'enquête sur l'exécution de la figure du milieu corse se poursuit, mais l'intensité médiatique diminue au profit des actualités internationales de fin d'année.",
+      "titre": "Menace de frappes américaines sur l'Iran",
+      "slug": "menace-frappes-usa-iran",
+      "rubrique": "international",
+      "resume": "Malgré une rhétorique agressive, Donald Trump a déclaré que rien n'était 'imminent' concernant des frappes contre Téhéran. L'Iran se dit néanmoins prêt à une reprise de la guerre.",
       "chronologie": [
         {
-          "date": "2026-12-31",
-          "texte": "L'enquête s'oriente vers la piste d'un règlement de comptes lié au contrôle de cercles de jeux.",
-          "source": "Le Figaro"
+          "date": "2027-01-01",
+          "texte": "Trump signale qu'aucune frappe n'est imminente.",
+          "source": "Al Jazeera"
         },
         {
-          "date": "2026-12-29",
-          "texte": "Joseph Menconi est abattu dans un parking à Cannes.",
-          "source": "Le Monde"
+          "date": "2026-12-31",
+          "texte": "Réunion à Mar-a-Lago sur les options militaires contre l'Iran.",
+          "source": "Courrier international"
         }
       ],
-      "couvertures": [
-        {
-          "source": "Le Monde",
-          "type": "mainstream",
-          "angle": "Retour sur le parcours criminel de Menconi.",
-          "ton": "factuel",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/29/joseph-menconi-figure-du-milieu-corse-abattu-a-cannes_6826500_3224.html",
-          "citation_cle": "Une figure historique du banditisme corse disparaît."
-        }
-      ],
+      "couvertures": [],
       "ce_quon_ne_sait_pas": [
-        "L'identité des tireurs et le commanditaire exact."
+        "Si cette pause est purement diplomatique ou liée à des contraintes logistiques."
       ],
-      "sources": [
-        {
-          "nom": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/29/joseph-menconi-figure-du-milieu-corse-abattu-a-cannes_6826500_3224.html",
-          "type": "journal"
-        }
-      ],
-      "derniere_mise_a_jour": "2026-12-31",
-      "statut": "Enquête judiciaire en cours, pas de nouveaux développements majeurs."
+      "sources": [],
+      "derniere_mise_a_jour": "2027-01-01",
+      "statut": "Sujet en veille diplomatique malgré une tension de fond persistante."
     }
   ],
   "meta": {
-    "nb_articles_analyses": 593,
+    "nb_articles_analyses": 598,
     "modele": "gemini/gemini-3-flash-preview",
     "version_pipeline": "3.0.0"
   }
