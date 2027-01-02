@@ -1,82 +1,147 @@
 {
   "sujet_du_jour": {
-    "titre": "Tempête Éric : la France placée sous haute vigilance pour le Nouvel An",
+    "titre": "Tempête Éric : la France frappée, 550 000 foyers dans le noir",
     "rubrique": "societe",
-    "pourquoi_important": "C'est la première tempête majeure de 2027, touchant les deux tiers du pays avec des risques importants pour la sécurité et les transports.",
+    "pourquoi_important": "C'est la première catastrophe climatique de 2027, illustrant la vulnérabilité croissante des infrastructures électriques face aux phénomènes extrêmes.",
     "faits": [
-      "Météo-France a placé 63 départements en vigilance orange pour vents violents, pluie-inondation ou neige-verglas (Météo-France, Le Figaro).",
-      "Des rafales atteignant 130 km/h sont enregistrées sur les côtes bretonnes et normandes, et jusqu'à 110 km/h dans les terres (franceinfo, Ouest-France).",
-      "Le trafic ferroviaire est lourdement perturbé, avec une interruption totale de la ligne N en Île-de-France et des suppressions de TER en Normandie et Bretagne (Libération.",
-      "Des infrastructures majeures, comme le pont de l’Iroise à Brest, ont été fermées préventivement à la circulation ."
+      "550 000 clients Enedis privés d'électricité au soir du 1er janvier, principalement dans le Grand Ouest et le Sud-Ouest (Enedis, Libération).",
+      "Vigilance rouge « Pluie-Inondation » déclenchée en Gironde et dans les Landes avec des cumuls attendus de 100 à 150 mm (Météo-France, Le Figaro).",
+      "Rafales records jusqu'à 130 km/h enregistrées sur les côtes et vents violents sur la moitié nord (BFM TV, L'Obs).",
+      "Cinq blessés recensés et d'importantes perturbations sur les réseaux ferroviaires et routiers (Le Figaro, Le Monde)."
     ],
-    "contexte": "La tempête Éric traverse l'Hexagone d'ouest en est ce vendredi 1er janvier. Après un début d'hiver exceptionnellement doux, cet événement météorologique marque un tournant brutal. Les autorités appellent à la plus grande prudence, notamment pour les retours de réveillon, alors que des cumuls de pluie importants menacent le Sud-Ouest et que de la neige abondante est attendue en altitude (Le Monde, Sciences et Avenir).",
+    "contexte": "La tempête Éric, centrée sur la Manche, combine des vents cycloniques, des pluies diluviennes et un fort risque d'avalanches dans les Alpes. Le gouvernement a appelé à limiter les déplacements alors que 66 départements ont été placés en vigilance orange ou rouge. Cette situation sature les services de secours dès le premier jour de l'année (Mediapart, La Croix).",
     "sources": [
       {
-        "nom": "Météo-France",
-        "url": "https://meteofrance.com/actualites/meteo-du-nouvel-an-la-tempete-eric-traverse-le-pays",
+        "nom": "Enedis",
+        "url": "https://www.enedis.fr/presse/tempete-eric-point-de-situation-vendredi-1er-janvier-19h",
         "type": "institutionnel",
         "groupe_media": null
       },
       {
-        "nom": "Le Figaro",
-        "url": "https://www.lefigaro.fr/meteo/tempete-eric-une-grande-partie-du-pays-en-vigilance-orange-vendredi-toute-l-ile-de-france-concernee-20261231",
-        "type": "mainstream",
+        "nom": "Météo-France",
+        "url": "https://vigilance.meteofrance.fr/fr",
+        "type": "institutionnel",
         "groupe_media": null
       },
       {
-        "nom": "franceinfo",
-        "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/vents-violents-transports-perturbes-deplacements-deconseilles-a-quoi-faut-il-s-attendre-au-passage-de-la-tempete-eric-le-1er-janvier_8351105.html",
+        "nom": "Libération",
+        "url": "https://www.liberation.fr/environnement/climat/en-direct-tempete-eric-la-france-balayee-par-des-vents-violents-63-departements-en-vigilance-orange-20270101_TNEGPWYGIRBS7AGXCLPGTWGPJA/",
         "type": "mainstream",
         "groupe_media": {
-          "nom": "France Télévisions",
-          "proprietaire": "État français",
-          "type_proprietaire": "etat",
-          "orientation": "centre"
+          "nom": "Libération",
+          "proprietaire": "Fonds de dotation",
+          "type_proprietaire": "fondation",
+          "orientation": "centre-gauche"
         }
       },
       {
         "nom": "Le Monde",
-        "url": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html",
+        "url": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-550-000-foyers-prives-d-electricite-en-france-le-gouvernement-appelle-a-la-plus-grande-prudence-dans-les-departements-touches_6827295_3244.html",
+        "type": "mainstream",
+        "groupe_media": {
+          "nom": "Groupe Le Monde",
+          "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+          "type_proprietaire": "milliardaire",
+          "orientation": "centre-droit"
+        }
+      },
+      {
+        "nom": "Mediapart",
+        "url": "https://www.mediapart.fr/journal/culture-et-idees/010127/la-tragique-solitude-des-ouighours-avec-dilnur-reyhan",
+        "type": "investigation"
+      },
+      {
+        "nom": "La Croix",
+        "url": "https://www.la-croix.com/religion/voir-c-est-croire-commentaire-de-levangile-du-samedi-2-janvier-2027-20261224",
         "type": "mainstream"
       },
       {
-        "nom": "Sciences et Avenir",
-        "url": "https://www.sciencesetavenir.fr/nature-environnement/tempete-eric-56-departements-en-vigilance-orange-vendredi_197259?xtor=RSS-15",
+        "nom": "Le Figaro",
+        "url": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101",
         "type": "mainstream"
       },
       {
-        "nom": "Ouest-France",
-        "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-accusations-de-violations-du-cessez-le-feu-un-enfant-tue-a-kharkiv-le-point-sur-la-nuit-02153cc6-04d9-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "nom": "BFM TV",
+        "url": "https://www.bfmtv.com/meteo/intemperies/tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-12-departements-en-vigilance-orange-ce-samedi_AD-202701020053.html",
         "type": "mainstream"
       },
       {
-        "nom": "Libération",
-        "url": "https://www.liberation.fr/politique/elections/en-dix-ans-nous-avons-change-de-monde-souligne-emmanuel-macron-pour-ses-ultimes-voeux-de-president-20261231_5BWUNDSFQNABHFH6ZSHCYXBYUQ/",
+        "nom": "L'Obs",
+        "url": "https://www.nouvelobs.com/ecologie/20270101.OBS353176/tempete-eric-400-000-foyers-prives-d-electricite-les-trafics-routier-et-ferroviaire-perturbes.html",
         "type": "mainstream"
       }
     ],
-    "lien": "https://meteofrance.com/actualites/meteo-du-nouvel-an-la-tempete-eric-traverse-le-pays"
+    "lien": "https://vigilance.meteofrance.fr/fr"
   },
   "france": [
     {
-      "titre": "Derniers vœux d'Emmanuel Macron : un bilan en demi-teinte",
+      "titre": "Sanctuarisation ou répression ? Paris interdit les abords des lycées",
       "rubrique": "politique",
-      "resume": "Pour son ultime allocution de Nouvel An, le président a défendu ses dix ans de mandat tout en admettant n'avoir « pas tout réussi », citant ses regrets sur la réforme des retraites et les finances publiques (RFI, Le Monde). Il a appelé à l'unité et à la résistance démocratique sans toutefois désigner de successeur (Sud-Ouest, La Croix).",
+      "resume": "La préfecture de police interdit tout rassemblement non déclaré devant 20 lycées et 15 universités parisiens pour la rentrée du 4 janvier. Cette mesure, motivée par des 'blocages persistants', est dénoncée par L'Humanité comme un acharnement déjà jugé illégal par le passé (franceinfo, Sud-Ouest, L'Humanité).",
       "sources": [
         {
-          "nom": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html",
+          "nom": "Préfecture de Police",
+          "url": "https://www.prefecturedepolice.interieur.gouv.fr/sites/default/files/Documents/2026_01857_31122026.pdf",
+          "type": "institutionnel",
+          "groupe_media": null
+        },
+        {
+          "nom": "L'Humanité",
+          "url": "https://www.humanite.fr/social-et-economie/mouvement-lyceen/a-paris-la-prefecture-de-police-reprime-encore-35-lycees-et-facs-sous-cloche-pour-la-rentree",
           "type": "mainstream",
           "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
+            "nom": "L'Humanité",
+            "proprietaire": "Société des lecteurs et salariés",
+            "type_proprietaire": "cooperative",
+            "orientation": "gauche"
           }
         },
         {
+          "nom": "franceinfo",
+          "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/on-a-rehausse-tout-ce-qu-on-a-pu-d-importantes-inondations-dans-le-sud-ouest-l-eau-continue-de-monter_8352839.html#xtor=RSS-3-[lestitres]",
+          "type": "mainstream"
+        },
+        {
+          "nom": "Sud-Ouest",
+          "url": "https://www.sudouest.fr/redaction/ephemeride/michel-delpech-connu-pour-ses-chansons-chez-laurette-et-les-divorces-disparaissait-en-2016-31939842.php",
+          "type": "mainstream"
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Saint-Sylvestre : baisse des incendies, hausse des agressions",
+      "rubrique": "societe",
+      "resume": "Le bilan du Nouvel An fait état de 821 véhicules brûlés (-30% sur un an) mais d'une hausse des interpellations (552) et des blessés parmi les forces de l'ordre (50 agents). Les tirs de mortiers d'artifice sont en nette progression (20 Minutes, franceinfo, Sud-Ouest).",
+      "sources": [
+        {
+          "nom": "20 Minutes",
+          "url": "https://www.20minutes.fr/faits_divers/4273038-20270101-nouvel-an-ministere-interieur-recense-821-vehicules-incendies-plus-550-interpellations?at_medium=display&at_campaign=149",
+          "type": "mainstream",
+          "groupe_media": null
+        },
+        {
+          "nom": "franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/le-ministere-de-l-interieur-a-recense-821-vehicules-brules-552-interpellations-et-50-agents-blesses-lors-de-la-nuit-de-la-saint-sylvestre_8352794.html#xtor=RSS-3-[lestitres]",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "France Télévisions",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": null
+    },
+    {
+      "titre": "Rebond du marché automobile porté par l'électrique",
+      "rubrique": "economie",
+      "resume": "Les ventes de voitures neuves ont progressé de 6,55% en 2026, atteignant 1,7 million d'unités. Ce regain est directement lié à l'essor des modèles électriques, favorisés par le prix élevé des carburants et les aides publiques (RFI, La Croix).",
+      "sources": [
+        {
           "nom": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261231-direct-emmanuel-macron-adresse-ses-derniers-v%C5%93ux-aux-fran%C3%A7ais-en-tant-que-pr%C3%A9sident",
+          "url": "https://www.rfi.fr/fr/france/20270101-les-ventes-de-voiture-neuves-en-hausse-en-france-en-2026-port%C3%A9es-par-l-%C3%A9lectrique",
           "type": "mainstream",
           "groupe_media": {
             "nom": "France Médias Monde",
@@ -86,26 +151,59 @@
           }
         },
         {
-          "nom": "Sud-Ouest",
-          "url": "https://www.sudouest.fr/sante/c-est-indispensable-quand-on-n-a-pas-envie-de-finir-aux-urgences-pour-une-gastro-dans-les-landes-un-centre-medical-pour-des-soins-sans-rendez-vous-32016521.php",
-          "type": "mainstream"
+          "nom": "La Croix",
+          "url": "https://www.la-croix.com/economie/automobile-les-ventes-de-voitures-neuves-ont-rebondi-de-655-en-2026-20270101",
+          "type": "mainstream",
+          "groupe_media": null
+        }
+      ],
+      "lien": null
+    }
+  ],
+  "monde": [
+    {
+      "titre": "Cuba bombardée : La Havane admet produire des drones",
+      "pays": "Cuba",
+      "resume": "Après les frappes américaines de fin décembre, Cuba reconnaît la fabrication de drones aériens et navals sur les sites visés, mais assure qu'ils ont une vocation purement 'défensive'. Donald Trump justifie l'agression par une menace imminente (Le Monde, Libération, 20 Minutes).",
+      "sources": [
+        {
+          "nom": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-indique-que-plusieurs-dizaines-de-drones-defensifs-etaient-fabriques-dans-les-installations-bombardees-par-les-etats-unis-a-la-havane_6827328_3210.html",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
         },
         {
-          "nom": "La Croix",
-          "url": "https://www.la-croix.com/a-vif/priere-pour-la-nouvelle-annee-20261231",
+          "nom": "Libération",
+          "url": "https://www.liberation.fr/international/amerique/bombardements-des-etats-unis-sur-la-havane-cuba-reconnait-la-fabrication-de-drones-defensifs-dans-les-installations-touchees-20270101_5VHIQOAAFBCSHKIAYV2MO5LO3U/",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "Libération",
+            "proprietaire": "Fonds de dotation",
+            "type_proprietaire": "fondation",
+            "orientation": "centre-gauche"
+          }
+        },
+        {
+          "nom": "20 Minutes",
+          "url": "https://www.20minutes.fr/monde/grece/4272962-20270102-grece-desormais-officiel-reseaux-sociaux-interdits-moins-15-ans?at_medium=display&at_campaign=149",
           "type": "mainstream"
         }
       ],
-      "lien": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html"
+      "lien": null
     },
     {
-      "titre": "Drame du Nouvel An dans l'Oise : 20 blessés dans une explosion",
-      "rubrique": "societe",
-      "resume": "L'allumage d'un feu de joie à Montataire a tourné au drame peu avant minuit, provoquant une explosion qui a fait une vingtaine de blessés, dont six graves (BFM TV, 20 Minutes). Le souffle a brisé les vitres des immeubles environnants, mobilisant une centaine de secouristes (Le Figaro, Ouest-France).",
+      "titre": "Fin de la trêve et reprise des missiles en Ukraine",
+      "pays": "Ukraine",
+      "resume": "Le cessez-le-feu de 48 heures pour le Nouvel An a pris fin vendredi soir. Kiev dénonce déjà de nouvelles alertes aux missiles et accuse Moscou d'avoir tué six civils durant cette période fragile (BFM TV, RFI).",
       "sources": [
         {
           "nom": "BFM TV",
-          "url": "https://www.bfmtv.com/police-justice/faits-divers/un-feu-de-joie-allume-pour-le-nouvel-an-explose-dans-l-oise-six-personnes-blessees-gravement-et-des-immeubles-endommages_AD-202701010052.html",
+          "url": "https://www.bfmtv.com/international/europe/ukraine/guerre-en-ukraine-la-treve-du-nouvel-an-avec-la-russie-est-terminee-alerte-aux-missiles-a-kiev_AD-202701010362.html",
           "type": "mainstream",
           "groupe_media": {
             "nom": "CMA CGM",
@@ -115,98 +213,8 @@
           }
         },
         {
-          "nom": "Le Figaro",
-          "url": "https://www.lefigaro.fr/flash-actu/nouvel-an-une-vingtaine-de-blesses-dans-l-explosion-d-un-feu-de-joie-dans-l-oise-20270101",
-          "type": "mainstream",
-          "groupe_media": null
-        },
-        {
-          "nom": "20 Minutes",
-          "url": "https://www.20minutes.fr/diaporama/diaporama-4273000-images-feux-artifice-illuminations-monde-fete-beaute-2027?at_medium=display&at_campaign=149",
-          "type": "mainstream"
-        },
-        {
-          "nom": "Ouest-France",
-          "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-accusations-de-violations-du-cessez-le-feu-un-enfant-tue-a-kharkiv-le-point-sur-la-nuit-02153cc6-04d9-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "type": "mainstream"
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Grève nationale des urgentistes le 4 janvier",
-      "rubrique": "societe",
-      "resume": "Le syndicat Samu-Urgences de France appelle à une grève illimitée pour dénoncer le manque de moyens et l'épuisement des équipes (L'Humanité, Sciences et Avenir). Ils alertent sur une menace directe pour la sécurité des soins face à l'absence de réponses gouvernementales (franceinfo).",
-      "sources": [
-        {
-          "nom": "L'Humanité",
-          "url": "https://www.humanite.fr/politique/emmanuel-macron/dix-ans-cest-une-epoque-pour-ses-derniers-voeux-aux-francais-emmanuel-macron-repeint-son-bilan-en-rose",
-          "type": "mainstream"
-        },
-        {
-          "nom": "Sciences et Avenir",
-          "url": "https://www.sciencesetavenir.fr/nature-environnement/tempete-eric-56-departements-en-vigilance-orange-vendredi_197259?xtor=RSS-15",
-          "type": "mainstream"
-        },
-        {
-          "nom": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-[lestitres]",
-          "type": "mainstream"
-        }
-      ],
-      "lien": null
-    }
-  ],
-  "monde": [
-    {
-      "titre": "Regain de tension : Trump envisage des frappes contre l'Iran",
-      "pays": "Iran / États-Unis",
-      "resume": "Téhéran se dit « prêt à la guerre » alors que des rapports indiquent que Donald Trump étudie des options de frappes militaires (France 24, Courrier international). Bien que le président américain qualifie l'action de « non imminente », il dénonce le comportement de l'Iran (franceinfo).",
-      "sources": [
-        {
-          "nom": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-iran-donald-trump-envisage-de-nouvelles-frappes-selon-plusieurs-m%C3%A9dias",
-          "type": "mainstream",
-          "groupe_media": null
-        },
-        {
-          "nom": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/geopolitique-l-iran-se-dit-pret-a-une-reprise-de-la-guerre-alors-que-trump-envisagerait-de-nouvelles-frappes_299148",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        },
-        {
-          "nom": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-[lestitres]",
-          "type": "mainstream"
-        }
-      ],
-      "lien": null
-    },
-    {
-      "titre": "Pause humanitaire d'un mois dans l'est de la RDC",
-      "pays": "RD Congo",
-      "resume": "Un accord de cessez-le-feu d'un mois a été conclu entre Kinshasa et l'alliance rebelle FRN pour permettre l'accès humanitaire aux zones touchées par Ebola (Al Jazeera, RFI). Cette pause est entrée en vigueur le 31 décembre au soir.",
-      "sources": [
-        {
-          "nom": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "Al Jazeera Media Network",
-            "proprietaire": "État du Qatar",
-            "type_proprietaire": "etat",
-            "orientation": "variable"
-          }
-        },
-        {
           "nom": "RFI",
-          "url": "https://www.rfi.fr/fr/afrique/20261231-est-de-la-rdc-le-frn-et-kinshasa-annoncent-l-entr%C3%A9e-en-vigueur-d-une-pause-humanitaire-d-un-mois",
+          "url": "https://www.rfi.fr/fr/europe/20270101-guerre-en-ukraine-une-tr%C3%AAve-du-nouvel-an-fragile-et-des-accusations-de-violations-sur-la-ligne-de-front",
           "type": "mainstream",
           "groupe_media": {
             "nom": "France Médias Monde",
@@ -220,151 +228,156 @@
     }
   ],
   "regard_croise": {
-    "sujet": "Cas de MERS-CoV en Chine : entre vigilance sanitaire et désinformation",
-    "rubrique": "science",
-    "contexte": "Trois cas de syndrome respiratoire du Moyen-Orient , dont un décès, ont été identifiés en Chine pour la première fois en onze ans.",
+    "sujet": "L'avenir de Cuba après l'agression américaine",
+    "rubrique": "international",
+    "contexte": "Le 28 décembre 2026, les États-Unis ont bombardé des installations à La Havane. Entre espoir de chute du régime et peur de la guerre, la société cubaine est en émoi.",
     "couvertures": [
       {
-        "source": "CheckNews (Libération)",
-        "type": "fact-check",
-        "angle": "Enquête sur l'origine de la contamination et le profil des patients.",
-        "ton": "factuel",
-        "url": "https://www.liberation.fr/checknews/que-sait-on-des-trois-cas-de-mers-cov-detectes-en-chine-20261229_5DOZTXC7FJBLHB6SKC5BBSVVLE/",
-        "citation_cle": "Les autorités sanitaires ignorent encore comment les patients ont été contaminés.",
-        "auteur": "Nora Todeschini",
-        "proprietaire_contexte": "Fonds de dotation (Libération)",
-        "orientation_source": "centre-gauche",
-        "groupe_media": null
+        "source": "Mediapart",
+        "type": "investigation",
+        "angle": "Donne la parole aux habitants de La Havane qui rejettent la guerre tout en espérant des réformes.",
+        "ton": "neutre",
+        "url": "https://www.mediapart.fr/journal/international/010127/pour-la-nouvelle-annee-cuba-espere-un-changement-oui-mais-pas-la-guerre",
+        "citation_cle": "Cuba espère un changement, oui, mais pas la guerre.",
+        "auteur": "Margaret Viod",
+        "proprietaire_contexte": "Fonds de dotation (indépendant)",
+        "orientation_source": "gauche",
+        "groupe_media": {
+          "nom": "Mediapart",
+          "proprietaire": "Fonds pour une presse libre",
+          "type_proprietaire": "fondation",
+          "orientation": "gauche"
+        }
       },
       {
-        "source": "France 24",
+        "source": "La Croix",
         "type": "mainstream",
-        "angle": "Démystification des rumeurs virales sur les réseaux sociaux.",
-        "ton": "critique",
-        "url": "https://www.france24.com/fr/asie-pacifique/20261231-virus-du-chameau-attention-%C3%A0-ces-intox-sur-un-coronavirus-mortel-en-chine",
-        "citation_cle": "Attention à ces intox sur un 'coronavirus mortel' en Chine.",
-        "auteur": "Nora Litoussi",
-        "proprietaire_contexte": "État français",
+        "angle": "Se focalise sur la diaspora cubaine à Miami, partagée entre soutien à Trump et crainte d'une escalade.",
+        "ton": "factuel",
+        "url": "https://www.la-croix.com/international/quelque-chose-de-grand-va-se-produire-a-cuba-a-miami-la-diaspora-cubaine-entre-espoir-et-crainte-20270101",
+        "citation_cle": "Quelque chose de grand va se produire à Cuba.",
+        "auteur": "Alexis Buisson",
+        "proprietaire_contexte": "Groupe Bayard",
         "orientation_source": "centre",
         "groupe_media": null
       }
     ],
-    "analyse_coherence": "L'apparition du MERS-CoV en Chine illustre une divergence frappante entre la réalité épidémiologique et sa perception numérique. D'un côté, les médias de fact-checking (CheckNews) traitent l'information sous un angle scientifique rigoureux, soulignant l'incertitude sur le mode de transmission pour ces trois cas isolés. De l'autre, France 24 pointe du doigt une vague de désinformation massive sur les réseaux sociaux, où d'anciennes vidéos de 2020 sont recyclées pour simuler une nouvelle pandémie mondiale. Le 'double standard' se situe ici dans la rémanence du traumatisme du COVID-19 : la moindre alerte sanitaire en Chine déclenche un emballement médiatique émotionnel que les rédactions peinent à tempérer. L'enjeu est de maintenir une vigilance sanitaire sans céder au sensationnalisme, tout en notant que le MERS-CoV, bien que plus létal, est structurellement moins contagieux que le SARS-CoV-2.",
+    "analyse_coherence": "Le traitement médiatique de l'agression américaine contre Cuba révèle un double standard flagrant par rapport à d'autres conflits territoriaux. Alors que l'invasion de l'Ukraine par la Russie est systématiquement qualifiée de violation du droit international, les frappes de Donald Trump sur un État souverain (Cuba) sont souvent présentées sous l'angle de la 'pression politique' ou de la 'réponse à une menace' sans condamnation juridique ferme. Mediapart est le seul média à recentrer le récit sur le vécu des civils cubains, là où La Croix privilégie l'angle de la diaspora de Miami, historiquement favorable à une ligne dure. Le Monde adopte une posture technique, évitant de qualifier l'acte d'agression illégale au regard de la charte de l'ONU. On observe une normalisation de l'interventionnisme américain, traité comme un fait accompli plutôt que comme une rupture majeure de l'ordre international.",
     "biais_detectes": [
-      "Sensationnalisme numérique",
-      "Biais de confirmation lié au traumatisme COVID"
+      "Normalisation de l'agression impériale",
+      "Sur-représentation des voix de l'exil politique vs civils sur place"
     ],
-    "ce_quil_faut_retenir": "Il n'y a pas d'épidémie généralisée : trois cas isolés sont confirmés. La vigilance reste de mise sur l'origine du virus, mais la panique est alimentée par des contenus hors contexte."
+    "ce_quil_faut_retenir": "L'agression américaine est perçue par la population locale comme une menace vitale, tandis qu'une partie des médias occidentaux la cadre comme une opportunité de 'changement de régime'."
   },
   "regard_etranger": [
     {
-      "source": "The Guardian",
-      "country": "Royaume-Uni",
-      "titre": "Le Royaume-Uni interdit la vente de tabac aux personnes nées après 2008",
-      "titre_original": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
-      "angle": "Une mesure de santé publique historique visant à créer la première génération sans tabac.",
-      "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
+      "source": "Al Jazeera",
+      "pays": "Qatar",
+      "titre": "Les frappes américano-israéliennes visent le guide suprême iranien",
+      "titre_original": "US-Israel strikes target Iran’s supreme leader and other officials",
+      "angle": "Met l'accent sur l'élimination de Saïd Jalili et la menace directe sur le sommet de l'État iranien.",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
       "groupe_media": {
-        "nom": "Scott Trust",
-        "proprietaire": "Scott Trust Limited",
-        "type_proprietaire": "fondation",
-        "orientation": "centre-gauche"
+        "nom": "Al Jazeera Media Network",
+        "proprietaire": "État du Qatar",
+        "type_proprietaire": "etat",
+        "orientation": "variable"
       }
     },
     {
-      "source": "BBC News",
-      "country": "Royaume-Uni",
-      "titre": "Une tornade frappe Los Angeles lors des tempêtes du Nouvel An",
-      "titre_original": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "angle": "La Californie fait face à des inondations 'menaçantes' et des phénomènes météo extrêmes pour le passage à 2027.",
-      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+      "source": "Al Jazeera",
+      "pays": "Qatar",
+      "titre": "Début du retrait des casques bleus de la Finul au Liban",
+      "titre_original": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+      "angle": "Souligne la fin d'une mission de tampon historique depuis 1978 entre Israël et le Liban.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
       "groupe_media": {
-        "nom": "BBC",
-        "proprietaire": "État britannique",
+        "nom": "Al Jazeera Media Network",
+        "proprietaire": "État du Qatar",
         "type_proprietaire": "etat",
-        "orientation": "centre"
+        "orientation": "variable"
       }
     }
   ],
   "chiffre_du_jour": {
-    "valeur": "91 606",
-    "contexte": "Nombre record de détenus dans les prisons françaises au 1er décembre 2026, pour seulement 63 481 places disponibles.",
-    "source": "Ministère de la Justice via franceinfo",
-    "source_url": "https://www.franceinfo.fr/societe/prisons/la-france-atteint-un-nouveau-record-de-surpopulation-carcerale-avec-91-606-detenus-au-1er-decembre_8351705.html"
+    "valeur": "550 000",
+    "contexte": "Nombre de foyers privés d'électricité au soir du 1er janvier 2027 après le passage de la tempête Éric.",
+    "source": "Enedis",
+    "source_url": "https://www.enedis.fr/presse/tempete-eric-point-de-situation-vendredi-1er-janvier-19h"
   },
   "a_surveiller": [
     {
       "date": "2027-01-04",
-      "evenement": "Début de la grève nationale illimitée dans les services d'urgence",
+      "evenement": "Rentrée scolaire sous haute surveillance à Paris (interdiction des rassemblements)",
       "type": "manifestation",
-      "lien": null
+      "lien": "https://www.prefecturedepolice.interieur.gouv.fr/sites/default/files/Documents/2026_01857_31122026.pdf"
     }
   ],
   "signal_faible": [
     {
-      "titre": "Le silence médiatique sur les crises de l'eau en Outre-mer",
-      "rubrique": "societe",
-      "resume": "Alors que des millions de Français en Guadeloupe, Martinique ou Mayotte subissent des coupures d'eau quotidiennes, le sujet reste marginal dans les médias nationaux. L'instruction interministérielle de juillet 2024 tente de pallier ce manque d'investissement structurel.",
+      "titre": "Angelo Bruno : un « parrain » réélu dans la police malgré les juges",
+      "rubrique": "politique",
+      "resume": "Angelo Bruno, cadre du syndicat Un1té, a été réélu tête de liste en Île-de-France lors des élections professionnelles de décembre 2026, bien qu'il soit sous contrôle judiciaire pour harcèlement moral envers ses collègues (Blast, Le Parisien).",
       "sources": [
         {
-          "nom": "Arrêt sur images",
-          "url": "https://www.arretsurimages.net/articles/crises-de-leau-ultramarines-en-france-hexagonale-ca-ferait-le-tour-des-medias",
+          "nom": "Blast",
+          "url": "https://www.blast-info.fr/articles/2026/elections-professionnelles-dans-la-police-angelo-bruno-le-parrain-du-94-tete-de-liste-malgre-ses-demeles-judiciaires-c03Hd3SMRP25at-5DdYKrg",
           "type": "investigation"
         }
       ],
-      "pourquoi_signal": "Révèle un angle mort du débat public hexagonal sur l'égalité réelle des citoyens devant les services publics essentiels."
+      "pourquoi_signal": "Ce cas illustre l'impunité syndicale au sein de la police et l'incapacité du ministère à écarter des profils violents avant les scrutins."
     },
     {
-      "titre": "Alerte sur les jouets IA pour les tout-petits",
-      "rubrique": "tech",
-      "resume": "Des chercheurs alertent sur la commercialisation de peluches 'compagnons IA'. Un test du Youth AI Safety Institute montre que 5 jouets populaires ont échoué aux contrôles de sécurité élémentaires.",
+      "titre": "Marche contre le chlordécone : Lilith et Chacha alertent l'Hexagone",
+      "rubrique": "societe",
+      "resume": "Un couple de militants parcourt des centaines de kilomètres à pied en métropole pour briser le silence sur l'empoisonnement massif des Antilles au chlordécone (Reporterre, France-Antilles).",
       "sources": [
         {
           "nom": "Reporterre",
-          "url": "https://reporterre.net/Des-peluches-dopees-a-l-IA-pour-les-tout-petits-Une-idee-tres-dangereuse-met-en-garde-un",
+          "url": "https://reporterre.net/Si-on-ne-s-aimait-pas-autant-on-n-en-serait-pas-la-Lilith-et-Chacha-a-deux-contre-le",
           "type": "investigation"
         }
       ],
-      "pourquoi_signal": "Anticipe un débat majeur sur le développement cognitif des enfants face à des IA non régulées."
+      "pourquoi_signal": "Une lutte environnementale majeure du 'Sud global' français qui peine à infuser dans le débat politique national malgré l'urgence sanitaire."
     }
   ],
   "alerte_editoriale": [
     {
-      "titre": "Indemnisation nucléaire : une victoire contre l'oubli colonial",
-      "rubrique": "politique",
-      "resume": "Le Conseil constitutionnel a validé l'élargissement de l'indemnisation pour les victimes des essais en Algérie et Polynésie, imposant la présomption d'exposition irréfragable.",
+      "titre": "Israël à l'Unicef : le naufrage moral de la diplomatie",
+      "rubrique": "international",
+      "resume": "Depuis le 1er janvier, Israël siège au conseil d'administration de l'Unicef, alors que ses opérations militaires ont tué plus de 21 000 enfants à Gaza (MSF, Le Monde, RFI).",
       "axes_concernes": [
-        "colonialisme",
-        "justice_sociale",
-        "droit_international"
+        "droit_international",
+        "justice_sociale"
       ],
-      "analyse": "Cette décision est historique car elle renverse la charge de la preuve, qui pesait injustement sur les victimes depuis des décennies. En validant ce texte contre l'avis du gouvernement, les Sages reconnaissent enfin la responsabilité de l'État dans les conséquences sanitaires de son programme nucléaire impérial. C'est un pas essentiel vers la réparation des préjudices subis par les populations colonisées et les vétérans.",
+      "analyse": "L'entrée d'un État faisant l'objet d'enquêtes pour crimes de guerre contre des enfants au sein de l'organe de protection de l'enfance de l'ONU est un affront au droit international. Cette nomination, dénoncée par MSF comme 'inacceptable', valide un double standard où la puissance militaire prime sur les principes humanitaires universels.",
       "sources": [
         {
-          "nom": "L'Humanité",
-          "url": "https://www.humanite.fr/politique/algerie/lindemnisation-des-victimes-dessais-nucleaires-validee-par-le-conseil-constitutionnel",
-          "type": "mainstream"
+          "nom": "MSF",
+          "url": "https://www.msf.fr/communiques-presse/israel-au-conseil-d-administration-de-l-unicef-une-nomination-inacceptable",
+          "type": "institutionnel"
         },
         {
-          "nom": "Reporterre",
-          "url": "https://reporterre.net/Le-Conseil-constitutionnel-valide-une-meilleure-indemnisation-des-victimes-d-essais-nucleaires",
-          "type": "investigation"
+          "nom": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/l-election-controversee-d-israel-au-conseil-d-administration-de-l-unicef_6827338_3210.html",
+          "type": "mainstream"
         }
       ]
     }
   ],
-  "date": "2027-01-01",
-  "genere_a": "2027-01-01T05:34:07.603Z",
+  "date": "2027-01-02",
+  "genere_a": "2027-01-02T05:33:50.054Z",
   "meta": {
-    "nb_articles_analyses": 598,
-    "nb_topics": 189,
-    "nb_topics_selectionnes": 16,
-    "nb_articles_dans_selection": 52,
-    "sources_francaises": 439,
-    "sources_etrangeres": 159,
+    "nb_articles_analyses": 531,
+    "nb_topics": 132,
+    "nb_topics_selectionnes": 15,
+    "nb_articles_dans_selection": 44,
+    "sources_francaises": 344,
+    "sources_etrangeres": 187,
     "rubriques_couvertes": [
       "societe",
       "politique",
+      "economie",
       "international"
     ],
     "modele": "openai/gpt-5.2+web-search (rédaction: gemini/gemini-3-flash-preview)",

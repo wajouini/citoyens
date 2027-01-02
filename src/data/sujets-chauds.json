@@ -1,73 +1,115 @@
 {
-  "date": "2027-01-01",
-  "genere_a": "2027-01-01T05:34:46.291Z",
+  "date": "2027-01-02",
+  "genere_a": "2027-01-02T05:34:25.182Z",
   "sujets_actifs": [
     {
-      "titre": "Escalade militaire et diplomatique américaine contre Cuba",
-      "slug": "escalade-militaire-diplomatique-usa-cuba",
+      "titre": "Offensive militaire massive des États-Unis et d'Israël contre l'Iran",
+      "slug": "escalade-militaire-usa-israel-iran-frappes-trump",
       "rubrique": "international",
       "tldr": [
-        "Frappes militaires américaines sur La Havane suivies de menaces d'expulsion de la famille Castro.",
-        "Donald Trump réactive le Communist Control Act de 1954 pour cibler les soutiens du gouvernement cubain.",
-        "Réactions internationales vives : Kim Jong Un soutient Cuba, le Nigeria rappelle son ambassadeur."
+        "Frappes aériennes massives sur Téhéran, Ispahan et Machhad par les forces américano-israéliennes.",
+        "Utilisation par les États-Unis de la bombe GBU-43, dite « Mère de toutes les bombes ».",
+        "Tentative d'assassinat ciblée contre le Guide suprême iranien Mojtaba Khamenei."
       ],
-      "resume": "Trois jours après avoir ordonné des frappes sur La Havane, Donald Trump intensifie la pression sur Cuba en affirmant s'attendre au départ prochain de la famille Castro. Parallèlement, la Maison Blanche a exhumé le 'Communist Control Act' de 1954, une loi de l'ère McCarthy, pour poursuivre les individus ou organisations liés au gouvernement cubain (Al Jazeera, Le Figaro). Cette offensive militaire et juridique provoque une fracture diplomatique majeure : alors que la Corée du Nord appelle Cuba à sauvegarder sa souveraineté, le Nigeria a rappelé son ambassadeur à l'ONU suite à des propos condamnant l'attaque américaine (Al Jazeera). En interne, l'aile gauche du Parti démocrate dénonce une intervention inconstitutionnelle.",
-      "contexte_historique": "Le Communist Control Act de 1954 avait été conçu pour criminaliser l'appartenance au Parti communiste aux États-Unis durant la Guerre froide. Les relations USA-Cuba, brièvement normalisées sous l'ère Obama en 2015, subissent ici leur plus grave crise depuis la baie des Cochons en 1961 (Le Figaro, Al Jazeera).",
+      "resume": "Dans la nuit du 1er au 2 janvier 2027, les États-Unis et Israël ont lancé l'opération « True Alliance », une campagne de bombardements d'une intensité inédite visant les infrastructures nucléaires et les centres de commandement iraniens. Donald Trump a justifié cette offensive en invoquant des complots terroristes contre des officiels américains et la nécessité d'une victoire totale plutôt que d'un accord (NYT World). Téhéran a riposté par des tirs de missiles vers Israël et des pays du Golfe, tandis que des explosions ont été signalées à Bagdad et Dubaï (Al Jazeera, Le Figaro). Le Guide suprême Mojtaba Khamenei aurait été directement visé dans un bunker à Machhad, et l'ancien négociateur Saïd Jalili a été confirmé mort (BFM TV).",
+      "contexte_historique": "Cette escalade marque la fin de la politique de « pression maximale » au profit d'un conflit ouvert. Elle intervient 27 ans après l'inclusion de l'Iran dans l'« Axe du Mal » par George W. Bush en 2002. L'utilisation de la GBU-43 (déployée pour la première fois en 2017 en Afghanistan) souligne une volonté de destruction des infrastructures souterraines fortifiées (Le Figaro).",
       "implications": [
-        "Risque de déstabilisation régionale majeure dans les Caraïbes et flux migratoires accrus.",
-        "Possible judiciarisation massive aux USA contre les groupes de solidarité avec Cuba."
+        "Risque d'embrasement régional total impliquant le Liban, l'Irak et les monarchies du Golfe.",
+        "Menace directe sur l'approvisionnement énergétique mondial via le détroit d'Ormuz.",
+        "Crise constitutionnelle aux États-Unis avec l'opposition frontale du nouveau Congrès démocrate."
       ],
       "chronologie": [
         {
-          "date": "2027-01-01",
-          "texte": "Trump invoque la loi de 1954 et prédit la fin de l'ère Castro.",
+          "date": "2027-01-02",
+          "texte": "Téhéran demande une réunion d'urgence du Conseil de sécurité de l'ONU après les frappes.",
+          "source": "BFM TV"
+        },
+        {
+          "date": "2027-01-02",
+          "texte": "Confirmation de la mort de Saïd Jalili, figure ultraconservatrice du régime.",
           "source": "Le Figaro"
         },
         {
-          "date": "2026-12-31",
-          "texte": "Le Nigeria rappelle son ambassadeur à l'ONU après ses critiques contre les USA.",
-          "source": "Al Jazeera"
-        },
-        {
-          "date": "2026-12-29",
-          "texte": "Réunion d'urgence de l'ONU suite aux frappes américaines sur La Havane.",
-          "source": "Citoyens.ai"
+          "date": "2027-01-01",
+          "texte": "Donald Trump annonce l'utilisation de la « mère de toutes les bombes » contre des sites iraniens.",
+          "source": "The Guardian"
         }
       ],
       "couvertures": [
         {
-          "source": "Al Jazeera",
-          "type": "etranger",
-          "angle": "Focus sur les réactions du Sud global et la légalité internationale des frappes.",
-          "ton": "critique",
-          "url": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
-          "citation_cle": "Les critiques affirment que l'application de cette loi est 'inconstitutionnelle'.",
+          "source": "Le Monde",
+          "type": "mainstream",
+          "angle": "Focus sur les capacités nucléaires visées et le ciblage du Guide suprême.",
+          "ton": "factuel",
+          "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-les-etats-unis-et-israel-bombardent-massivement-l-iran-disant-viser-le-guide-supreme-et-vouloir-annihiler-le-programme-nucleaire-de-teheran_6827344_3210.html",
+          "citation_cle": "L’armée américaine a dit avoir largué sur une île iranienne sa bombe conventionnelle la plus puissante.",
           "groupe_media": {
-            "nom": "Al Jazeera Media Network",
-            "proprietaire": "État du Qatar",
-            "type_proprietaire": "etat",
-            "orientation": "variable"
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
           }
         },
         {
-          "source": "Le Figaro",
+          "source": "The Guardian",
+          "type": "etranger",
+          "angle": "Analyse de la stratégie politique de Trump face à un Congrès qui bascule chez les démocrates.",
+          "ton": "critique",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+          "citation_cle": "Trump se déchaîne avec folie et feu en Iran alors que son pouvoir s'affaiblit chez lui.",
+          "groupe_media": {
+            "nom": "Scott Trust",
+            "proprietaire": "Scott Trust Limited",
+            "type_proprietaire": "fondation",
+            "orientation": "centre-gauche"
+          }
+        },
+        {
+          "source": "BFM TV",
           "type": "mainstream",
-          "angle": "Analyse de la rhétorique de Trump sur la fin de l'influence de la famille Castro.",
+          "angle": "Frappes en Iran: Jean-Luc Mélenchon condamne la reprise des \"activités d'agressions militaires\" d'Israël et des États-Unis",
           "ton": "factuel",
-          "url": "https://www.lefigaro.fr/international/donald-trump-dit-s-attendre-a-ce-que-la-famille-castro-quitte-cuba-20270101",
-          "citation_cle": "Il n'a pas exclu une nouvelle intervention militaire.",
-          "groupe_media": null
+          "url": "https://www.bfmtv.com/politique/video-frappes-en-iran-jean-luc-melenchon-condamne-la-reprise-des-activites-d-agressions-militaires-d-israel-et-des-etats-unis_VN-202701020052.html",
+          "citation_cle": "Après une période d'accalmie, le conflit entre Washington et Téhéran vient de connaître une brusque escalade. Au cours d",
+          "groupe_media": {
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
         }
       ],
       "ce_quon_ne_sait_pas": [
-        "Quelle sera la réponse militaire concrète de Cuba ou de ses alliés ?",
-        "L'administration Trump passera-t-elle des menaces verbales à une invasion terrestre ?"
+        "Le sort exact de Mojtaba Khamenei après le bombardement de son bunker.",
+        "L'étendue réelle des dommages causés au programme nucléaire iranien."
       ],
       "sources": [
         {
+          "nom": "Le Monde",
+          "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-les-etats-unis-et-israel-bombardent-massivement-l-iran-disant-viser-le-guide-supreme-et-vouloir-annihiler-le-programme-nucleaire-de-teheran_6827344_3210.html",
+          "type": "presse",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        },
+        {
+          "nom": "NYT World",
+          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
+          "type": "presse",
+          "groupe_media": {
+            "nom": "The New York Times Company",
+            "proprietaire": "Famille Ochs-Sulzberger",
+            "type_proprietaire": "famille",
+            "orientation": "centre"
+          }
+        },
+        {
           "nom": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
-          "type": "etranger",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+          "type": "presse",
           "groupe_media": {
             "nom": "Al Jazeera Media Network",
             "proprietaire": "État du Qatar",
@@ -77,253 +119,182 @@
         },
         {
           "nom": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/donald-trump-dit-s-attendre-a-ce-que-la-famille-castro-quitte-cuba-20270101",
-          "type": "mainstream",
+          "url": "https://www.lefigaro.fr/international/frappes-en-iran-washington-a-utilise-la-mere-de-toutes-les-bombes-contre-teheran-20270102",
+          "type": "presse",
           "groupe_media": null
+        },
+        {
+          "nom": "BFM TV",
+          "url": "https://www.bfmtv.com/international/moyen-orient/iran/video-frappes-en-iran-le-bunker-de-mojtaba-khamenei-vise-par-israel-et-les-etats-unis_VN-202701020049.html",
+          "type": "presse",
+          "groupe_media": {
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        },
+        {
+          "nom": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+          "type": "presse",
+          "groupe_media": {
+            "nom": "Scott Trust",
+            "proprietaire": "Scott Trust Limited",
+            "type_proprietaire": "fondation",
+            "orientation": "centre-gauche"
+          }
         }
       ],
-      "premiere_apparition": "2026-12-25"
+      "premiere_apparition": "2027-01-01"
     },
     {
-      "titre": "Série de cyberattaques contre l'État français et les géants de la tech",
-      "slug": "cyberattaques-services-publics-france-google",
-      "rubrique": "ia",
+      "titre": "Tempête Éric : 550 000 foyers privés d'électricité en France",
+      "slug": "tempete-eric-france-coupures-electricite-vigilance-rouge",
+      "rubrique": "societe",
       "tldr": [
-        "Réunion de crise gouvernementale prévue lundi face à des intrusions répétées dans les services publics.",
-        "Le parquet de Paris soupçonne un 'même acteur malveillant' derrière les attaques (Cadastre, Assemblée nationale).",
-        "Le hacker '0xRuby' revendique le piratage du site de Bourges et interpelle le ministre de l'Intérieur."
+        "Vigilance rouge maintenue dans les Landes et la Gironde pour pluie-inondation.",
+        "550 000 foyers sans électricité et trois blessés recensés.",
+        "Rafales de vent et précipitations exceptionnelles liées au phénomène El Niño."
       ],
-      "resume": "La France fait face à une offensive numérique sans précédent touchant ses infrastructures critiques. Après le vol du code source de Gemini 4 chez Google fin décembre, les services publics français (subissent des intrusions systématiques. Le parquet de Paris évoque la piste d'un acteur unique coordonné (RFI. En parallèle, un hacker utilisant le pseudonyme '0xRuby' a défiguré le site de la ville de Bourges pour adresser un message direct au ministre Laurent Nuñez (20 Minutes). Le gouvernement a annoncé l'interruption préventive de certains services numériques pour corriger les failles (Le Monde).",
-      "contexte_historique": "Cette vague fait suite au vol du code source de Gemini 4 le 30 décembre 2026, marquant une escalade dans la cyberguerre touchant à la fois la souveraineté étatique et le leadership technologique en IA (Citoyens.ai).",
+      "resume": "La tempête Éric frappe durement la France depuis le réveillon du Nouvel An, causant des dégâts majeurs sur le réseau électrique. Au 2 janvier, 550 000 foyers sont toujours privés de courant (Al Jazeera). Météo-France a placé 12 départements en vigilance orange et deux en vigilance rouge en raison de risques élevés d'inondations (BFM TV). Les autorités signalent trois blessés, dont deux graves, alors que les intempéries se déplacent vers l'est.",
+      "contexte_historique": "Cette tempête s'inscrit dans un hiver marqué par des phénomènes météorologiques extrêmes mondiaux, comme les inondations flash en Californie, exacerbés par un épisode El Niño particulièrement puissant en 2026-2027 (Ouest-France).",
       "implications": [
-        "Risque massif de fuite de données personnelles des citoyens français.",
-        "Paralysie prolongée de services administratifs essentiels."
+        "Saturation des services de secours dans le Sud-Ouest de la France.",
+        "Perturbations prolongées des transports ferroviaires et routiers en début d'année."
       ],
       "chronologie": [
         {
-          "date": "2027-01-01",
-          "texte": "Annonce d'une réunion de crise gouvernementale pour lundi.",
-          "source": "Le Monde"
+          "date": "2027-01-02",
+          "texte": "Maintien de la vigilance rouge dans deux départements du Sud-Ouest.",
+          "source": "BFM TV"
         },
         {
           "date": "2027-01-01",
-          "texte": "Piratage du site de Bourges revendiqué par 0xRuby.",
-          "source": "20 Minutes"
-        },
-        {
-          "date": "2026-12-31",
-          "texte": "Le parquet de Paris lie les attaques contre l'État à un seul acteur.",
-          "source": "RFI"
+          "texte": "Bilan de 550 000 foyers sans électricité après le passage de la tempête.",
+          "source": "Al Jazeera"
         }
       ],
       "couvertures": [
         {
-          "source": "Le Monde",
+          "source": "BFM TV",
           "type": "mainstream",
-          "angle": "Réponse administrative et interruption des services numériques.",
+          "angle": "Suivi en temps réel des alertes météo et des départements concernés.",
           "ton": "factuel",
-          "url": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html",
-          "citation_cle": "L'exécutif a décidé d’interrompre certains services numériques le temps de corriger les failles.",
+          "url": "https://www.bfmtv.com/meteo/intemperies/tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-12-departements-en-vigilance-orange-ce-samedi_AD-202701020053.html",
+          "citation_cle": "12 départements sont placés en vigilance orange, ce samedi 2 janvier, et deux en rouge.",
           "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
             "type_proprietaire": "milliardaire",
             "orientation": "centre-droit"
           }
         },
         {
-          "source": "RFI",
-          "type": "mainstream",
-          "angle": "Enquête judiciaire sur l'origine et la coordination des attaques.",
-          "ton": "neutre",
-          "url": "https://www.rfi.fr/fr/france/20261231-france-un-m%C3%AAme-acteur-malveillant-soup%C3%A7onn%C3%A9-derri%C3%A8re-les-cyberattaques-contre-les-sites-des-services-publics",
-          "citation_cle": "Le parquet de Paris soupçonne un même acteur malveillant derrière les récentes cyberattaques.",
-          "groupe_media": {
-            "nom": "France Médias Monde",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "ce_quon_ne_sait_pas": [
-        "L'identité et les motivations réelles de l'acteur '0xRuby'.",
-        "L'étendue réelle des données sensibles exfiltrées du cadastre et de l'Assemblée."
-      ],
-      "sources": [
-        {
-          "nom": "Le Monde",
-          "url": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
-            "type_proprietaire": "milliardaire",
-            "orientation": "centre-droit"
-          }
-        },
-        {
-          "nom": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261231-france-un-m%C3%AAme-acteur-malveillant-soup%C3%A7onn%C3%A9-derri%C3%A8re-les-cyberattaques-contre-les-sites-des-services-publics",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "France Médias Monde",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "20 Minutes",
-          "url": "https://www.20minutes.fr/diaporama/diaporama-4273000-images-feux-artifice-illuminations-monde-fete-beaute-2027?at_medium=display&at_campaign=149",
-          "type": "mainstream",
-          "groupe_media": null
-        }
-      ],
-      "premiere_apparition": "2026-12-30"
-    },
-    {
-      "titre": "Guerre commerciale : Trump déclenche une offensive tarifaire mondiale",
-      "slug": "trump-tarifs-douaniers-canada-cuivre",
-      "rubrique": "economie",
-      "tldr": [
-        "Hausse immédiate des taxes sur les voitures canadiennes à 35% et sur le cuivre raffiné à 15%.",
-        "Ottawa dénonce des mesures 'injustifiées' qui menacent l'industrie automobile nord-américaine.",
-        "L'Afrique du Sud et le Rwanda exclus de l'accord préférentiel AGOA dès ce 1er janvier."
-      ],
-      "resume": "Pour le Nouvel An, Donald Trump a activé une série de décrets protectionnistes bouleversant le commerce mondial. Les droits de douane sur les véhicules canadiens passent de 25% à 35%, le président accusant le Canada de 'piller' les USA depuis des années (Al Jazeera, BBC). Simultanément, une taxe de 15% sur le cuivre raffiné entre en vigueur, affolant les marchés des matières premières (RFI). En Afrique, le Rwanda et l'Afrique du Sud perdent leur accès privilégié au marché américain (AGOA), marquant un virage vers un isolationnisme agressif.",
-      "contexte_historique": "Le secteur automobile nord-américain est le deuxième plus important au monde après la Chine. Ces mesures rappellent les tensions de 2018 sur l'acier, mais avec une intensité doublée (BBC News).",
-      "implications": [
-        "Hausse probable du prix des véhicules aux États-Unis.",
-        "Risque de récession pour le secteur minier et automobile canadien."
-      ],
-      "chronologie": [
-        {
-          "date": "2027-01-01",
-          "texte": "Entrée en vigueur des taxes sur le cuivre et exclusion du Rwanda/Afrique du Sud.",
-          "source": "RFI"
-        },
-        {
-          "date": "2026-12-31",
-          "texte": "Signature du décret portant les taxes sur les autos canadiennes à 35%.",
-          "source": "The Guardian"
-        },
-        {
-          "date": "2026-12-30",
-          "texte": "Annonce surprise des droits de douane sur le cuivre raffiné.",
-          "source": "RFI"
-        }
-      ],
-      "couvertures": [
-        {
-          "source": "RFI",
-          "type": "mainstream",
-          "angle": "Impact sur les marchés des matières premières et les pays africains.",
+          "source": "Al Jazeera",
+          "type": "etranger",
+          "angle": "Impact humanitaire et ampleur inédite des coupures de courant.",
           "ton": "alarmiste",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270101-%C3%A9tats-unis-donald-trump-impose-des-droits-de-douane-de-15-sur-le-cuivre-raffin%C3%A9-et-affole-les-march%C3%A9s",
-          "citation_cle": "Trump affole les marchés avec une taxe de 15% sur le cuivre.",
-          "groupe_media": {
-            "nom": "France Médias Monde",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
-        },
-        {
-          "source": "BBC News",
-          "type": "etranger",
-          "angle": "Analyse de la rupture des chaînes d'approvisionnement intégrées avec le Canada.",
-          "ton": "factuel",
-          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-          "citation_cle": "Les experts disent que les taxes pourraient perturber le secteur automobile nord-américain.",
-          "groupe_media": {
-            "nom": "BBC",
-            "proprietaire": "État britannique",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
-        },
-        {
-          "source": "Ouest-France",
-          "type": "mainstream",
-          "angle": "Guerre au Moyen-Orient : Donald Trump met l’Iran en garde, les Houthistes posent des mines en mer Rouge… Les dernières infos",
-          "ton": "factuel",
-          "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-donald-trump-met-liran-en-garde-les-houthistes-posent-des-mines-en-mer-rouge-les-dernieres-infos-44949bd2-04d9-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-          "citation_cle": "Interrogé sur d’éventuelles nouvelles frappes contre l’Iran, Donald Trump a lancé qu’il n’y avait « rien d’imminent » et",
-          "groupe_media": null
-        }
-      ],
-      "ce_quon_ne_sait_pas": [
-        "Le Canada lancera-t-il des mesures de rétorsion sur les produits agricoles américains ?",
-        "L'industrie minière pourra-t-elle absorber le doublement prévu de la taxe sur le cuivre en 2028 ?"
-      ],
-      "sources": [
-        {
-          "nom": "RFI",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270101-%C3%A9tats-unis-donald-trump-impose-des-droits-de-douane-de-15-sur-le-cuivre-raffin%C3%A9-et-affole-les-march%C3%A9s",
-          "type": "mainstream",
-          "groupe_media": {
-            "nom": "France Médias Monde",
-            "proprietaire": "État français",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-          "type": "etranger",
-          "groupe_media": {
-            "nom": "BBC",
-            "proprietaire": "État britannique",
-            "type_proprietaire": "etat",
-            "orientation": "centre"
-          }
-        },
-        {
-          "nom": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
-          "type": "etranger",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+          "citation_cle": "La France titube alors que la tempête sans précédent Éric laisse 550 000 personnes sans courant.",
           "groupe_media": {
             "nom": "Al Jazeera Media Network",
             "proprietaire": "État du Qatar",
             "type_proprietaire": "etat",
             "orientation": "variable"
           }
+        },
+        {
+          "source": "Le Monde",
+          "type": "mainstream",
+          "angle": "EN DIRECT, tempête Eric : 550 000 foyers privés d’électricité en France, le gouvernement appelle à « la plus grande prudence » dans les départements touchés",
+          "ton": "factuel",
+          "url": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-550-000-foyers-prives-d-electricite-en-france-le-gouvernement-appelle-a-la-plus-grande-prudence-dans-les-departements-touches_6827295_3244.html",
+          "citation_cle": "Dix-sept départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. Les vents forts sur le",
+          "groupe_media": {
+            "nom": "Groupe Le Monde",
+            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
         }
       ],
-      "premiere_apparition": "2026-12-30"
+      "ce_quon_ne_sait_pas": [
+        "Le délai précis de rétablissement pour les zones les plus isolées.",
+        "L'estimation totale des dommages économiques pour les exploitations agricoles du Sud-Ouest."
+      ],
+      "sources": [
+        {
+          "nom": "BFM TV",
+          "url": "https://www.bfmtv.com/meteo/intemperies/tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-12-departements-en-vigilance-orange-ce-samedi_AD-202701020053.html",
+          "type": "presse",
+          "groupe_media": {
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
+            "type_proprietaire": "milliardaire",
+            "orientation": "centre-droit"
+          }
+        },
+        {
+          "nom": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+          "type": "presse",
+          "groupe_media": {
+            "nom": "Al Jazeera Media Network",
+            "proprietaire": "État du Qatar",
+            "type_proprietaire": "etat",
+            "orientation": "variable"
+          }
+        },
+        {
+          "nom": "Ouest-France",
+          "url": "https://www.ouest-france.fr/sport/rugby/top-14/asm-clermont-rc-vannes-a-quelle-heure-et-sur-quelle-chaine-suivre-le-match-de-la-14e-journee-de-top-14-f924b4b0-04fc-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "type": "presse",
+          "groupe_media": null
+        }
+      ],
+      "premiere_apparition": "2027-01-01"
     }
   ],
   "sujets_refroidis": [
     {
-      "titre": "Menace de frappes américaines sur l'Iran",
-      "slug": "menace-frappes-usa-iran",
+      "titre": "Escalade militaire américaine contre Cuba",
+      "slug": "escalade-militaire-usa-cuba",
       "rubrique": "international",
-      "resume": "Malgré une rhétorique agressive, Donald Trump a déclaré que rien n'était 'imminent' concernant des frappes contre Téhéran. L'Iran se dit néanmoins prêt à une reprise de la guerre.",
+      "resume": "Le sujet reste brûlant mais est désormais éclipsé par l'ouverture du front iranien. Les journalistes ont pu visiter les sites bombardés à Cuba, confirmant la production de drones par La Havane.",
       "chronologie": [
         {
-          "date": "2027-01-01",
-          "texte": "Trump signale qu'aucune frappe n'est imminente.",
-          "source": "Al Jazeera"
-        },
-        {
-          "date": "2026-12-31",
-          "texte": "Réunion à Mar-a-Lago sur les options militaires contre l'Iran.",
-          "source": "Courrier international"
+          "date": "2027-01-02",
+          "texte": "Visite des sites bombardés par des reporters internationaux.",
+          "source": "NYT World"
         }
       ],
-      "couvertures": [],
-      "ce_quon_ne_sait_pas": [
-        "Si cette pause est purement diplomatique ou liée à des contraintes logistiques."
+      "couvertures": [
+        {
+          "source": "NYT World",
+          "type": "etranger",
+          "angle": "Reportage de terrain sur les ruines des complexes militaires cubains.",
+          "ton": "factuel",
+          "url": "https://www.nytimes.com/video/world/americas/100000011375389/what-i-saw-at-the-cuban-site-bombed-by-the-us.html",
+          "citation_cle": "Ce que j'ai vu sur le site cubain bombardé par les États-Unis."
+        }
       ],
-      "sources": [],
-      "derniere_mise_a_jour": "2027-01-01",
-      "statut": "Sujet en veille diplomatique malgré une tension de fond persistante."
+      "ce_quon_ne_sait_pas": [
+        "Le niveau de soutien technologique russe ou chinois actuel à Cuba."
+      ],
+      "sources": [
+        {
+          "nom": "NYT World",
+          "url": "https://www.nytimes.com/video/world/americas/100000011375389/what-i-saw-at-the-cuban-site-bombed-by-the-us.html",
+          "type": "presse"
+        }
+      ],
+      "derniere_mise_a_jour": "2027-01-02",
+      "statut": "Sujet stabilisé, l'attention médiatique s'est déplacée vers le Moyen-Orient."
     }
   ],
   "meta": {
-    "nb_articles_analyses": 598,
+    "nb_articles_analyses": 531,
     "modele": "gemini/gemini-3-flash-preview",
     "version_pipeline": "3.0.0"
   }

@@ -1,53 +1,27 @@
 {
-  "date": "2027-01-01",
-  "genere_a": "2027-01-01T05:34:22.660Z",
+  "date": "2027-01-02",
+  "genere_a": "2027-01-02T05:34:05.484Z",
   "faits_ia": [
     {
-      "titre": "SpaceX et Tesla accusés d'avoir pillé l'IA Claude pour entraîner Grok",
-      "sous_section": "societe",
-      "resume": "Des ingénieurs de SpaceX auraient utilisé clandestinement les réponses de Claude pendant plus d'un an pour améliorer Grok, l'IA d'Elon Musk. Suite à ces révélations, SpaceX et Tesla ont brutalement coupé l'accès à Claude pour leurs employés.",
-      "pourquoi_ca_compte": "Ce cas illustre le 'vol de modèle' entre géants de la tech, posant des questions cruciales sur la propriété intellectuelle des données générées par IA et l'éthique de la concurrence.",
+      "titre": "Record historique des exportations sud-coréennes porté par la demande en puces IA",
+      "sous_section": "business",
+      "resume": "En décembre 2026, les exportations de la Corée du Sud ont atteint un sommet historique de 141 milliards de dollars, doublant quasiment en un an. Cette performance exceptionnelle est directement attribuée à l'explosion de la demande mondiale pour les puces mémoires de haute performance nécessaires au fonctionnement des infrastructures d'intelligence artificielle.",
+      "pourquoi_ca_compte": "Cela illustre la dépendance de l'économie mondiale envers quelques pôles technologiques majeurs et confirme que l'IA est devenue le principal moteur de croissance industrielle pour les nations leaders du secteur.",
       "sources": [
         {
-          "nom": "Numerama",
-          "url": "https://www.numerama.com/tech/2410987-des-demi-verites-et-de-purs-mensonges-elon-musk-sen-prend-au-new-york-times-qui-accuse-spacex-davoir-copie-claude.html",
+          "nom": "RFI",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20270102-cor%C3%A9e-du-sud-les-exportations-s-envolent-gr%C3%A2ce-%C3%A0-l-essor-de-l-intelligence-artificielle",
           "type": "mainstream",
           "groupe_media": {
-            "nom": "Humanoid",
-            "proprietaire": "Humanoid (indépendant)",
-            "type_proprietaire": "independant",
+            "nom": "France Médias Monde",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
             "orientation": "centre"
           }
-        },
-        {
-          "nom": "Next",
-          "url": "https://next.ink/276350/grok-aurait-beaucoup-appris-de-claude-a-linsu-danthropic/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "https://next.ink/276350/grok-aurait-beaucoup-appris-de-claude-a-linsu-danthropic/"
-    },
-    {
-      "titre": "Feu vert pour Starcloud : 88 000 centres de données IA en orbite",
-      "sous_section": "annonces",
-      "resume": "Le régulateur américain (FCC) a autorisé Starcloud à déployer une constellation massive de 88 000 satellites dédiés au calcul IA spatial. Ce projet vise à délocaliser les infrastructures énergivores hors de la surface terrestre.",
-      "pourquoi_ca_compte": "Cette décision marque une escalade dans la pollution orbitale et pose la question de la souveraineté des données circulant hors de toute juridiction terrestre nationale.",
-      "sources": [
-        {
-          "nom": "La Croix",
-          "url": "https://www.la-croix.com/economie/apres-spacex-starcloud-egalement-autorise-a-lancer-des-centres-de-donnees-dans-l-espace-20261231",
-          "type": "mainstream",
-          "groupe_media": null
         },
         {
           "nom": "BFM Business",
-          "url": "https://www.bfmtv.com/economie/entreprises/elle-veut-envoyer-88-000-satellites-dans-l-espace-after-space-x-l-entreprise-starcloud-est-autorisee-a-lancer-des-centres-de-donnees-pour-l-ia-en-orbite_AD-202612310430.html",
+          "url": "https://www.bfmtv.com/economie/international/elles-ont-plus-que-double-en-un-an-pour-atteindre-141-milliards-de-dollars-portees-par-les-champions-de-l-ia-les-exportations-de-la-coree-du-sud-ont-signe-un-nouveau-record-en-decembre_AD-202701010320.html",
           "type": "mainstream",
           "groupe_media": {
             "nom": "CMA CGM",
@@ -57,225 +31,267 @@
           }
         }
       ],
-      "lien": "https://www.bfmtv.com/economie/entreprises/elle-veut-envoyer-88-000-satellites-dans-l-espace-after-space-x-l-entreprise-starcloud-est-autorisee-a-lancer-des-centres-de-donnees-pour-l-ia-en-orbite_AD-202612310430.html"
+      "lien": "https://www.bfmtv.com/economie/international/elles-ont-plus-que-double-en-un-an-pour-atteindre-141-milliards-de-dollars-portees-par-les-champions-de-l-ia-les-exportations-de-la-coree-du-sud-ont-signe-un-nouveau-record-en-decembre_AD-202701010320.html"
     },
     {
-      "titre": "Anthropic visé par une tentative de piratage d'envergure",
-      "sous_section": "business",
-      "resume": "Après Mistral et Google, Anthropic a été la cible d'une intrusion visant à dérober ses secrets industriels. Cette série d'attaques souligne la valeur stratégique et militaire croissante des poids lourds de l'IA générative.",
-      "pourquoi_ca_compte": "La sécurité des modèles d'IA devient un enjeu de sécurité nationale ; une fuite de 'poids' de modèles pourrait permettre à des acteurs malveillants de contourner les barrières de sécurité.",
-      "sources": [
-        {
-          "nom": "Next",
-          "url": "https://next.ink/brief-article/apres-mistral-et-google-anthropic-dans-le-viseur-des-pirates/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "https://next.ink/brief-article/apres-mistral-et-google-anthropic-dans-le-viseur-des-pirates/"
-    },
-    {
-      "titre": "Corée du Sud : droit de raccrocher face aux agents conversationnels IA",
+      "titre": "Anthropic admet avoir partagé des données sensibles avec un tiers par erreur",
       "sous_section": "regulation",
-      "resume": "Une nouvelle réglementation en Corée du Sud impose aux IA de s'identifier lors d'appels aux centres de services. Les employés humains obtiennent le droit de couper court à la conversation si l'IA devient répétitive ou déplacée.",
-      "pourquoi_ca_compte": "C'est une avancée majeure pour le droit du travail, protégeant la santé mentale des salariés face au harcèlement automatisé et aux interactions déshumanisées.",
+      "resume": "La start-up Anthropic a révélé avoir transmis involontairement les titres de conversations Claude et des données de localisation à Sift, une plateforme de lutte contre la fraude, pendant plus de deux ans. L'entreprise a reconnu que ces données n'étaient pas nécessaires au service fourni par le tiers et qu'elles n'auraient jamais dû être partagées.",
+      "pourquoi_ca_compte": "Cette fuite pose la question de la transparence des flux de données entre les géants de l'IA et leurs sous-traitants, mettant en péril la confidentialité promise aux utilisateurs.",
       "sources": [
         {
-          "nom": "Next",
-          "url": "https://next.ink/276406/en-coree-les-employes-des-centres-dappel-pourront-raccrocher-au-nez-des-agents-ia/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "https://next.ink/276406/en-coree-les-employes-des-centres-dappel-pourront-raccrocher-au-nez-des-agents-ia/"
-    },
-    {
-      "titre": "Déclin massif des 'artistes' IA sur Spotify",
-      "sous_section": "societe",
-      "resume": "En six mois, les créations musicales générées par IA ont perdu des millions d'auditeurs. Spotify a également ajusté ses algorithmes pour réduire la visibilité de ces contenus souvent jugés génériques par les utilisateurs.",
-      "pourquoi_ca_compte": "Ce recul suggère une lassitude du public face au contenu synthétique et offre un répit aux créateurs humains dont les revenus étaient dilués par cette production de masse.",
-      "sources": [
-        {
-          "nom": "Next",
-          "url": "https://next.ink/276471/sur-spotify-les-artistes-ia-ont-perdu-des-millions-dauditeurs/",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
-          }
-        }
-      ],
-      "lien": "https://next.ink/276471/sur-spotify-les-artistes-ia-ont-perdu-des-millions-dauditeurs/"
-    },
-    {
-      "titre": "Alerte sur les peluches connectées à l'IA pour enfants",
-      "sous_section": "societe",
-      "resume": "Un collectif de chercheurs met en garde contre les nouveaux jouets dopés à l'IA. Ces compagnons, capables de dialoguer de manière fluide, pourraient altérer le développement cognitif et la socialisation des tout-petits.",
-      "pourquoi_ca_compte": "L'impact psychologique à long terme de l'attachement émotionnel à une machine chez l'enfant reste inconnu, posant un défi éthique majeur pour les régulateurs.",
-      "sources": [
-        {
-          "nom": "Reporterre",
-          "url": "https://reporterre.net/Des-peluches-dopees-a-l-IA-pour-les-tout-petits-Une-idee-tres-dangereuse-met-en-garde-un",
-          "type": "investigation",
-          "groupe_media": {
-            "nom": "Reporterre",
-            "proprietaire": "Association La Pile",
-            "type_proprietaire": "independant",
-            "orientation": "gauche"
-          }
-        }
-      ],
-      "lien": "https://reporterre.net/Des-peluches-dopees-a-l-IA-pour-les-tout-petits-Une-idee-tres-dangereuse-met-en-garde-un"
-    },
-    {
-      "titre": "Snapchat bride ses fonctionnalités pour les mineurs américains",
-      "sous_section": "regulation",
-      "resume": "Sous la pression judiciaire, Snap a accepté de modifier son application pour les adolescents aux États-Unis. Les messages seront moins éphémères et un système de 'couvre-feu' numérique sera instauré.",
-      "pourquoi_ca_compte": "C'est une victoire pour la sécurité en ligne des mineurs, créant un précédent qui pourrait forcer d'autres plateformes à abandonner leurs designs addictifs.",
-      "sources": [
-        {
-          "nom": "La Croix",
-          "url": "https://www.la-croix.com/societe/reseaux-sociaux-des-etats-unis-a-la-grece-la-protection-des-mineurs-s-intensifie-20261231",
+          "nom": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
           "type": "mainstream",
-          "groupe_media": null
+          "groupe_media": {
+            "nom": "Vox Media",
+            "proprietaire": "Vox Media Inc.",
+            "type_proprietaire": "independant",
+            "orientation": "centre-gauche"
+          }
+        }
+      ],
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    },
+    {
+      "titre": "Fuite de données massive chez Plaud : des enregistrements vocaux IA exposés",
+      "sous_section": "societe",
+      "resume": "Le fabricant d'enregistreurs vocaux dotés d'IA, Plaud, a annoncé une faille de sécurité majeure. Un pirate a pu accéder à des enregistrements privés, des transcriptions et des résumés générés par intelligence artificielle, exposant potentiellement des conversations confidentielles d'utilisateurs.",
+      "pourquoi_ca_compte": "L'utilisation croissante de 'wearables' IA qui enregistrent tout en continu crée de nouveaux risques systémiques pour la vie privée si la sécurité des serveurs n'est pas irréprochable.",
+      "sources": [
+        {
+          "nom": "The Verge",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "Vox Media",
+            "proprietaire": "Vox Media Inc.",
+            "type_proprietaire": "independant",
+            "orientation": "centre-gauche"
+          }
+        }
+      ],
+      "lien": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    },
+    {
+      "titre": "Cyberattaque contre Parcoursup revendiquée par le pirate de l'Assemblée",
+      "sous_section": "societe",
+      "resume": "L'individu ayant précédemment piraté le site de l'Assemblée nationale affirme avoir ciblé la plateforme d'orientation scolaire Parcoursup. Si la fuite semble se limiter à quelques centaines de données personnelles sans toucher les dossiers complets des candidats, l'attaque souligne la vulnérabilité des infrastructures critiques d'éducation.",
+      "pourquoi_ca_compte": "La protection des données des mineurs et des futurs étudiants est un enjeu démocratique majeur face à la recrudescence des cyberattaques ciblées.",
+      "sources": [
+        {
+          "nom": "CheckNews",
+          "url": "https://www.liberation.fr/checknews/le-pirate-du-site-de-lassemblee-nationale-revendique-une-cyberattaque-de-parcoursup-20261231_65M6LHAZXZDJ7PDT36KMCCL3HA/",
+          "type": "fact-check",
+          "groupe_media": {
+            "nom": "Libération",
+            "proprietaire": "Fonds de dotation",
+            "type_proprietaire": "fondation",
+            "orientation": "centre-gauche"
+          }
+        }
+      ],
+      "lien": "https://www.liberation.fr/checknews/le-pirate-du-site-de-lassemblee-nationale-revendique-une-cyberattaque-de-parcoursup-20261231_65M6LHAZXZDJ7PDT36KMCCL3HA/"
+    },
+    {
+      "titre": "Crypto-milliardaires : un financement de 72M£ pour transformer Reform UK",
+      "sous_section": "business",
+      "resume": "Le parti Reform UK a reçu un don massif de 72 millions de livres sterling de la part de magnats de la cryptomonnaie. Ce financement permet une professionnalisation sans précédent de l'infrastructure numérique du parti et une explosion des dépenses publicitaires ciblées en ligne.",
+      "pourquoi_ca_compte": "L'influence des fortunes issues de la tech et des actifs numériques sur la politique traditionnelle pose des questions sur la souveraineté électorale et le lobbying technologique.",
+      "sources": [
+        {
+          "nom": "The Guardian",
+          "url": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Scott Trust",
+            "proprietaire": "Scott Trust Limited",
+            "type_proprietaire": "fondation",
+            "orientation": "centre-gauche"
+          }
         },
         {
-          "nom": "Next",
-          "url": "https://next.ink/276308/aux-etats-unis-snap-va-revoir-en-profondeur-snapchat-pour-echapper-aux-proces/",
-          "type": "investigation",
+          "nom": "The Guardian",
+          "url": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
+          "type": "etranger",
           "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
-            "type_proprietaire": "independant",
-            "orientation": "centre"
+            "nom": "Scott Trust",
+            "proprietaire": "Scott Trust Limited",
+            "type_proprietaire": "fondation",
+            "orientation": "centre-gauche"
           }
         }
       ],
-      "lien": "https://next.ink/276308/aux-etats-unis-snap-va-revoir-en-profondeur-snapchat-pour-echapper-aux-proces/"
+      "lien": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan"
     },
     {
-      "titre": "Les États-Unis bannissent les paris sur la mort et la guerre",
-      "sous_section": "regulation",
-      "resume": "Une nouvelle loi interdit aux marchés prédictifs américains de proposer des paris sur des événements tragiques comme le terrorisme ou le décès de personnalités. Des plateformes comme Kalshi s'adaptent déjà.",
-      "pourquoi_ca_compte": "Cette mesure vise à empêcher la marchandisation de la violence et à éviter que des intérêts financiers ne bénéficient de la déstabilisation géopolitique.",
+      "titre": "Google Pixel 11 : une forte hausse des prix justifiée par le hardware IA",
+      "sous_section": "annonces",
+      "resume": "Google a officialisé une augmentation significative des prix pour sa gamme Pixel 11, atteignant jusqu'à 350 dollars de hausse pour certains modèles Pro. Cette inflation est corrélée à l'intégration de nouveaux composants dédiés au traitement local de l'intelligence artificielle.",
+      "pourquoi_ca_compte": "L'IA devient un argument commercial pour justifier la montée en gamme des smartphones, créant potentiellement une fracture numérique par le coût d'accès aux services IA les plus performants.",
       "sources": [
         {
-          "nom": "Next",
-          "url": "https://next.ink/276487/les-etats-unis-interdisent-les-paris-sur-la-guerre-et-la-mort/",
-          "type": "investigation",
+          "nom": "The Verge",
+          "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+          "type": "mainstream",
           "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
+            "nom": "Vox Media",
+            "proprietaire": "Vox Media Inc.",
             "type_proprietaire": "independant",
-            "orientation": "centre"
+            "orientation": "centre-gauche"
           }
         }
       ],
-      "lien": "https://next.ink/276487/les-etats-unis-interdisent-les-paris-sur-la-guerre-et-la-mort/"
+      "lien": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
     },
     {
-      "titre": "Piratage massif de Parcoursup et de l'ANTS",
+      "titre": "Entrée de Dracula et Frankenstein (1931) dans le domaine public",
       "sous_section": "societe",
-      "resume": "En cette fin d'année, les plateformes administratives françaises Parcoursup et l'ANTS ont subi des fuites de données majeures. Plus de 300 Mo de données sensibles ont été publiés en ligne par des cyberattaquants.",
-      "pourquoi_ca_compte": "La vulnérabilité des infrastructures d'État expose des millions de citoyens au vol d'identité, soulignant l'urgence d'un renforcement de la cybersécurité publique.",
+      "resume": "Depuis le 1er janvier 2027, les versions cinématographiques iconiques de Dracula et Frankenstein sont libres de droits. Cela permet désormais à n'importe quel créateur d'utiliser ces images et interprétations spécifiques, notamment pour entraîner des modèles génératifs ou créer de nouvelles œuvres sans licence.",
+      "pourquoi_ca_compte": "La fin des droits d'auteur sur des icônes culturelles majeures va alimenter de nouveaux contenus générés par IA, testant les limites entre hommage et exploitation commerciale.",
       "sources": [
         {
-          "nom": "Next",
-          "url": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/",
-          "type": "investigation",
+          "nom": "The Verge",
+          "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+          "type": "mainstream",
           "groupe_media": {
-            "nom": "Next (ex-Next INpact)",
-            "proprietaire": "Équipe fondatrice",
+            "nom": "Vox Media",
+            "proprietaire": "Vox Media Inc.",
             "type_proprietaire": "independant",
-            "orientation": "centre"
+            "orientation": "centre-gauche"
           }
         }
       ],
-      "lien": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/"
+      "lien": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein"
     },
     {
-      "titre": "Trump signe l'interdiction des véhicules chinois pour 15 ans",
-      "sous_section": "business",
-      "resume": "Le président américain a ratifié une loi interdisant la vente de véhicules chinois aux USA jusqu'en 2042. Cette décision fait suite à l'affaire Nvidia et vise à protéger l'industrie nationale des technologies de transport autonomes.",
-      "pourquoi_ca_compte": "Cette rupture technologique mondiale va accélérer la fragmentation de l'IA embarquée et des standards de mobilité entre l'Occident et l'Asie.",
+      "titre": "Radié pour un tatouage néonazi : la justice valide la sanction d'un gendarme",
+      "sous_section": "societe",
+      "resume": "Le tribunal administratif de Nice a confirmé la radiation d'un gendarme en formation arborant un tatouage du 'soleil noir', symbole utilisé par les SS. Cette décision souligne la vigilance accrue des autorités contre les 'dog whistles' extrémistes au sein des forces de l'ordre.",
+      "pourquoi_ca_compte": "L'identification et la régulation des symboles de haine, parfois cryptiques, sont essentielles pour maintenir l'impartialité et la confiance citoyenne dans les institutions régaliennes.",
       "sources": [
         {
-          "nom": "20 Minutes",
-          "url": "https://www.20minutes.fr/monde/etats-unis/4272969-20261231-etats-unis-trump-signe-loi-interdisant-vente-voitures-chinoises-pendant-15-ans",
-          "type": "mainstream",
+          "nom": "Reflets.info",
+          "url": "https://reflets.info/articles/soleil-noir-des-ss-un-gendarme-radie-2",
+          "type": "investigation",
           "groupe_media": null
-        },
+        }
+      ],
+      "lien": "https://reflets.info/articles/soleil-noir-des-ss-un-gendarme-radie-2"
+    },
+    {
+      "titre": "Guerre en Ukraine : fin de la trêve du Nouvel An et cyber-alertes",
+      "sous_section": "regulation",
+      "resume": "La fragile trêve de 48 heures a pris fin avec des alertes aux missiles généralisées sur Kiev et des accusations de violations mutuelles. Dans ce contexte, la dimension technologique du conflit reste centrale, tant pour la détection aérienne que pour la propagande sur les réseaux sociaux.",
+      "pourquoi_ca_compte": "La technologie militaire et la surveillance IA continuent de redéfinir la réalité des zones de conflit, où la trêve n'est souvent qu'une pause tactique.",
+      "sources": [
         {
-          "nom": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html",
+          "nom": "BFM TV",
+          "url": "https://www.bfmtv.com/international/europe/ukraine/guerre-en-ukraine-la-treve-du-nouvel-an-avec-la-russie-est-terminee-alerte-aux-missiles-a-kiev_AD-202701010362.html",
           "type": "mainstream",
           "groupe_media": {
-            "nom": "Groupe Le Monde",
-            "proprietaire": "Xavier Niel, Daniel Kretinsky, Matthieu Pigasse",
+            "nom": "CMA CGM",
+            "proprietaire": "Rodolphe Saadé",
             "type_proprietaire": "milliardaire",
             "orientation": "centre-droit"
           }
+        },
+        {
+          "nom": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20270101-guerre-en-ukraine-une-tr%C3%AAve-du-nouvel-an-fragile-et-des-accusations-de-violations-sur-la-ligne-de-front",
+          "type": "mainstream",
+          "groupe_media": {
+            "nom": "France Médias Monde",
+            "proprietaire": "État français",
+            "type_proprietaire": "etat",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "Sud-Ouest",
+          "url": "https://www.sudouest.fr/international/europe/ukraine/guerre-en-ukraine-fin-de-la-fragile-treve-du-nouvel-an-marquee-par-des-accusations-mutuelles-entre-kiev-et-moscou-32083354.php",
+          "type": "mainstream",
+          "groupe_media": null
         }
       ],
-      "lien": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html"
+      "lien": "https://www.bfmtv.com/international/europe/ukraine/guerre-en-ukraine-la-treve-du-nouvel-an-avec-la-russie-est-terminee-alerte-aux-missiles-a-kiev_AD-202701010362.html"
+    },
+    {
+      "titre": "Peacock et Paramount+ : l'IA au service du marketing de fidélisation",
+      "sous_section": "annonces",
+      "resume": "Les plateformes de streaming lancent des campagnes agressives de coupons et de codes promotionnels pour janvier 2027. Ces stratégies de prix dynamiques s'appuient de plus en plus sur l'analyse prédictive pour minimiser le 'churn' (désabonnement) après les fêtes.",
+      "pourquoi_ca_compte": "La gestion algorithmique des tarifs devient la norme dans l'économie de l'abonnement, influençant directement le pouvoir d'achat numérique des ménages.",
+      "sources": [
+        {
+          "nom": "Wired",
+          "url": "https://www.wired.com/story/peacock-promo-code/",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Condé Nast",
+            "proprietaire": "Famille Newhouse (Advance Publications)",
+            "type_proprietaire": "famille",
+            "orientation": "centre"
+          }
+        },
+        {
+          "nom": "Wired",
+          "url": "https://www.wired.com/story/paramount-plus-coupon-code/",
+          "type": "etranger",
+          "groupe_media": {
+            "nom": "Condé Nast",
+            "proprietaire": "Famille Newhouse (Advance Publications)",
+            "type_proprietaire": "famille",
+            "orientation": "centre"
+          }
+        }
+      ],
+      "lien": "https://www.wired.com/story/peacock-promo-code/"
     }
   ],
   "regard_croise_ia": {
-    "sujet": "L'espionnage industriel entre SpaceX (Grok) et Anthropic (Claude)",
-    "contexte": "Le New York Times a révélé que des ingénieurs d'Elon Musk auraient utilisé les données de Claude pour entraîner l'IA Grok. Cette affaire a provoqué une réaction violente de Musk et la suspension immédiate des accès à l'outil concurrent au sein de ses entreprises.",
+    "sujet": "L'essor économique de l'IA en Corée du Sud",
+    "contexte": "La Corée du Sud a enregistré des exportations records en décembre 2026, portées par une augmentation de 68% sur l'année grâce à la demande mondiale de puces IA.",
     "couvertures": [
       {
-        "source": "Numerama",
-        "type": "Mainstream",
-        "angle": "Focus sur la réaction d'Elon Musk et ses attaques contre le New York Times.",
+        "source": "RFI",
+        "type": "mainstream",
+        "angle": "Géopolitique et macro-économie",
         "ton": "factuel",
-        "url": "https://www.numerama.com/tech/2410987-des-demi-verites-et-de-purs-mensonges-elon-musk-sen-prend-au-new-york-times-qui-accuse-spacex-davoir-copie-claude.html",
-        "citation_cle": "Elon Musk a violemment attaqué le journal sur X mais ne nie pas que des données issues de Claude ont été utilisées.",
+        "url": "https://www.rfi.fr/fr/asie-pacifique/20270102-cor%C3%A9e-du-sud-les-exportations-s-envolent-gr%C3%A2ce-%C3%A0-l-essor-de-l-intelligence-artificielle",
+        "citation_cle": "La Corée du Sud profite pleinement de l'essor spectaculaire de l'intelligence artificielle.",
         "groupe_media": {
-          "nom": "Humanoid",
-          "proprietaire": "Humanoid (indépendant)",
-          "type_proprietaire": "independant",
+          "nom": "France Médias Monde",
+          "proprietaire": "État français",
+          "type_proprietaire": "etat",
           "orientation": "centre"
         }
       },
       {
-        "source": "Next",
-        "type": "Investigation",
-        "angle": "Analyse technique de la méthode (distillation de modèles) et extension aux employés de Tesla.",
-        "ton": "critique",
-        "url": "https://next.ink/276350/grok-aurait-beaucoup-appris-de-claude-a-linsu-danthropic/",
-        "citation_cle": "Pris la main dans le sac à distiller les modèles d’Anthropic, SpaceX a fini par couper l’accès de Claude à ses ingénieurs.",
+        "source": "BFM Business",
+        "type": "mainstream",
+        "angle": "Performance de marché et classement mondial",
+        "ton": "complaisant",
+        "url": "https://www.bfmtv.com/economie/international/elles-ont-plus-que-double-en-un-an-pour-atteindre-141-milliards-de-dollars-portees-par-les-champions-de-l-ia-les-exportations-de-la-coree-du-sud-ont-signe-un-nouveau-record-en-decembre_AD-202701010320.html",
+        "citation_cle": "La Corée du Sud pourrait devenir le quatrième exportateur mondial grâce à son secteur technologique.",
         "groupe_media": {
-          "nom": "Next (ex-Next INpact)",
-          "proprietaire": "Équipe fondatrice",
-          "type_proprietaire": "independant",
-          "orientation": "centre"
+          "nom": "CMA CGM",
+          "proprietaire": "Rodolphe Saadé",
+          "type_proprietaire": "milliardaire",
+          "orientation": "centre-droit"
         }
       }
     ],
-    "analyse_coherence": "Les deux sources s'accordent sur le fait matériel : l'utilisation de Claude par les équipes de Musk pour entraîner Grok est avérée et a conduit à un bannissement interne de l'outil. Cependant, l'angle diverge sur la responsabilité. Numerama met en avant la rhétorique de Musk qui dénonce des 'demi-vérités' du NYT sans pour autant nier le fond, tandis que Next adopte un ton plus sévère, qualifiant l'acte de 'distillation' non autorisée. La couverture montre une certaine complaisance de la presse tech généraliste envers les coups d'éclat de Musk, là où la presse d'investigation souligne le paradoxe d'un leader prônant l'indépendance technologique tout en 'pillant' ses concurrents.",
+    "analyse_coherence": "Les deux sources s'accordent sur le caractère exceptionnel des chiffres et sur la causalité directe entre l'IA et la croissance sud-coréenne. Cependant, l'angle diffère légèrement : RFI souligne l'aspect structurel de cet essor pour l'Asie-Pacifique, tandis que BFM Business insiste sur le prestige du classement mondial (4ème exportateur) et les chiffres bruts de 141 milliards de dollars. Aucune des sources ne mentionne les risques environnementaux liés à cette production massive de puces ou la vulnérabilité d'une économie si dépendante d'un seul secteur technologique.",
     "biais_detectes": [
-      "Personnalisation de l'information autour de la figure d'Elon Musk.",
-      "Absence de commentaire direct d'Anthropic dans les sources citées."
+      "Optimisme technologique (focalisation sur la croissance sans mention des coûts énergétiques)",
+      "Biais de cadrage national (focalisation sur la compétition entre puissances exportatrices)"
     ],
-    "ce_quil_faut_retenir": "L'entraînement des IA ne repose plus seulement sur le web ouvert, mais sur le 'vol' ou la 'distillation' de modèles concurrents plus performants, créant une zone grise juridique majeure pour 2027."
+    "ce_quil_faut_retenir": "L'IA n'est plus une promesse mais le pilier central de l'économie sud-coréenne, redéfinissant les équilibres commerciaux mondiaux au profit des fabricants de hardware."
   },
   "dernier_decryptage_slug": null,
   "meta": {
-    "nb_articles_ia": 131,
-    "nb_topics_ia": 56,
+    "nb_articles_ia": 107,
+    "nb_topics_ia": 36,
     "modele": "gemini/gemini-3-flash-preview",
     "version_pipeline": "5.0.0"
   }
